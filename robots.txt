@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adeepcloud-svg.github.io/surgery-next/sitemap.xml
