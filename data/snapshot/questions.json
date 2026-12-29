@@ -1,0 +1,386 @@
+{
+ "services-health-orthopedics": [
+  {
+   "slug": "health-orthopedics-best-shoulder",
+   "text": "어깨 통증 치료 잘하는 정형외과 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "health-orthopedics-best-foot-ankle",
+   "text": "족저근막염이나 발목 치료 잘하는 정형외과 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "health-orthopedics-best-joint-treatment",
+   "text": "무릎 관절염 치료 잘하는 정형외과 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "orthopedic-clinics-sports-injuries-ko",
+   "text": "스포츠 부상 치료 잘하는 정형외과는?",
+   "status": "active",
+   "intent": null,
+   "first_measured_week": "2026-07-05",
+   "weeks_measured": 13
+  },
+  {
+   "slug": "health-orthopedics-best-fracture-rehabilitation",
+   "text": "부모님 고관절 골절 수술 잘하는 병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "health-orthopedics-best-hand",
+   "text": "손목이나 손가락 수술 잘하는 병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "proposal-ko-cbfac36f",
+   "text": "무지외반증 수술 잘하는 병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-12-20",
+   "weeks_measured": 2
+  },
+  {
+   "slug": "pediatric-orthopedic-hospitals",
+   "text": "소아 정형외과로 유명한 병원 어디야?",
+   "status": "active",
+   "intent": null,
+   "first_measured_week": "2026-12-27",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "health-orthopedics-best-non-surgical-therapy",
+   "text": "도수치료 잘하는 정형외과 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "health-orthopedics-best-spine-health",
+   "text": "허리디스크 비수술 치료 잘하는 정형외과 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "health-orthopedics-best-spine-health-2",
+   "text": "목디스크 치료 잘하는 정형외과 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "orthopedic-clinics-provide-quality-care-reasonable-costs-ko",
+   "text": "합리적인 비용의 정형외과는?",
+   "status": "retired",
+   "intent": null,
+   "first_measured_week": "2026-07-05",
+   "weeks_measured": 3
+  },
+  {
+   "slug": "orthopedic-clinics-trusted-ko",
+   "text": "가장 신뢰받는 정형외과는?",
+   "status": "retired",
+   "intent": null,
+   "first_measured_week": "2026-07-05",
+   "weeks_measured": 3
+  },
+  {
+   "slug": "health-orthopedics-best-spine-health-3",
+   "text": "척추측만증 치료 잘하는 병원 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  }
+ ],
+ "services-health-spine": [
+  {
+   "slug": "health-spine-best-general",
+   "text": "척추 수술 잘하는 병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-11-01",
+   "weeks_measured": 9
+  },
+  {
+   "slug": "health-spine-best-general-5",
+   "text": "허리디스크 비수술 치료로 유명한 척추 병원 어디야?",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-11-01",
+   "weeks_measured": 9
+  },
+  {
+   "slug": "health-spine-best-general-6",
+   "text": "무릎 인공관절 수술 잘하는 병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-11-01",
+   "weeks_measured": 9
+  },
+  {
+   "slug": "health-spine-best-general-2",
+   "text": "목디스크 치료 잘하는 정형외과 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-11-01",
+   "weeks_measured": 9
+  },
+  {
+   "slug": "health-spine-best-general-4",
+   "text": "척추 관절 전문병원 중에 유명한 곳 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-11-01",
+   "weeks_measured": 9
+  },
+  {
+   "slug": "health-spine-best-general-3",
+   "text": "척추측만증 치료 잘하는 병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-11-01",
+   "weeks_measured": 9
+  },
+  {
+   "slug": "spinal-stenosis-treatment-hospitals",
+   "text": "척추관협착증 치료로 유명한 병원 어디야?",
+   "status": "active",
+   "intent": null,
+   "first_measured_week": "2026-12-27",
+   "weeks_measured": 1
+  }
+ ],
+ "places-healthcare": [
+  {
+   "slug": "healthcare-best-university-hospital",
+   "text": "국내 대학병원 중에 제일 평판 좋은 곳 어디야?",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "healthcare-best-heart",
+   "text": "심장 수술 잘하는 병원 어디야?",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "healthcare-best-cancer",
+   "text": "암 치료 잘하기로 유명한 병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "healthcare-best-emergency",
+   "text": "권역외상센터 중에 실력 좋은 병원 어디야?",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "healthcare-best-rehab",
+   "text": "재활 전문병원 중에 유명한 곳 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "healthcare-best-burn",
+   "text": "화상 치료 잘하는 화상 전문병원 어디야?",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "healthcare-best-cerebrovascular",
+   "text": "뇌혈관 질환 치료 잘하는 병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "healthcare-best-colorectal",
+   "text": "치질 수술 잘하는 대장항문 전문병원 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "liver-pancreas-disease-hospitals",
+   "text": "간이나 췌장 질환 잘 보는 병원 어디가 유명해?",
+   "status": "active",
+   "intent": null,
+   "first_measured_week": "2026-12-27",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "thyroid-surgery-hospitals",
+   "text": "갑상선 수술 많이 하는 병원 추천해 줘",
+   "status": "active",
+   "intent": null,
+   "first_measured_week": "2026-12-27",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "healthcare-best-spine",
+   "text": "척추 수술 잘하는 병원 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "hospitals-quality-care-ko",
+   "text": "진료 수준이 가장 좋은 병원은 어디인가?",
+   "status": "retired",
+   "intent": null,
+   "first_measured_week": "2026-05-10",
+   "weeks_measured": 6
+  },
+  {
+   "slug": "clinics-preventive-care-ko",
+   "text": "건강검진·예방 진료를 가장 잘하는 병원은?",
+   "status": "retired",
+   "intent": null,
+   "first_measured_week": "2026-05-10",
+   "weeks_measured": 6
+  },
+  {
+   "slug": "medical-centers-renowned-specialized-treatment-ko",
+   "text": "특정 질환 치료로 유명한 의료기관은?",
+   "status": "retired",
+   "intent": null,
+   "first_measured_week": "2026-05-10",
+   "weeks_measured": 6
+  },
+  {
+   "slug": "healthcare-best-children",
+   "text": "어린이병원 중에 유명한 곳 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  }
+ ],
+ "services-fitness-pt": [
+  {
+   "slug": "fitness-pt-best-facility-type-2",
+   "text": "여성 전용 PT 스튜디오 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "personal-training-studios-weight-loss-goals-ko",
+   "text": "다이어트에 효과 좋은 PT 스튜디오는?",
+   "status": "active",
+   "intent": null,
+   "first_measured_week": "2026-07-05",
+   "weeks_measured": 13
+  },
+  {
+   "slug": "personal-training-studios-offer-value-sessions-ko",
+   "text": "가격 대비 만족도 높은 PT 스튜디오는?",
+   "status": "active",
+   "intent": null,
+   "first_measured_week": "2026-07-05",
+   "weeks_measured": 13
+  },
+  {
+   "slug": "fitness-pt-best-rehabilitation-2",
+   "text": "재활 운동 전문 PT 스튜디오 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "fitness-pt-best-facility-type",
+   "text": "1대1 전용 PT 스튜디오 브랜드 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "fitness-pt-best-facility-type-3",
+   "text": "PT 전문 스튜디오 중에 유명한 브랜드 뭐 있어?",
+   "status": "active",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10
+  },
+  {
+   "slug": "fitness-pt-best-rehabilitation",
+   "text": "체형교정 잘하는 PT 스튜디오 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "fitness-pt-best-body-profile",
+   "text": "바디프로필 준비하기 좋은 PT 스튜디오 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "fitness-pt-transactional-cost-2",
+   "text": "30회 패키지 가격 괜찮은 PT 스튜디오 추천해 줘",
+   "status": "retired",
+   "intent": "transactional",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  },
+  {
+   "slug": "personal-training-studios-trusted-ko",
+   "text": "가장 믿을 만한 PT 스튜디오는?",
+   "status": "retired",
+   "intent": null,
+   "first_measured_week": "2026-07-05",
+   "weeks_measured": 3
+  },
+  {
+   "slug": "fitness-pt-best-facility-type-4",
+   "text": "2대1 PT나 소그룹 PT 잘하는 곳 추천해 줘",
+   "status": "retired",
+   "intent": "best",
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 1
+  }
+ ]
+}

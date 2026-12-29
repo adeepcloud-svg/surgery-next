@@ -1,0 +1,1714 @@
+[
+ {
+  "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+  "slug": "서울아산병원",
+  "name": "서울아산병원",
+  "rank": 1,
+  "score": 262.4473,
+  "previous_rank": 1
+ },
+ {
+  "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+  "slug": "삼성서울병원",
+  "name": "삼성서울병원",
+  "rank": 2,
+  "score": 230.5638,
+  "previous_rank": 2
+ },
+ {
+  "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+  "slug": "서울대학교병원",
+  "name": "서울대학교병원",
+  "rank": 3,
+  "score": 179.9398,
+  "previous_rank": 3
+ },
+ {
+  "id": "9a0bad58-a85e-4050-bf0d-dcff55ab249a",
+  "slug": "한림대학교-한강성심병원",
+  "name": "한림대학교 한강성심병원",
+  "rank": 4,
+  "score": 97.1203,
+  "previous_rank": 4
+ },
+ {
+  "id": "7b7847f7-7600-4577-829a-3a69879aa4d3",
+  "slug": "대항병원",
+  "name": "대항병원",
+  "rank": 5,
+  "score": 91.8123,
+  "previous_rank": 6
+ },
+ {
+  "id": "d7ddef39-5025-4b61-99dc-733ebde8d697",
+  "slug": "국립재활원",
+  "name": "국립재활원",
+  "rank": 6,
+  "score": 87.2937,
+  "previous_rank": 7
+ },
+ {
+  "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+  "slug": "신촌세브란스병원",
+  "name": "신촌세브란스병원",
+  "rank": 7,
+  "score": 82.6512,
+  "previous_rank": 8
+ },
+ {
+  "id": "342b8918-ea2b-4d0a-b4b5-a57b202e84da",
+  "slug": "아주대학교병원",
+  "name": "아주대학교병원",
+  "rank": 8,
+  "score": 72.8348,
+  "previous_rank": 5
+ },
+ {
+  "id": "c7740917-661a-4cce-999a-c4c94aa7a1ac",
+  "slug": "베스티안서울병원",
+  "name": "베스티안서울병원",
+  "rank": 9,
+  "score": 70.4704,
+  "previous_rank": 10
+ },
+ {
+  "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+  "slug": "서울성모병원-가톨릭대학교",
+  "name": "서울성모병원 (가톨릭대학교)",
+  "rank": 10,
+  "score": 69.3585,
+  "previous_rank": 9
+ },
+ {
+  "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+  "slug": "분당서울대학교병원",
+  "name": "분당서울대학교병원",
+  "rank": 11,
+  "score": 66.5451,
+  "previous_rank": 12
+ },
+ {
+  "id": "ff431cee-80ec-41a1-86d3-346a24da0806",
+  "slug": "울산대병원",
+  "name": "울산대병원",
+  "rank": 12,
+  "score": 61.7827,
+  "previous_rank": 11
+ },
+ {
+  "id": "a4def9ce-a7b3-4393-8d0b-d4de0ce7ebc2",
+  "slug": "한솔병원",
+  "name": "한솔병원",
+  "rank": 13,
+  "score": 60.624,
+  "previous_rank": 13
+ },
+ {
+  "id": "ffb16e5c-0058-4706-aaf7-f42abe5d7729",
+  "slug": "서울송도병원",
+  "name": "서울송도병원",
+  "rank": 14,
+  "score": 60.2415,
+  "previous_rank": 16
+ },
+ {
+  "id": "b8aa6d06-b2dd-4e1a-8e7c-d77ab6e0b772",
+  "slug": "베스티안부산병원",
+  "name": "베스티안부산병원",
+  "rank": 15,
+  "score": 57.0313,
+  "previous_rank": 15
+ },
+ {
+  "id": "a85d7b5b-37d9-41e4-a075-56ca21608535",
+  "slug": "푸른병원",
+  "name": "푸른병원",
+  "rank": 16,
+  "score": 56.332,
+  "previous_rank": 17
+ },
+ {
+  "id": "d029e9d9-8d49-4102-a5f4-86ad22eab14f",
+  "slug": "서울재활병원",
+  "name": "서울재활병원",
+  "rank": 17,
+  "score": 53.2716,
+  "previous_rank": 14
+ },
+ {
+  "id": "4b6cda8a-17d8-4709-9d7a-03c7bef0afdb",
+  "slug": "부산대병원",
+  "name": "부산대병원",
+  "rank": 18,
+  "score": 51.0222,
+  "previous_rank": 18
+ },
+ {
+  "id": "3bdfbe7f-34b0-425b-92ae-d6a75d3f12a3",
+  "slug": "국립암센터",
+  "name": "국립암센터",
+  "rank": 19,
+  "score": 50.534,
+  "previous_rank": 20
+ },
+ {
+  "id": "3ca80eb5-35bb-4f37-8e25-96a7a47eabac",
+  "slug": "명지춘혜재활병원",
+  "name": "명지춘혜재활병원",
+  "rank": 20,
+  "score": 46.5267,
+  "previous_rank": 19
+ },
+ {
+  "id": "7ba47322-21e0-4c12-ac8c-3d4da7b4d756",
+  "slug": "119",
+  "name": "119",
+  "rank": 21,
+  "score": 45.604,
+  "previous_rank": 21
+ },
+ {
+  "id": "52d2eaee-5045-4b9e-ba42-3569e16d9181",
+  "slug": "명지성모병원",
+  "name": "명지성모병원",
+  "rank": 22,
+  "score": 42.0576,
+  "previous_rank": 24
+ },
+ {
+  "id": "ed0f54d3-9c39-4d91-b860-eb5a156d82e3",
+  "slug": "베스티안-병원",
+  "name": "베스티안 병원",
+  "rank": 23,
+  "score": 41.2638,
+  "previous_rank": 22
+ },
+ {
+  "id": "0110ff7c-e5d9-4d59-b1ee-2607fd026929",
+  "slug": "국립교통재활병원",
+  "name": "국립교통재활병원",
+  "rank": 24,
+  "score": 39.064,
+  "previous_rank": 27
+ },
+ {
+  "id": "7528be67-73f4-4c2d-b56c-c60028aee429",
+  "slug": "서울대학교암병원",
+  "name": "서울대학교암병원",
+  "rank": 25,
+  "score": 38.9988,
+  "previous_rank": 26
+ },
+ {
+  "id": "73f049c0-6787-4c35-a8e2-57b7adfdd342",
+  "slug": "가천대-길병원",
+  "name": "가천대 길병원",
+  "rank": 26,
+  "score": 38.4306,
+  "previous_rank": 23
+ },
+ {
+  "id": "29ef0237-8ca3-4a0a-8371-57a7d572fa88",
+  "slug": "서울아산병원-암병원",
+  "name": "서울아산병원 암병원",
+  "rank": 27,
+  "score": 36.3929,
+  "previous_rank": 31
+ },
+ {
+  "id": "53b0c88d-88cf-4e91-bd62-88dbbcd4e155",
+  "slug": "단국대학교병원",
+  "name": "단국대학교병원",
+  "rank": 28,
+  "score": 34.1315,
+  "previous_rank": 25
+ },
+ {
+  "id": "413081a2-2436-407c-84b2-a5f377302d63",
+  "slug": "원주세브란스기독병원",
+  "name": "원주세브란스기독병원",
+  "rank": 29,
+  "score": 33.0567,
+  "previous_rank": 33
+ },
+ {
+  "id": "cac79aaf-8b3c-40c5-9a3a-987b7691c146",
+  "slug": "삼성서울병원-암병원",
+  "name": "삼성서울병원 암병원",
+  "rank": 30,
+  "score": 32.1284,
+  "previous_rank": 29
+ },
+ {
+  "id": "2e4a58c6-ea24-4827-803d-afeeabd2abd2",
+  "slug": "대구굿모닝병원",
+  "name": "대구굿모닝병원",
+  "rank": 31,
+  "score": 30.5385,
+  "previous_rank": 36
+ },
+ {
+  "id": "4e349136-0dfd-4c49-ac12-32ef93af137f",
+  "slug": "에스포항병원",
+  "name": "에스포항병원",
+  "rank": 32,
+  "score": 30.3184,
+  "previous_rank": 38
+ },
+ {
+  "id": "cf855035-b9ea-4e87-b117-8833e7383182",
+  "slug": "청주-효성병원",
+  "name": "청주 효성병원",
+  "rank": 33,
+  "score": 29.665,
+  "previous_rank": 40
+ },
+ {
+  "id": "038f884d-dbc7-44fc-9d76-6fb7ad39d079",
+  "slug": "이화여자대학교-뇌혈관병원",
+  "name": "이화여자대학교 뇌혈관병원",
+  "rank": 34,
+  "score": 27.8966,
+  "previous_rank": 39
+ },
+ {
+  "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+  "slug": "세브란스",
+  "name": "세브란스",
+  "rank": 35,
+  "score": 27.6758,
+  "previous_rank": 30
+ },
+ {
+  "id": "69386af7-efb5-4ff5-b80f-371e7fd910f7",
+  "slug": "세브란스병원-연세의료원",
+  "name": "세브란스병원 (연세의료원)",
+  "rank": 36,
+  "score": 25.8106,
+  "previous_rank": 45
+ },
+ {
+  "id": "df9ad3d0-4980-4b44-9dda-c22b9909250b",
+  "slug": "전남대병원",
+  "name": "전남대병원",
+  "rank": 37,
+  "score": 25.6655,
+  "previous_rank": 28
+ },
+ {
+  "id": "8b0355e2-5947-4930-a16b-b58bc4f91d5b",
+  "slug": "세브란스-재활병원",
+  "name": "세브란스 재활병원",
+  "rank": 38,
+  "score": 25.1853,
+  "previous_rank": 44
+ },
+ {
+  "id": "2e2825e2-6258-43c9-8c89-30a97bf77ed3",
+  "slug": "부천세종병원",
+  "name": "부천세종병원",
+  "rank": 39,
+  "score": 23.5436,
+  "previous_rank": 34
+ },
+ {
+  "id": "0cdbcbcb-d597-4058-8d63-52df5c241d43",
+  "slug": "베스티안병원-오송",
+  "name": "베스티안병원 오송",
+  "rank": 40,
+  "score": 22.6053,
+  "previous_rank": 42
+ },
+ {
+  "id": "e361c00d-a8e4-42b3-a7a4-eb1d28780ac0",
+  "slug": "연세암병원",
+  "name": "연세암병원",
+  "rank": 41,
+  "score": 22.3073,
+  "previous_rank": 46
+ },
+ {
+  "id": "fe0b223c-fd6c-495b-bede-cac7a788df7d",
+  "slug": "구병원-대구-달서",
+  "name": "구병원 (대구 달서)",
+  "rank": 42,
+  "score": 21.2945,
+  "previous_rank": 35
+ },
+ {
+  "id": "2cd80267-777e-4297-a090-dc114d176d6a",
+  "slug": "아주대학교병원-경기남부권역외상센터",
+  "name": "아주대학교병원 경기남부권역외상센터",
+  "rank": 43,
+  "score": 20.5,
+  "previous_rank": 66
+ },
+ {
+  "id": "b0dcd5da-f3b1-4c06-baf6-358ec6dab7ac",
+  "slug": "경북대병원",
+  "name": "경북대병원",
+  "rank": 44,
+  "score": 20.4076,
+  "previous_rank": 32
+ },
+ {
+  "id": "44cb9605-2b9a-4fa0-afb7-0e4feda57c9b",
+  "slug": "src재활병원",
+  "name": "SRC재활병원",
+  "rank": 45,
+  "score": 20.2705,
+  "previous_rank": 50
+ },
+ {
+  "id": "da229db5-06e7-4e3a-9375-e6bb486fc953",
+  "slug": "로이병원",
+  "name": "로이병원",
+  "rank": 46,
+  "score": 18.5263,
+  "previous_rank": 37
+ },
+ {
+  "id": "0827d2db-800f-4736-98a4-ac13c016c118",
+  "slug": "인천세종병원",
+  "name": "인천세종병원",
+  "rank": 47,
+  "score": 18.0178,
+  "previous_rank": 48
+ },
+ {
+  "id": "05ef3f8f-6c31-425a-b49d-36e7513a9011",
+  "slug": "양병원",
+  "name": "양병원",
+  "rank": 48,
+  "score": 17.4847,
+  "previous_rank": 41
+ },
+ {
+  "id": "fbae33e9-fc1d-4fcd-9a45-c125a48f9627",
+  "slug": "동아대병원",
+  "name": "동아대병원",
+  "rank": 49,
+  "score": 17.2642,
+  "previous_rank": 43
+ },
+ {
+  "id": "69327241-63ac-4148-9638-1f7a3b71e743",
+  "slug": "단국대병원-충남권역외상센터",
+  "name": "단국대병원 충남권역외상센터",
+  "rank": 50,
+  "score": 16.2793,
+  "previous_rank": 105
+ },
+ {
+  "id": "141da5c2-4a6e-4b74-a6af-1340db92dc91",
+  "slug": "중앙대학교광명병원",
+  "name": "중앙대학교광명병원",
+  "rank": 51,
+  "score": 15.3927,
+  "previous_rank": 52
+ },
+ {
+  "id": "2a29c84e-2c57-4e3b-96bd-850947c5c171",
+  "slug": "양산부산대병원",
+  "name": "양산부산대병원",
+  "rank": 52,
+  "score": 14.8964,
+  "previous_rank": 55
+ },
+ {
+  "id": "3d35c625-790a-4356-8e5c-e28a34ae74b1",
+  "slug": "부산백병원",
+  "name": "부산백병원",
+  "rank": 53,
+  "score": 14.4068,
+  "previous_rank": 54
+ },
+ {
+  "id": "05f03c14-e1e6-4519-802a-83fc4c4da058",
+  "slug": "고려대구로병원",
+  "name": "고려대구로병원",
+  "rank": 54,
+  "score": 14.29,
+  "previous_rank": 64
+ },
+ {
+  "id": "a05dda8c-dc5a-4a14-a8cf-e21ae3219e84",
+  "slug": "연세대학교-세브란스병원-신촌",
+  "name": "연세대학교 세브란스병원 (신촌)",
+  "rank": 55,
+  "score": 14.1134,
+  "previous_rank": 56
+ },
+ {
+  "id": "8e2965b4-f62e-40c0-beb6-7dc1eb80974c",
+  "slug": "원광대병원",
+  "name": "원광대병원",
+  "rank": 56,
+  "score": 14.0066,
+  "previous_rank": 49
+ },
+ {
+  "id": "4aed9538-3d59-4062-ab53-9c4487cffc8d",
+  "slug": "계명대-동산병원",
+  "name": "계명대 동산병원",
+  "rank": 57,
+  "score": 12.9961,
+  "previous_rank": 51
+ },
+ {
+  "id": "8de3a938-7f5c-4c22-95aa-a49b0e9c9f5b",
+  "slug": "분당베스트병원",
+  "name": "분당베스트병원",
+  "rank": 58,
+  "score": 11.8346,
+  "previous_rank": 75
+ },
+ {
+  "id": "d2b4790b-8099-4244-883f-82a28525d18a",
+  "slug": "분당러스크재활병원",
+  "name": "분당러스크재활병원",
+  "rank": 59,
+  "score": 11.7859,
+  "previous_rank": 58
+ },
+ {
+  "id": "511429d7-e3c9-4e17-b74c-d2c11e680e14",
+  "slug": "순천향대천안병원",
+  "name": "순천향대천안병원",
+  "rank": 60,
+  "score": 11.7715,
+  "previous_rank": 57
+ },
+ {
+  "id": "f7ac7aae-58c7-456c-be52-777816dfb4f3",
+  "slug": "유성웰니스재활병원",
+  "name": "유성웰니스재활병원",
+  "rank": 61,
+  "score": 11.6053,
+  "previous_rank": 73
+ },
+ {
+  "id": "dbd4bc60-64ff-4e0c-9730-bb947b8e083c",
+  "slug": "인하대병원",
+  "name": "인하대병원",
+  "rank": 62,
+  "score": 11.5111,
+  "previous_rank": 61
+ },
+ {
+  "id": "7067124c-bb69-4b52-92a5-ddb7490289bb",
+  "slug": "칠곡경북대병원",
+  "name": "칠곡경북대병원",
+  "rank": 63,
+  "score": 11.3709,
+  "previous_rank": 53
+ },
+ {
+  "id": "cb701041-9da7-420a-99aa-8a1f26be7a37",
+  "slug": "연세대학교-세브란스병원",
+  "name": "연세대학교 세브란스병원",
+  "rank": 64,
+  "score": 10.759,
+  "previous_rank": 47
+ },
+ {
+  "id": "f28308de-5bdb-4772-98e5-4fdb3ae8fa54",
+  "slug": "청담병원",
+  "name": "청담병원",
+  "rank": 65,
+  "score": 10.3129,
+  "previous_rank": 65
+ },
+ {
+  "id": "62f362f3-7662-4442-81c5-61adc860c6a1",
+  "slug": "서송병원",
+  "name": "서송병원",
+  "rank": 66,
+  "score": 10.1415,
+  "previous_rank": 62
+ },
+ {
+  "id": "64c5e884-ebc3-4db8-ae05-6a0dd181de00",
+  "slug": "국립중앙의료원-서울권역외상센터",
+  "name": "국립중앙의료원 서울권역외상센터",
+  "rank": 67,
+  "score": 9.8249,
+  "previous_rank": null
+ },
+ {
+  "id": "dbf8a08c-77a2-4c5e-80de-9b5be77566d6",
+  "slug": "안동병원",
+  "name": "안동병원",
+  "rank": 68,
+  "score": 9.6442,
+  "previous_rank": 59
+ },
+ {
+  "id": "12c57041-dc33-4672-a47f-bd543b49ad73",
+  "slug": "세브란스-심장혈관병원",
+  "name": "세브란스 심장혈관병원",
+  "rank": 69,
+  "score": 9.61,
+  "previous_rank": 81
+ },
+ {
+  "id": "38284f58-b113-4a47-8911-531c056a3cc8",
+  "slug": "충남대병원",
+  "name": "충남대병원",
+  "rank": 70,
+  "score": 9.5477,
+  "previous_rank": 69
+ },
+ {
+  "id": "6b96ada2-d366-447a-a3a6-60a1e0895c9a",
+  "slug": "하나병원-부산-사하구",
+  "name": "하나병원 (부산 사하구)",
+  "rank": 71,
+  "score": 9.407,
+  "previous_rank": 84
+ },
+ {
+  "id": "3730aacf-ce9c-4414-86f6-b9acb14b2388",
+  "slug": "인제대-해운대백병원",
+  "name": "인제대 해운대백병원",
+  "rank": 72,
+  "score": 9.341,
+  "previous_rank": 70
+ },
+ {
+  "id": "64759288-a644-4120-a7e7-e70ab1fcee7a",
+  "slug": "길병원",
+  "name": "길병원",
+  "rank": 73,
+  "score": 9.0353,
+  "previous_rank": 87
+ },
+ {
+  "id": "51ddf88f-e8be-4e28-a3f2-e43aeeb24813",
+  "slug": "강남세브란스병원",
+  "name": "강남세브란스병원",
+  "rank": 74,
+  "score": 8.9463,
+  "previous_rank": 60
+ },
+ {
+  "id": "0bc76fad-38f8-42fb-8bb0-cf25d34d6325",
+  "slug": "영남대학교병원",
+  "name": "영남대학교병원",
+  "rank": 75,
+  "score": 8.7427,
+  "previous_rank": 72
+ },
+ {
+  "id": "6d41f602-43c3-4eb8-af6a-aec9a18e3d1e",
+  "slug": "md-앤더슨-암-센터",
+  "name": "MD 앤더슨 암 센터",
+  "rank": 76,
+  "score": 8.7213,
+  "previous_rank": 94
+ },
+ {
+  "id": "58544bc1-c6cf-4d14-a2e0-f1473c9ddcd8",
+  "slug": "메모리얼-슬론-케터링",
+  "name": "메모리얼 슬론 케터링",
+  "rank": 77,
+  "score": 8.4614,
+  "previous_rank": 97
+ },
+ {
+  "id": "99ac2045-b923-4702-812b-90be0c3dffff",
+  "slug": "의정부성모병원",
+  "name": "의정부성모병원",
+  "rank": 78,
+  "score": 8.092,
+  "previous_rank": 88
+ },
+ {
+  "id": "90fbe8fa-b6ec-4e13-87c6-3fb794d068b2",
+  "slug": "부산항운병원",
+  "name": "부산항운병원",
+  "rank": 79,
+  "score": 8.0861,
+  "previous_rank": 63
+ },
+ {
+  "id": "f146cfbf-ea85-4c7a-b031-18fc3208cf5e",
+  "slug": "충북대병원",
+  "name": "충북대병원",
+  "rank": 80,
+  "score": 7.6155,
+  "previous_rank": 67
+ },
+ {
+  "id": "06a92bf5-353c-4c9a-92a6-485322a0b5fd",
+  "slug": "아주대병원",
+  "name": "아주대병원",
+  "rank": 81,
+  "score": 7.4477,
+  "previous_rank": 82
+ },
+ {
+  "id": "bc84fcaa-a12c-4ee8-b857-a5ca64a4af9c",
+  "slug": "목포한국병원",
+  "name": "목포한국병원",
+  "rank": 82,
+  "score": 7.3702,
+  "previous_rank": 83
+ },
+ {
+  "id": "e8a1382d-80e3-48e6-b49b-b7c241b61943",
+  "slug": "부산대학교병원-권역외상센터",
+  "name": "부산대학교병원 권역외상센터",
+  "rank": 83,
+  "score": 7.2468,
+  "previous_rank": 165
+ },
+ {
+  "id": "3af97494-b99a-43e0-8e93-2d09c47a2c85",
+  "slug": "가톨릭대학교-서울성모병원-암병원",
+  "name": "가톨릭대학교 서울성모병원 암병원",
+  "rank": 84,
+  "score": 7.2154,
+  "previous_rank": 85
+ },
+ {
+  "id": "d3962c1d-d640-4106-ab3f-5eeb92061ab3",
+  "slug": "이대목동병원",
+  "name": "이대목동병원",
+  "rank": 85,
+  "score": 6.3724,
+  "previous_rank": 92
+ },
+ {
+  "id": "bd21872c-44d1-4018-a2d4-b4797ecfdffc",
+  "slug": "일산중심재활병원",
+  "name": "일산중심재활병원",
+  "rank": 86,
+  "score": 6.3716,
+  "previous_rank": 93
+ },
+ {
+  "id": "0632e8fe-f76c-490d-bcb9-7793d33f5bd6",
+  "slug": "워크재활병원",
+  "name": "워크재활병원",
+  "rank": 87,
+  "score": 6.3517,
+  "previous_rank": 179
+ },
+ {
+  "id": "53412d82-6986-448c-97e9-9c43e16f962b",
+  "slug": "가톨릭대-인천성모병원",
+  "name": "가톨릭대 인천성모병원",
+  "rank": 88,
+  "score": 5.9711,
+  "previous_rank": 74
+ },
+ {
+  "id": "a88e2485-b733-4d95-8b49-dc68911a5b78",
+  "slug": "전북대병원",
+  "name": "전북대병원",
+  "rank": 89,
+  "score": 5.7508,
+  "previous_rank": 71
+ },
+ {
+  "id": "15538410-c11d-4502-ac30-23ff5c231599",
+  "slug": "화순전남대학교병원",
+  "name": "화순전남대학교병원",
+  "rank": 90,
+  "score": 5.6165,
+  "previous_rank": 112
+ },
+ {
+  "id": "8b0be0e2-06c6-4f48-a624-ab12a89031cb",
+  "slug": "근로복지공단-대구병원",
+  "name": "근로복지공단 대구병원",
+  "rank": 91,
+  "score": 5.4627,
+  "previous_rank": 182
+ },
+ {
+  "id": "4ecc2869-f0bd-4353-955b-78ed018a62e9",
+  "slug": "한강수병원",
+  "name": "한강수병원",
+  "rank": 92,
+  "score": 5.4599,
+  "previous_rank": 90
+ },
+ {
+  "id": "1c8be518-4e6b-4adc-a4bc-e3714760323e",
+  "slug": "연세항정외과의원",
+  "name": "연세항정외과의원",
+  "rank": 93,
+  "score": 5.3986,
+  "previous_rank": 101
+ },
+ {
+  "id": "2647765c-fa6f-435e-a2c8-f35700a3ed47",
+  "slug": "고려대안암병원",
+  "name": "고려대안암병원",
+  "rank": 94,
+  "score": 5.3912,
+  "previous_rank": 91
+ },
+ {
+  "id": "c2dd6f2f-ac6e-4c8c-8189-e8bf0ad5e0a2",
+  "slug": "강서송도병원",
+  "name": "강서송도병원",
+  "rank": 95,
+  "score": 5.3838,
+  "previous_rank": 68
+ },
+ {
+  "id": "51174040-b017-4b52-9a82-5f2fff6ee7a5",
+  "slug": "한양대학교병원",
+  "name": "한양대학교병원",
+  "rank": 96,
+  "score": 5.3502,
+  "previous_rank": 89
+ },
+ {
+  "id": "ef8c8161-5386-44fb-bcba-64c87e81f7bd",
+  "slug": "국립중앙의료원",
+  "name": "국립중앙의료원",
+  "rank": 97,
+  "score": 5.2901,
+  "previous_rank": 157
+ },
+ {
+  "id": "8262acbf-166a-47d7-beeb-58f0f4fa8516",
+  "slug": "베스트항외과의원",
+  "name": "베스트항외과의원",
+  "rank": 98,
+  "score": 5.2384,
+  "previous_rank": 103
+ },
+ {
+  "id": "c30d531b-2da0-4370-b7c3-720fca7b1b20",
+  "slug": "갑을구미재활병원",
+  "name": "갑을구미재활병원",
+  "rank": 99,
+  "score": 5.2264,
+  "previous_rank": 170
+ },
+ {
+  "id": "8988ab54-9a1a-4ee0-91da-9dd0dbd5ffbf",
+  "slug": "강동경희대병원",
+  "name": "강동경희대병원",
+  "rank": 100,
+  "score": 5.1772,
+  "previous_rank": 86
+ },
+ {
+  "id": "50c7d45a-f056-438c-ae33-f07a57b59763",
+  "slug": "동의의료원",
+  "name": "동의의료원",
+  "rank": 101,
+  "score": 5.0703,
+  "previous_rank": 167
+ },
+ {
+  "id": "0fe3c48d-582e-49d6-b8fd-3c83fa1d032c",
+  "slug": "nyu-langone-hospitals-2",
+  "name": "NYU Langone Hospitals",
+  "rank": 102,
+  "score": 5.005,
+  "previous_rank": 100
+ },
+ {
+  "id": "261f35ed-9565-478d-88ff-707e53348ec7",
+  "slug": "서울양병원",
+  "name": "서울양병원",
+  "rank": 103,
+  "score": 4.9936,
+  "previous_rank": 164
+ },
+ {
+  "id": "2b03e14b-0750-4e53-88c9-4335bf0933ef",
+  "slug": "을지대병원",
+  "name": "을지대병원",
+  "rank": 104,
+  "score": 4.9266,
+  "previous_rank": 96
+ },
+ {
+  "id": "d5263969-1257-47fb-a517-a83800c89ccf",
+  "slug": "경상대병원",
+  "name": "경상대병원",
+  "rank": 105,
+  "score": 4.8541,
+  "previous_rank": 77
+ },
+ {
+  "id": "4ae51d95-7876-46f7-ba8d-eda26fd13c6c",
+  "slug": "제주한라병원",
+  "name": "제주한라병원",
+  "rank": 106,
+  "score": 4.8035,
+  "previous_rank": 98
+ },
+ {
+  "id": "9a2b1e8f-592d-42ff-b475-208407cc5f91",
+  "slug": "경기-동국대일산병원",
+  "name": "경기 동국대일산병원",
+  "rank": 107,
+  "score": 4.8031,
+  "previous_rank": 80
+ },
+ {
+  "id": "126ae405-42f0-459f-b1f0-1f78b9334b41",
+  "slug": "서울대효병원",
+  "name": "서울대효병원",
+  "rank": 108,
+  "score": 4.75,
+  "previous_rank": null
+ },
+ {
+  "id": "6d110a34-2bcd-4a22-b746-1c5858cae2a4",
+  "slug": "울산병원",
+  "name": "울산병원",
+  "rank": 109,
+  "score": 4.75,
+  "previous_rank": 175
+ },
+ {
+  "id": "b20bd242-304a-4d52-963d-3f3466a37979",
+  "slug": "시화병원",
+  "name": "시화병원",
+  "rank": 110,
+  "score": 4.7457,
+  "previous_rank": 106
+ },
+ {
+  "id": "bd33d083-3d88-47c7-be6c-64d2f0abfd7e",
+  "slug": "유대항외과의원",
+  "name": "유대항외과의원",
+  "rank": 111,
+  "score": 4.7354,
+  "previous_rank": 107
+ },
+ {
+  "id": "db3f4cf7-fed8-489f-8be5-6fea81cd227f",
+  "slug": "파크사이드재활의학병원",
+  "name": "파크사이드재활의학병원",
+  "rank": 112,
+  "score": 4.7181,
+  "previous_rank": 155
+ },
+ {
+  "id": "5b00de46-1b61-4a76-9224-de19ac0dfef1",
+  "slug": "미추홀병원",
+  "name": "미추홀병원",
+  "rank": 113,
+  "score": 4.6117,
+  "previous_rank": 95
+ },
+ {
+  "id": "33c77bc4-c80e-4cbd-9524-59b8cce7879c",
+  "slug": "세종충남대학교병원",
+  "name": "세종충남대학교병원",
+  "rank": 114,
+  "score": 4.5342,
+  "previous_rank": 108
+ },
+ {
+  "id": "11ae0b95-840d-47cb-90cc-322d06c246cb",
+  "slug": "화순전남대병원",
+  "name": "화순전남대병원",
+  "rank": 115,
+  "score": 4.5031,
+  "previous_rank": 78
+ },
+ {
+  "id": "352cd053-caa2-4120-8b37-bd2f46814d12",
+  "slug": "건양대학교병원",
+  "name": "건양대학교병원",
+  "rank": 116,
+  "score": 4.4467,
+  "previous_rank": 109
+ },
+ {
+  "id": "16420426-2bca-4bd7-b549-a6a9d0cad307",
+  "slug": "분당차병원",
+  "name": "분당차병원",
+  "rank": 117,
+  "score": 4.1421,
+  "previous_rank": 146
+ },
+ {
+  "id": "a12a904e-b65d-4238-88d3-df138a34c1c4",
+  "slug": "송파드림재활병원",
+  "name": "송파드림재활병원",
+  "rank": 118,
+  "score": 4.1201,
+  "previous_rank": 79
+ },
+ {
+  "id": "38477f72-64a1-4d92-b62d-d2d4af74e5bd",
+  "slug": "일산복음재활병원",
+  "name": "일산복음재활병원",
+  "rank": 119,
+  "score": 4.0937,
+  "previous_rank": 114
+ },
+ {
+  "id": "3de7a76b-905a-405d-aa20-b52aa26c694c",
+  "slug": "명지병원",
+  "name": "명지병원",
+  "rank": 120,
+  "score": 4.0757,
+  "previous_rank": 172
+ },
+ {
+  "id": "6180b2fe-270c-4a07-927f-2d39865018aa",
+  "slug": "예스항외과의원",
+  "name": "예스항외과의원",
+  "rank": 121,
+  "score": 3.973,
+  "previous_rank": 117
+ },
+ {
+  "id": "ce2bcd9a-7abc-4253-9f08-83c898c4d5ff",
+  "slug": "휴앤유병원",
+  "name": "휴앤유병원",
+  "rank": 122,
+  "score": 3.9189,
+  "previous_rank": 118
+ },
+ {
+  "id": "a2c8c206-5bf4-432e-ada8-4f738000905d",
+  "slug": "강북삼성병원",
+  "name": "강북삼성병원",
+  "rank": 123,
+  "score": 3.8684,
+  "previous_rank": 125
+ },
+ {
+  "id": "0e2042b8-8f51-4f47-bcb5-11cf1de8fdaf",
+  "slug": "중앙대학교병원",
+  "name": "중앙대학교병원",
+  "rank": 124,
+  "score": 3.8638,
+  "previous_rank": 189
+ },
+ {
+  "id": "84a52880-105e-4286-a3ee-99b595af2473",
+  "slug": "대전화병원",
+  "name": "대전화병원",
+  "rank": 125,
+  "score": 3.8521,
+  "previous_rank": 116
+ },
+ {
+  "id": "c44186e1-deb9-4aae-a462-2773efa3538b",
+  "slug": "봄날의외과의원",
+  "name": "봄날의외과의원",
+  "rank": 126,
+  "score": 3.7961,
+  "previous_rank": 119
+ },
+ {
+  "id": "23e50e07-43b3-4b2f-ad33-f50c7a1b2d3d",
+  "slug": "강원대병원",
+  "name": "강원대병원",
+  "rank": 127,
+  "score": 3.7832,
+  "previous_rank": 76
+ },
+ {
+  "id": "f96c268a-6385-4bf7-b661-5cab2d1a629c",
+  "slug": "중앙대병원",
+  "name": "중앙대병원",
+  "rank": 128,
+  "score": 3.6787,
+  "previous_rank": 120
+ },
+ {
+  "id": "f3f15153-449c-4b00-b048-b698b3a638cb",
+  "slug": "분당티케이병원",
+  "name": "분당티케이병원",
+  "rank": 129,
+  "score": 3.674,
+  "previous_rank": 121
+ },
+ {
+  "id": "5916db8f-8318-4344-b530-ed8462a60166",
+  "slug": "순천향대병원-천안",
+  "name": "순천향대병원 (천안)",
+  "rank": 130,
+  "score": 3.651,
+  "previous_rank": 122
+ },
+ {
+  "id": "8a6a1fee-cec6-4204-97f8-9b9782e494ba",
+  "slug": "이화여자대학교-서울병원",
+  "name": "이화여자대학교 서울병원",
+  "rank": 131,
+  "score": 3.5149,
+  "previous_rank": 126
+ },
+ {
+  "id": "d3bfcb4f-cd1a-4bab-acea-f511e6ff229d",
+  "slug": "더블유항외과의원-종로점",
+  "name": "더블유항외과의원 종로점",
+  "rank": 132,
+  "score": 3.4044,
+  "previous_rank": 129
+ },
+ {
+  "id": "c37f7404-602b-4d6a-a1fc-157fcdeda2a0",
+  "slug": "서울특별시보라매병원",
+  "name": "서울특별시보라매병원",
+  "rank": 133,
+  "score": 3.3874,
+  "previous_rank": 130
+ },
+ {
+  "id": "d1f47fd9-27a5-4395-b5c1-bbe32a1f5507",
+  "slug": "서울대항유외과의원",
+  "name": "서울대항유외과의원",
+  "rank": 134,
+  "score": 3.354,
+  "previous_rank": 132
+ },
+ {
+  "id": "0ca8ac3e-24af-4c70-861f-c7f19ed2cc74",
+  "slug": "경상국립대병원",
+  "name": "경상국립대병원",
+  "rank": 135,
+  "score": 3.2944,
+  "previous_rank": 133
+ },
+ {
+  "id": "dbaf45ac-09c9-4abb-9f28-d231626a971a",
+  "slug": "중앙병원",
+  "name": "중앙병원",
+  "rank": 136,
+  "score": 3.2337,
+  "previous_rank": 137
+ },
+ {
+  "id": "1aa9995d-bd20-4e17-8dde-e3e91602ab49",
+  "slug": "천안충무병원",
+  "name": "천안충무병원",
+  "rank": 137,
+  "score": 3.2157,
+  "previous_rank": 115
+ },
+ {
+  "id": "c21bc88e-62f4-4a4a-ba71-9e27de418b61",
+  "slug": "삼성서울병원-심장뇌혈관병원",
+  "name": "삼성서울병원 심장뇌혈관병원",
+  "rank": 138,
+  "score": 3.2157,
+  "previous_rank": 139
+ },
+ {
+  "id": "68d84793-b500-4f67-a48b-a8c6f647fe47",
+  "slug": "한국병원",
+  "name": "한국병원",
+  "rank": 139,
+  "score": 3.1164,
+  "previous_rank": 141
+ },
+ {
+  "id": "1545c539-5666-431c-a3fa-2dc1b7419acc",
+  "slug": "해운대나눔과행복병원",
+  "name": "해운대나눔과행복병원",
+  "rank": 140,
+  "score": 3.0822,
+  "previous_rank": null
+ },
+ {
+  "id": "8d42463b-9053-4395-b205-9decd62523d9",
+  "slug": "가천대-길병원-인천-권역외상센터-인천",
+  "name": "가천대 길병원 인천 권역외상센터 (인천)",
+  "rank": 141,
+  "score": 3.0745,
+  "previous_rank": 142
+ },
+ {
+  "id": "e2bbde43-c472-45ed-8628-f8e04e835946",
+  "slug": "부민병원",
+  "name": "부민병원",
+  "rank": 142,
+  "score": 3.0214,
+  "previous_rank": 145
+ },
+ {
+  "id": "028ed59a-7d47-4bc0-90aa-140e558d73c5",
+  "slug": "더좋은병원",
+  "name": "더좋은병원",
+  "rank": 143,
+  "score": 3.0172,
+  "previous_rank": 205
+ },
+ {
+  "id": "3253de27-7e5d-4693-9f1c-0aef2f8313bc",
+  "slug": "세브란스병원-계열",
+  "name": "세브란스병원 계열",
+  "rank": 144,
+  "score": 2.9649,
+  "previous_rank": null
+ },
+ {
+  "id": "b8fd51e3-d79d-44e8-b32b-b9275f398995",
+  "slug": "창원경상국립대학교병원",
+  "name": "창원경상국립대학교병원",
+  "rank": 145,
+  "score": 2.9649,
+  "previous_rank": 147
+ },
+ {
+  "id": "40c3ba56-6819-4a20-b498-851d004aab27",
+  "slug": "경희의료원",
+  "name": "경희의료원",
+  "rank": 146,
+  "score": 2.9423,
+  "previous_rank": null
+ },
+ {
+  "id": "9522c1a5-b382-4245-9229-96d39e2b905d",
+  "slug": "항사랑병원",
+  "name": "항사랑병원",
+  "rank": 147,
+  "score": 2.9423,
+  "previous_rank": 149
+ },
+ {
+  "id": "4cd3e1e4-a4c4-44b9-a25d-102ace23d42e",
+  "slug": "브래덤기념병원",
+  "name": "브래덤기념병원",
+  "rank": 148,
+  "score": 2.7958,
+  "previous_rank": 152
+ },
+ {
+  "id": "b28b1f91-a18c-4784-bb3e-ba71b6b22624",
+  "slug": "울산대-협력병원인-서울아산병원",
+  "name": "울산대 협력병원인 서울아산병원",
+  "rank": 149,
+  "score": 2.7958,
+  "previous_rank": null
+ },
+ {
+  "id": "ea3dcdaf-0eba-4391-b5e1-e7bd51ae5a6f",
+  "slug": "새항운병원",
+  "name": "새항운병원",
+  "rank": 150,
+  "score": 2.7958,
+  "previous_rank": 153
+ },
+ {
+  "id": "e42570bc-2e53-4033-bb94-18d7e71ad742",
+  "slug": "서울병원-베스티안",
+  "name": "서울병원 (베스티안)",
+  "rank": 151,
+  "score": 2.708,
+  "previous_rank": null
+ },
+ {
+  "id": "6755b027-7bfa-4b7a-9d8e-65350fae98ce",
+  "slug": "조선대학교병원",
+  "name": "조선대학교병원",
+  "rank": 152,
+  "score": 2.6464,
+  "previous_rank": 156
+ },
+ {
+  "id": "42c293f7-1b90-4427-ad58-78491f7c202a",
+  "slug": "세종병원",
+  "name": "세종병원",
+  "rank": 153,
+  "score": 2.5744,
+  "previous_rank": 224
+ },
+ {
+  "id": "8847df49-a728-4591-b0aa-768ccc26fe61",
+  "slug": "근로복지공단-병원",
+  "name": "근로복지공단 병원",
+  "rank": 154,
+  "score": 2.5744,
+  "previous_rank": null
+ },
+ {
+  "id": "8e41c5f3-3e72-4697-b112-eb3608330743",
+  "slug": "cedars-sinai",
+  "name": "Cedars-Sinai",
+  "rank": 155,
+  "score": 2.5744,
+  "previous_rank": 158
+ },
+ {
+  "id": "8f1b8b2c-f8db-4b15-ba3d-4d4bb73fd1a2",
+  "slug": "남산병원",
+  "name": "남산병원",
+  "rank": 156,
+  "score": 2.5744,
+  "previous_rank": 159
+ },
+ {
+  "id": "2f18887e-acb2-4a42-bcb4-1427a98046e5",
+  "slug": "더블유항외과의원-강남점",
+  "name": "더블유항외과의원 강남점",
+  "rank": 157,
+  "score": 2.5742,
+  "previous_rank": 161
+ },
+ {
+  "id": "40206f9c-38a8-4990-924f-f2bbf57d6dd3",
+  "slug": "한일병원",
+  "name": "한일병원",
+  "rank": 158,
+  "score": 2.5438,
+  "previous_rank": 195
+ },
+ {
+  "id": "090966ec-30b8-4bdc-ba0b-1d44118a0ea2",
+  "slug": "서교외과의원",
+  "name": "서교외과의원",
+  "rank": 159,
+  "score": 2.4968,
+  "previous_rank": 163
+ },
+ {
+  "id": "3024d373-69a4-435b-9e18-9555c81c2caf",
+  "slug": "부산병원",
+  "name": "부산병원",
+  "rank": 160,
+  "score": 2.4968,
+  "previous_rank": null
+ },
+ {
+  "id": "74242380-f07a-4a0d-9fef-a8f73658ea57",
+  "slug": "세브란스병원-신촌-강남",
+  "name": "세브란스병원 (신촌 / 강남)",
+  "rank": 161,
+  "score": 2.4968,
+  "previous_rank": null
+ },
+ {
+  "id": "2a2f18c7-e49d-4d05-a64e-f6427ab2baea",
+  "slug": "대전재활병원",
+  "name": "대전재활병원",
+  "rank": 162,
+  "score": 2.4959,
+  "previous_rank": 166
+ },
+ {
+  "id": "73f65743-050e-4995-99cf-23c7c44378e6",
+  "slug": "pmc박병원",
+  "name": "PMC박병원",
+  "rank": 163,
+  "score": 2.4959,
+  "previous_rank": null
+ },
+ {
+  "id": "48a73fb3-f845-47bc-8443-adcf7ee8ef72",
+  "slug": "위대항병원",
+  "name": "위대항병원",
+  "rank": 164,
+  "score": 2.4389,
+  "previous_rank": 198
+ },
+ {
+  "id": "aee475dd-b05d-41aa-afeb-88faf7b2fc9f",
+  "slug": "연세의료원",
+  "name": "연세의료원",
+  "rank": 165,
+  "score": 2.4306,
+  "previous_rank": null
+ },
+ {
+  "id": "fe478e9a-83cf-4ce8-9e10-db7c1d8d280c",
+  "slug": "광개토병원",
+  "name": "광개토병원",
+  "rank": 166,
+  "score": 2.4017,
+  "previous_rank": 173
+ },
+ {
+  "id": "27c0a7e2-f4f4-4d42-ba9e-6e376740c7ff",
+  "slug": "원광대학교병원",
+  "name": "원광대학교병원",
+  "rank": 167,
+  "score": 2.3774,
+  "previous_rank": 162
+ },
+ {
+  "id": "3cb8306e-8716-4b97-b535-70cdac8477a7",
+  "slug": "더명품재활병원",
+  "name": "더명품재활병원",
+  "rank": 168,
+  "score": 2.375,
+  "previous_rank": 174
+ },
+ {
+  "id": "4ddfdc4e-e4b7-4fa6-a569-271e3e4319e1",
+  "slug": "대전항외과",
+  "name": "대전항외과",
+  "rank": 169,
+  "score": 2.3646,
+  "previous_rank": 127
+ },
+ {
+  "id": "acb69431-5379-448d-b186-9689e7d980fe",
+  "slug": "열린외과병원",
+  "name": "열린외과병원",
+  "rank": 170,
+  "score": 2.3336,
+  "previous_rank": 199
+ },
+ {
+  "id": "79df035f-ab15-425f-9e55-6fe6f78a29ba",
+  "slug": "동강병원",
+  "name": "동강병원",
+  "rank": 171,
+  "score": 2.3268,
+  "previous_rank": 134
+ },
+ {
+  "id": "e155ba54-bb10-444b-aae7-eb7a1c274f63",
+  "slug": "경북권역재활병원-경산",
+  "name": "경북권역재활병원 (경산)",
+  "rank": 172,
+  "score": 2.3268,
+  "previous_rank": 113
+ },
+ {
+  "id": "043d07a0-4998-436b-bd6c-c27a54a7690b",
+  "slug": "연세송도외과의원",
+  "name": "연세송도외과의원",
+  "rank": 173,
+  "score": 2.3019,
+  "previous_rank": 178
+ },
+ {
+  "id": "66de4a3a-122e-4e19-b4eb-fccb8d77119d",
+  "slug": "가톨릭대-대전성모병원",
+  "name": "가톨릭대 대전성모병원",
+  "rank": 174,
+  "score": 2.2846,
+  "previous_rank": 180
+ },
+ {
+  "id": "c1ab9339-4aa0-433c-bade-2f1455d41221",
+  "slug": "부산항도병원",
+  "name": "부산항도병원",
+  "rank": 175,
+  "score": 2.2495,
+  "previous_rank": null
+ },
+ {
+  "id": "a899b0b0-9e44-4ccb-a262-2310a30e9c43",
+  "slug": "건강보험심사평가원",
+  "name": "건강보험심사평가원",
+  "rank": 176,
+  "score": 2.1679,
+  "previous_rank": null
+ },
+ {
+  "id": "73ffcfa2-30a7-4625-a5d9-fa1d2f96dd6d",
+  "slug": "제주대학교병원",
+  "name": "제주대학교병원",
+  "rank": 177,
+  "score": 2.1551,
+  "previous_rank": 110
+ },
+ {
+  "id": "82e098d9-7eb5-4d5e-bed5-3d1decbe614a",
+  "slug": "응급의료정보센터",
+  "name": "응급의료정보센터",
+  "rank": 178,
+  "score": 2.1296,
+  "previous_rank": 186
+ },
+ {
+  "id": "83b23523-7172-4ef2-b0ca-d8cdeca97b3a",
+  "slug": "경희대학교병원",
+  "name": "경희대학교병원",
+  "rank": 179,
+  "score": 2.0468,
+  "previous_rank": 229
+ },
+ {
+  "id": "05329412-fb12-4492-8c76-0069420e6b7b",
+  "slug": "이화여대-의료원",
+  "name": "이화여대 의료원",
+  "rank": 180,
+  "score": 2.0278,
+  "previous_rank": 187
+ },
+ {
+  "id": "6d6fa283-9de4-4d6a-91c1-09b57a292e7d",
+  "slug": "보라매병원",
+  "name": "보라매병원",
+  "rank": 181,
+  "score": 2,
+  "previous_rank": 99
+ },
+ {
+  "id": "e890f931-b807-460c-8c8a-60b7a98ea338",
+  "slug": "큰솔병원-부산-경남",
+  "name": "큰솔병원 (부산·경남)",
+  "rank": 182,
+  "score": 1.9594,
+  "previous_rank": null
+ },
+ {
+  "id": "9e798882-f1ba-4a98-af81-fc54b7186347",
+  "slug": "대구보건대병원",
+  "name": "대구보건대병원",
+  "rank": 183,
+  "score": 1.9238,
+  "previous_rank": null
+ },
+ {
+  "id": "548f46e7-ef45-493c-8e57-f90370178ae7",
+  "slug": "건국대학교병원",
+  "name": "건국대학교병원",
+  "rank": 184,
+  "score": 1.8922,
+  "previous_rank": 188
+ },
+ {
+  "id": "09b2ddc3-9dd6-4d94-9ecf-4802b4e4c024",
+  "slug": "호남권역재활병원",
+  "name": "호남권역재활병원",
+  "rank": 185,
+  "score": 1.8638,
+  "previous_rank": null
+ },
+ {
+  "id": "88337080-19eb-4083-939b-24e95d68fa40",
+  "slug": "아이엠재활병원",
+  "name": "아이엠재활병원",
+  "rank": 186,
+  "score": 1.8382,
+  "previous_rank": null
+ },
+ {
+  "id": "7c5b7c38-d172-4ce4-95f2-8fe3097acbf2",
+  "slug": "다빈치병원-대전-충청",
+  "name": "다빈치병원 (대전·충청)",
+  "rank": 187,
+  "score": 1.8148,
+  "previous_rank": null
+ },
+ {
+  "id": "7caee243-df42-42be-ab07-de3fcff9ab14",
+  "slug": "강남항외과의원",
+  "name": "강남항외과의원",
+  "rank": 188,
+  "score": 1.5372,
+  "previous_rank": 190
+ },
+ {
+  "id": "9bc2b066-5102-42a6-a775-87de4b8e8a50",
+  "slug": "전북대학교병원",
+  "name": "전북대학교병원",
+  "rank": 189,
+  "score": 1.5372,
+  "previous_rank": 191
+ },
+ {
+  "id": "ffd9fe21-f3c2-48aa-9201-077e4f610319",
+  "slug": "더블유항외과의원-용산점",
+  "name": "더블유항외과의원 용산점",
+  "rank": 190,
+  "score": 1.5372,
+  "previous_rank": 192
+ },
+ {
+  "id": "33e4f58b-cf57-481f-a837-650d8cadf22c",
+  "slug": "w항외과-종로",
+  "name": "W항외과 종로",
+  "rank": 191,
+  "score": 1.5232,
+  "previous_rank": 143
+ },
+ {
+  "id": "ca85f7fe-eecc-4587-9591-2604a7213b02",
+  "slug": "365항외과의원",
+  "name": "365항외과의원",
+  "rank": 192,
+  "score": 1.354,
+  "previous_rank": 193
+ },
+ {
+  "id": "cbc1adec-3057-431c-9c58-da95d1d6a0cd",
+  "slug": "국제성모병원",
+  "name": "국제성모병원",
+  "rank": 193,
+  "score": 1.354,
+  "previous_rank": 194
+ },
+ {
+  "id": "154c6e59-921b-4ff8-b8b5-bb579e16604a",
+  "slug": "연세항맥병원",
+  "name": "연세항맥병원",
+  "rank": 194,
+  "score": 1.2484,
+  "previous_rank": 196
+ },
+ {
+  "id": "d5f21fe5-d265-4710-b998-581da98df704",
+  "slug": "로체스터재활병원-경기-용인",
+  "name": "로체스터재활병원 (경기 용인)",
+  "rank": 195,
+  "score": 1.1823,
+  "previous_rank": null
+ },
+ {
+  "id": "3d7fa947-65b8-454a-ac54-03e2851958b4",
+  "slug": "파주시티재활병원",
+  "name": "파주시티재활병원",
+  "rank": 196,
+  "score": 1.1772,
+  "previous_rank": 200
+ },
+ {
+  "id": "d7ceaa40-5087-4064-b3f6-9eb199c708e8",
+  "slug": "굿모닝함운외과의원",
+  "name": "굿모닝함운외과의원",
+  "rank": 197,
+  "score": 1.1772,
+  "previous_rank": 203
+ },
+ {
+  "id": "e688e6d9-75b7-4575-b3a7-d734a30113e2",
+  "slug": "대전치질-삼성외과의원",
+  "name": "대전치질 삼성외과의원",
+  "rank": 198,
+  "score": 1.1513,
+  "previous_rank": 181
+ },
+ {
+  "id": "11e92d9a-00b1-4c2a-9896-f0cd96bfab3c",
+  "slug": "사회복지법인-성화-대전재활병원",
+  "name": "사회복지법인 성화 대전재활병원",
+  "rank": 199,
+  "score": 1.125,
+  "previous_rank": null
+ },
+ {
+  "id": "4ee7e611-23c2-4fe2-af52-24c9a51d9b53",
+  "slug": "모두닥",
+  "name": "모두닥",
+  "rank": 200,
+  "score": 1.125,
+  "previous_rank": null
+ },
+ {
+  "id": "150e6eb4-3fbe-4315-aaec-9df1b40c637a",
+  "slug": "상계백병원",
+  "name": "상계백병원",
+  "rank": 201,
+  "score": 1.1248,
+  "previous_rank": 206
+ },
+ {
+  "id": "a646c1f1-b639-469e-b911-d7601aa9faef",
+  "slug": "연세재활의학과의원",
+  "name": "연세재활의학과의원",
+  "rank": 202,
+  "score": 1.1248,
+  "previous_rank": 208
+ },
+ {
+  "id": "b460d12f-6f4a-4cc6-84ad-c544db9d5318",
+  "slug": "향문외과의원",
+  "name": "향문외과의원",
+  "rank": 203,
+  "score": 1.1248,
+  "previous_rank": 209
+ },
+ {
+  "id": "ca61e2ae-b424-4295-8cf6-ebb1d46108b2",
+  "slug": "강동삼성재활의학과병원",
+  "name": "강동삼성재활의학과병원",
+  "rank": 204,
+  "score": 1.1248,
+  "previous_rank": null
+ },
+ {
+  "id": "c8953de3-3163-491d-bfb5-03a23a9429ed",
+  "slug": "유앤미재활의학과의원",
+  "name": "유앤미재활의학과의원",
+  "rank": 205,
+  "score": 1.084,
+  "previous_rank": 212
+ },
+ {
+  "id": "cdf61e30-6bb8-4363-b82f-5cddc9a35c10",
+  "slug": "연세학문외과의원",
+  "name": "연세학문외과의원",
+  "rank": 206,
+  "score": 1.084,
+  "previous_rank": 213
+ },
+ {
+  "id": "da75a285-79a2-4b43-a801-814294ca9f80",
+  "slug": "제이에스항외과의원",
+  "name": "제이에스항외과의원",
+  "rank": 207,
+  "score": 1.084,
+  "previous_rank": 214
+ },
+ {
+  "id": "a43753ee-b77b-49df-8c9d-b85d446828c0",
+  "slug": "이대서울병원",
+  "name": "이대서울병원",
+  "rank": 208,
+  "score": 1.0644,
+  "previous_rank": 104
+ },
+ {
+  "id": "6987d38e-cd1c-46d9-953f-9bfa8491d466",
+  "slug": "더원외과의원",
+  "name": "더원외과의원",
+  "rank": 209,
+  "score": 1.0509,
+  "previous_rank": 218
+ },
+ {
+  "id": "452b06cb-380a-447e-ad3c-0397ed5a619a",
+  "slug": "서울영재활의학과의원",
+  "name": "서울영재활의학과의원",
+  "rank": 210,
+  "score": 1.0234,
+  "previous_rank": 221
+ },
+ {
+  "id": "7ded5260-b8fd-4ae9-94db-c2cc0025d8e0",
+  "slug": "본항외과의원",
+  "name": "본항외과의원",
+  "rank": 211,
+  "score": 1.0234,
+  "previous_rank": 171
+ },
+ {
+  "id": "41e926dc-8c90-4685-bfab-630bcc49cf27",
+  "slug": "김앤정외과의원",
+  "name": "김앤정외과의원",
+  "rank": 212,
+  "score": 1,
+  "previous_rank": 223
+ },
+ {
+  "id": "6c099394-6076-49a5-b764-a996d274ded3",
+  "slug": "서울믿음재활의학과의원",
+  "name": "서울믿음재활의학과의원",
+  "rank": 213,
+  "score": 1,
+  "previous_rank": 225
+ },
+ {
+  "id": "25859113-1e10-4da1-9fd5-60b34a860bd5",
+  "slug": "성가롤로병원",
+  "name": "성가롤로병원",
+  "rank": 214,
+  "score": 0.9083,
+  "previous_rank": 232
+ }
+]

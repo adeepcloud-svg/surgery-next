@@ -1,0 +1,2330 @@
+[
+ {
+  "id": "526208f6-309d-48b2-8a48-e31c4e78df1e",
+  "slug": "좋은습관-pt",
+  "name": "좋은습관 PT",
+  "rank": 1,
+  "score": 75.0513,
+  "previous_rank": 1
+ },
+ {
+  "id": "613095ab-d94b-4a26-9d3f-e563ffd5e815",
+  "slug": "pt-one",
+  "name": "PT ONE",
+  "rank": 2,
+  "score": 50.1714,
+  "previous_rank": 2
+ },
+ {
+  "id": "3730943d-8f78-42fd-9d0a-65f5154dee17",
+  "slug": "더채움-pt-studio",
+  "name": "더채움 PT STUDIO",
+  "rank": 3,
+  "score": 45.1428,
+  "previous_rank": 4
+ },
+ {
+  "id": "1e4f428d-e790-4c72-a374-a9ca980ae62c",
+  "slug": "스포애니",
+  "name": "스포애니",
+  "rank": 4,
+  "score": 36.1219,
+  "previous_rank": 3
+ },
+ {
+  "id": "9fe4ccef-6829-41f1-99c3-2dfda55c657a",
+  "slug": "pt-스튜디오-리온-왕십리점",
+  "name": "PT 스튜디오 리온 (왕십리점)",
+  "rank": 5,
+  "score": 31.6188,
+  "previous_rank": 5
+ },
+ {
+  "id": "dca6b95a-673a-4880-ba9d-61b2708a9cd1",
+  "slug": "피지오스튜디오",
+  "name": "피지오스튜디오",
+  "rank": 6,
+  "score": 29.8461,
+  "previous_rank": 8
+ },
+ {
+  "id": "4b5051b5-f5eb-4198-90cf-812cf8bd15a9",
+  "slug": "에이블짐",
+  "name": "에이블짐",
+  "rank": 7,
+  "score": 26.6524,
+  "previous_rank": 7
+ },
+ {
+  "id": "3c88d86e-fcc7-46a1-b980-7a8597c51d58",
+  "slug": "무브먼트하우스",
+  "name": "무브먼트하우스",
+  "rank": 8,
+  "score": 26.1373,
+  "previous_rank": 6
+ },
+ {
+  "id": "da15eb0a-5628-41a1-9e29-598d9469ac96",
+  "slug": "포그로스",
+  "name": "포그로스",
+  "rank": 9,
+  "score": 25.0475,
+  "previous_rank": 10
+ },
+ {
+  "id": "4f8fd2e3-6f1a-4618-90f4-5a716282a33a",
+  "slug": "파프짐",
+  "name": "파프짐",
+  "rank": 10,
+  "score": 24.5771,
+  "previous_rank": 20
+ },
+ {
+  "id": "02a5746d-fde3-4905-8a09-0349a1a37680",
+  "slug": "휘트니스피플-우먼",
+  "name": "휘트니스피플 우먼",
+  "rank": 11,
+  "score": 24.2236,
+  "previous_rank": 11
+ },
+ {
+  "id": "e32f48e6-16d7-408a-8a81-0907fa703510",
+  "slug": "파프짐-pafgym",
+  "name": "파프짐(PAFGYM)",
+  "rank": 12,
+  "score": 18.75,
+  "previous_rank": 12
+ },
+ {
+  "id": "78ca76d2-c6db-4aa9-bc1e-9440eeace7a1",
+  "slug": "베러모션pt스튜디오-장항점",
+  "name": "베러모션PT스튜디오 장항점",
+  "rank": 13,
+  "score": 18.6678,
+  "previous_rank": 9
+ },
+ {
+  "id": "3cf1a40d-c2c1-40b9-8a15-c9648fe06c8c",
+  "slug": "어우러짐-pt-studio",
+  "name": "어우러짐 PT STUDIO",
+  "rank": 14,
+  "score": 15.6469,
+  "previous_rank": 54
+ },
+ {
+  "id": "a0327ca7-e6bc-4913-ac68-76ff114874ec",
+  "slug": "시나브로-재활운동전문스튜디오-광주점",
+  "name": "시나브로 재활운동전문스튜디오 광주점",
+  "rank": 15,
+  "score": 14.8315,
+  "previous_rank": 26
+ },
+ {
+  "id": "f210b5ba-de87-4f88-b405-e837a68f5cbd",
+  "slug": "리얼무브먼트-pt",
+  "name": "리얼무브먼트 PT",
+  "rank": 16,
+  "score": 13.7294,
+  "previous_rank": 23
+ },
+ {
+  "id": "e2c7c2ce-748e-4649-a7b5-cb34e829f6a3",
+  "slug": "바른몸pt스튜디오",
+  "name": "바른몸PT스튜디오",
+  "rank": 17,
+  "score": 13.2294,
+  "previous_rank": 50
+ },
+ {
+  "id": "1a781c0d-d28d-4ae3-8552-89e134b52083",
+  "slug": "리핏트레이닝센터-의정부-pt-민락점",
+  "name": "리핏트레이닝센터 의정부 PT 민락점",
+  "rank": 18,
+  "score": 12.7157,
+  "previous_rank": 19
+ },
+ {
+  "id": "9a857d7b-46a3-4151-9ecf-ca0af12f37aa",
+  "slug": "랜스앤제이",
+  "name": "랜스앤제이",
+  "rank": 19,
+  "score": 12.4195,
+  "previous_rank": 39
+ },
+ {
+  "id": "9f3745f8-e4d2-4edb-904e-04f3e18d3ad6",
+  "slug": "레몬짐",
+  "name": "레몬짐",
+  "rank": 20,
+  "score": 12.1411,
+  "previous_rank": 25
+ },
+ {
+  "id": "5e697879-479d-46f3-acfb-07480b43fd0a",
+  "slug": "우리짐",
+  "name": "우리짐",
+  "rank": 21,
+  "score": 12.0337,
+  "previous_rank": 22
+ },
+ {
+  "id": "462920c3-6b87-4e80-9117-ff4f92f636cf",
+  "slug": "머슬멜로우-pt-studio-파주",
+  "name": "머슬멜로우 PT Studio (파주)",
+  "rank": 22,
+  "score": 11.7723,
+  "previous_rank": 27
+ },
+ {
+  "id": "51ee6063-4625-4454-bf70-bb7c2c66da4f",
+  "slug": "핏라밸-여성전용",
+  "name": "핏라밸 여성전용",
+  "rank": 23,
+  "score": 11.5107,
+  "previous_rank": 77
+ },
+ {
+  "id": "0b30b108-fbc0-4b0d-b846-fac81cd12d8c",
+  "slug": "망고짐",
+  "name": "망고짐",
+  "rank": 24,
+  "score": 11.4554,
+  "previous_rank": 28
+ },
+ {
+  "id": "7476cead-2088-459b-b404-6a164233d4e9",
+  "slug": "패스트파이브",
+  "name": "패스트파이브",
+  "rank": 25,
+  "score": 10.5627,
+  "previous_rank": 62
+ },
+ {
+  "id": "0016b91a-3353-4794-8659-a15ce0c64dff",
+  "slug": "club-pilates-2",
+  "name": "Club Pilates",
+  "rank": 26,
+  "score": 10.5401,
+  "previous_rank": 17
+ },
+ {
+  "id": "ddc3cd2b-8f43-4e30-96ea-fb41b5ed9161",
+  "slug": "t-lab",
+  "name": "T Lab",
+  "rank": 27,
+  "score": 10.3579,
+  "previous_rank": 63
+ },
+ {
+  "id": "0886a67b-69ed-48b2-b529-766418f36dd9",
+  "slug": "바디채널",
+  "name": "바디채널",
+  "rank": 28,
+  "score": 9.9705,
+  "previous_rank": 41
+ },
+ {
+  "id": "085165a7-3ec4-4367-a6e9-9c6afef1b31e",
+  "slug": "어스트레이닝스튜디오",
+  "name": "어스트레이닝스튜디오",
+  "rank": 29,
+  "score": 9.662,
+  "previous_rank": 30
+ },
+ {
+  "id": "8a7ba6ba-4fbd-4690-ab8f-2ecaf1ab9a5a",
+  "slug": "에이펙스이엠에스-스튜디오",
+  "name": "에이펙스이엠에스 스튜디오",
+  "rank": 30,
+  "score": 9.6427,
+  "previous_rank": 13
+ },
+ {
+  "id": "7d49acc8-fcf9-4dd1-bd02-9d470c394ab7",
+  "slug": "바른pt스튜디오",
+  "name": "바른PT스튜디오",
+  "rank": 31,
+  "score": 9.5,
+  "previous_rank": 120
+ },
+ {
+  "id": "a76408e8-d75c-4cd9-8779-ddad76861920",
+  "slug": "공감pt여성전용공간-마곡점",
+  "name": "공감PT여성전용공간 마곡점",
+  "rank": 32,
+  "score": 9.5,
+  "previous_rank": 36
+ },
+ {
+  "id": "c1b5bc24-834d-4b1e-a5af-f92002a847fb",
+  "slug": "더채움pt스튜디오",
+  "name": "더채움PT스튜디오",
+  "rank": 33,
+  "score": 9.5,
+  "previous_rank": 18
+ },
+ {
+  "id": "fb9cf049-9965-4996-a127-9cb3c81d9ab0",
+  "slug": "더겟업-pt-studio",
+  "name": "더겟업 PT STUDIO",
+  "rank": 34,
+  "score": 9.5,
+  "previous_rank": 37
+ },
+ {
+  "id": "1a02d2fc-cbce-46d3-8f97-d85cc3680519",
+  "slug": "youfit-pt-studio",
+  "name": "YOUFIT PT studio",
+  "rank": 35,
+  "score": 9.4411,
+  "previous_rank": 72
+ },
+ {
+  "id": "d57d73c9-8c65-40c8-836f-16083b205f08",
+  "slug": "다짐-多gym",
+  "name": "다짐(多Gym)",
+  "rank": 36,
+  "score": 9.3669,
+  "previous_rank": 16
+ },
+ {
+  "id": "2a4b0e50-48bc-4383-a35d-4497908b22c1",
+  "slug": "피지오스튜디오-필라테스-pt-송도점",
+  "name": "피지오스튜디오 필라테스 & PT 송도점",
+  "rank": 37,
+  "score": 9.3391,
+  "previous_rank": 79
+ },
+ {
+  "id": "fd50ba4b-d025-4644-b360-63cbf019f0eb",
+  "slug": "바비스튜디오",
+  "name": "바비스튜디오",
+  "rank": 38,
+  "score": 8.8664,
+  "previous_rank": 40
+ },
+ {
+  "id": "78374448-6103-4ef0-b45c-75d240087e7a",
+  "slug": "도넛-pt-헬스-스튜디오-여성전용",
+  "name": "도넛 PT&헬스 스튜디오 여성전용",
+  "rank": 39,
+  "score": 8.6133,
+  "previous_rank": 34
+ },
+ {
+  "id": "aa3fd5fe-925e-4de9-9860-2a421c0ed333",
+  "slug": "커브스",
+  "name": "커브스",
+  "rank": 40,
+  "score": 8.3988,
+  "previous_rank": 109
+ },
+ {
+  "id": "a462e7e7-443f-4be8-bd0e-28edcb308f2d",
+  "slug": "쎈pt-여성전용-인천도화점",
+  "name": "쎈PT 여성전용 인천도화점",
+  "rank": 41,
+  "score": 8.2207,
+  "previous_rank": 31
+ },
+ {
+  "id": "836c7dfc-dea1-41b1-89bf-1ddb55ddac36",
+  "slug": "채움-피트니스",
+  "name": "채움 피트니스",
+  "rank": 42,
+  "score": 8.1958,
+  "previous_rank": 55
+ },
+ {
+  "id": "8e4eb26c-e3dd-4936-a523-d2b37e2409f9",
+  "slug": "망원-에스라인피티스튜디오",
+  "name": "망원 에스라인피티스튜디오",
+  "rank": 43,
+  "score": 8.1366,
+  "previous_rank": 47
+ },
+ {
+  "id": "024257bd-4cb2-40b8-b8cd-d6ef4cc681cc",
+  "slug": "원스핏-레이디-송죽점",
+  "name": "원스핏 레이디 송죽점",
+  "rank": 44,
+  "score": 8.0087,
+  "previous_rank": 24
+ },
+ {
+  "id": "57f83bfb-92a3-4660-9509-6133e95e3f88",
+  "slug": "메이저리티-pt-스튜디오-네이버",
+  "name": "메이저리티 PT 스튜디오 네이버",
+  "rank": 45,
+  "score": 8.0087,
+  "previous_rank": 81
+ },
+ {
+  "id": "6769f51b-6ef9-4f9d-9649-682c4a82a4ca",
+  "slug": "빛나는pt스튜디오-행신점",
+  "name": "빛나는PT스튜디오 행신점",
+  "rank": 46,
+  "score": 7.8455,
+  "previous_rank": 44
+ },
+ {
+  "id": "50070f51-c63d-4a21-8552-483482bf3a5f",
+  "slug": "오엘크루-백석역점",
+  "name": "오엘크루 백석역점",
+  "rank": 47,
+  "score": 7.7854,
+  "previous_rank": 15
+ },
+ {
+  "id": "5ff51823-1056-44b9-af8f-9cf0fd331cfd",
+  "slug": "나아짐pt",
+  "name": "나아짐PT",
+  "rank": 48,
+  "score": 7.7854,
+  "previous_rank": 119
+ },
+ {
+  "id": "6734675f-0802-47ea-9751-98966d9ee1f1",
+  "slug": "와이짐강남점",
+  "name": "와이짐강남점",
+  "rank": 49,
+  "score": 7.7854,
+  "previous_rank": 21
+ },
+ {
+  "id": "70d3276e-a20c-4f7f-8786-21adc033d25a",
+  "slug": "소마플로우-pt-스튜디오",
+  "name": "소마플로우 PT 스튜디오",
+  "rank": 50,
+  "score": 7.7854,
+  "previous_rank": 45
+ },
+ {
+  "id": "1e5251b3-4809-47d3-bd45-1db2a499d0b9",
+  "slug": "여운핏",
+  "name": "여운핏",
+  "rank": 51,
+  "score": 7.7167,
+  "previous_rank": 49
+ },
+ {
+  "id": "98fd6d56-0eae-4271-9c9c-4793369022dc",
+  "slug": "김현제pt",
+  "name": "김현제pt",
+  "rank": 52,
+  "score": 7.7149,
+  "previous_rank": 29
+ },
+ {
+  "id": "dcbad92d-8aa3-47e7-af04-47d47d79d9e5",
+  "slug": "좋은-움직임-연구소",
+  "name": "좋은 움직임 연구소",
+  "rank": 53,
+  "score": 7.7015,
+  "previous_rank": 48
+ },
+ {
+  "id": "e7926656-c979-4649-8ffe-9bd5a6d057fd",
+  "slug": "인생바디pt",
+  "name": "인생바디PT",
+  "rank": 54,
+  "score": 7.2771,
+  "previous_rank": 123
+ },
+ {
+  "id": "8aa6cd84-e490-4be7-881b-0eb447049ef6",
+  "slug": "핏플랜",
+  "name": "핏플랜",
+  "rank": 55,
+  "score": 7.0745,
+  "previous_rank": 57
+ },
+ {
+  "id": "af1be1e0-39e4-4825-8db7-2ddaf14f92d1",
+  "slug": "로그짐",
+  "name": "로그짐",
+  "rank": 56,
+  "score": 7.0745,
+  "previous_rank": 58
+ },
+ {
+  "id": "b176dff2-ec3f-4731-acaf-4f3f0f0ada81",
+  "slug": "짐피닉스",
+  "name": "짐피닉스",
+  "rank": 57,
+  "score": 7.0745,
+  "previous_rank": 171
+ },
+ {
+  "id": "48412892-eeb0-4349-8711-c81efde26e06",
+  "slug": "트렌디우먼휘트니스-청량리역점",
+  "name": "트렌디우먼휘트니스 청량리역점",
+  "rank": 58,
+  "score": 6.9735,
+  "previous_rank": 66
+ },
+ {
+  "id": "aee18e84-45a7-431c-8dd9-8e74b2291be7",
+  "slug": "다짐",
+  "name": "다짐",
+  "rank": 59,
+  "score": 6.8971,
+  "previous_rank": 64
+ },
+ {
+  "id": "004b3ec7-8e24-4746-ad9f-333c71bc89e6",
+  "slug": "비비드짐-여성전용pt-양재역",
+  "name": "비비드짐 여성전용PT 양재역",
+  "rank": 60,
+  "score": 6.827,
+  "previous_rank": 88
+ },
+ {
+  "id": "10492b5e-d8cc-4121-b28d-bb1ec3d89815",
+  "slug": "오늘부터핏-pt",
+  "name": "오늘부터핏 PT",
+  "rank": 61,
+  "score": 6.75,
+  "previous_rank": 46
+ },
+ {
+  "id": "5d2b4881-7ffb-4bb6-aadc-9d6e552ce9f6",
+  "slug": "트렌드짐",
+  "name": "트렌드짐",
+  "rank": 62,
+  "score": 6.6159,
+  "previous_rank": 173
+ },
+ {
+  "id": "c46ea5d3-e11e-429c-a114-08eff6764cb8",
+  "slug": "카카오맵",
+  "name": "카카오맵",
+  "rank": 63,
+  "score": 6.6159,
+  "previous_rank": 67
+ },
+ {
+  "id": "af28c1af-372d-4aee-b58d-d4ffa0dbc4ff",
+  "slug": "f45",
+  "name": "F45",
+  "rank": 64,
+  "score": 6.5938,
+  "previous_rank": 32
+ },
+ {
+  "id": "7047a54a-dc02-4dd6-bd3e-5a4e39ae94b1",
+  "slug": "운동닥터",
+  "name": "운동닥터",
+  "rank": 65,
+  "score": 6.5392,
+  "previous_rank": 14
+ },
+ {
+  "id": "ddbc81ee-4725-44d1-b0ce-35501484e727",
+  "slug": "마이핏-스튜디오",
+  "name": "마이핏 스튜디오",
+  "rank": 66,
+  "score": 6.4674,
+  "previous_rank": 35
+ },
+ {
+  "id": "77c5e5f2-2713-4842-afd6-aed31dc7e6c6",
+  "slug": "여성전용-pt-쓰리핏스튜디오",
+  "name": "여성전용 PT 쓰리핏스튜디오",
+  "rank": 67,
+  "score": 6.3865,
+  "previous_rank": 91
+ },
+ {
+  "id": "fdeef96b-6119-4cf5-b8e6-d26b8d2b28ae",
+  "slug": "네이버-예약",
+  "name": "네이버 예약",
+  "rank": 68,
+  "score": 6.3544,
+  "previous_rank": 52
+ },
+ {
+  "id": "9209d012-45f3-494f-879c-f22839be3d4f",
+  "slug": "네이버-지도",
+  "name": "네이버 지도",
+  "rank": 69,
+  "score": 6.2902,
+  "previous_rank": 163
+ },
+ {
+  "id": "b832d8c6-f3ed-4425-88f3-fc68d5be0c58",
+  "slug": "버핏그라운드",
+  "name": "버핏그라운드",
+  "rank": 70,
+  "score": 6.25,
+  "previous_rank": 71
+ },
+ {
+  "id": "93d59e4d-09c3-4364-b4e8-15c5852d97c5",
+  "slug": "재미짐-여성전용-노원역점",
+  "name": "재미짐 여성전용 노원역점",
+  "rank": 71,
+  "score": 6.1469,
+  "previous_rank": 73
+ },
+ {
+  "id": "7eb6618d-ee4c-4874-8595-88fce8680c98",
+  "slug": "gymground",
+  "name": "GymGround",
+  "rank": 72,
+  "score": 5.8391,
+  "previous_rank": 59
+ },
+ {
+  "id": "f9b676be-7743-47b2-8f5e-20eaefaee4af",
+  "slug": "나베트인바디",
+  "name": "나베트인바디",
+  "rank": 73,
+  "score": 5.8189,
+  "previous_rank": 100
+ },
+ {
+  "id": "0303aa4d-e31a-4d17-bb74-eda7a701721b",
+  "slug": "짐스테이",
+  "name": "짐스테이",
+  "rank": 74,
+  "score": 5.7825,
+  "previous_rank": 75
+ },
+ {
+  "id": "fd91bfcd-7d05-489d-a7c2-10e831cafb37",
+  "slug": "balanced-body-2",
+  "name": "Balanced Body",
+  "rank": 75,
+  "score": 5.7736,
+  "previous_rank": 43
+ },
+ {
+  "id": "3605aef6-5ae2-4a5c-9070-578f097a7cd5",
+  "slug": "턴온피트니스",
+  "name": "턴온피트니스",
+  "rank": 76,
+  "score": 5.7607,
+  "previous_rank": 76
+ },
+ {
+  "id": "50bc0cf3-45d3-4b85-9915-8ce73560a13e",
+  "slug": "stott-pilates",
+  "name": "STOTT PILATES",
+  "rank": 77,
+  "score": 5.75,
+  "previous_rank": 42
+ },
+ {
+  "id": "aa3f9e8b-473a-453c-b111-2c4376530cf1",
+  "slug": "비칼-퍼스널트레이닝-스튜디오",
+  "name": "비칼 퍼스널트레이닝 스튜디오",
+  "rank": 78,
+  "score": 5.75,
+  "previous_rank": 56
+ },
+ {
+  "id": "04ff8701-beb0-4d64-8356-b5f2ffd7cc64",
+  "slug": "피지오스튜디오-동탄호수공원점",
+  "name": "피지오스튜디오 동탄호수공원점",
+  "rank": 79,
+  "score": 5.6362,
+  "previous_rank": 82
+ },
+ {
+  "id": "b9061906-c402-4421-8e65-8173f5c32af2",
+  "slug": "숙대입구-망고짐",
+  "name": "숙대입구 망고짐",
+  "rank": 80,
+  "score": 5.5393,
+  "previous_rank": 204
+ },
+ {
+  "id": "bab90387-11de-4a2d-a4a3-e40de1fed68d",
+  "slug": "스포짐-종각점",
+  "name": "스포짐 종각점",
+  "rank": 81,
+  "score": 5.4609,
+  "previous_rank": 215
+ },
+ {
+  "id": "9b504cf1-3bc6-48e6-8943-354225585c36",
+  "slug": "올인원-재활pt",
+  "name": "올인원 재활PT",
+  "rank": 82,
+  "score": 5.4159,
+  "previous_rank": 83
+ },
+ {
+  "id": "8402358b-d5dd-4aee-9b9b-2850300c08f6",
+  "slug": "허리케어pt",
+  "name": "허리케어PT",
+  "rank": 83,
+  "score": 5.3245,
+  "previous_rank": 169
+ },
+ {
+  "id": "a1a3af88-7b12-42df-af8c-dc843d0419e2",
+  "slug": "공주핏",
+  "name": "공주핏",
+  "rank": 84,
+  "score": 5.2918,
+  "previous_rank": 184
+ },
+ {
+  "id": "6d638470-54a9-4fa2-aab8-e10d03285b08",
+  "slug": "스포짐-종로점-pt-헬스",
+  "name": "스포짐 종로점 PT&헬스",
+  "rank": 85,
+  "score": 5.2457,
+  "previous_rank": 202
+ },
+ {
+  "id": "b3361055-b2a5-4c36-a6de-fe40e8fe355a",
+  "slug": "마이크로스튜디오-시청점",
+  "name": "마이크로스튜디오 시청점",
+  "rank": 86,
+  "score": 5.217,
+  "previous_rank": 92
+ },
+ {
+  "id": "bc5f95d7-6010-4d25-9353-f79cc9efd0ce",
+  "slug": "숨고",
+  "name": "숨고",
+  "rank": 87,
+  "score": 5.2048,
+  "previous_rank": 213
+ },
+ {
+  "id": "38fabb80-94dd-4b07-a0d3-3a1d3973b402",
+  "slug": "휴엔트레이닝스튜디오",
+  "name": "휴엔트레이닝스튜디오",
+  "rank": 88,
+  "score": 5.1673,
+  "previous_rank": 87
+ },
+ {
+  "id": "04d298e3-be6d-453a-b4f6-12afbbb97978",
+  "slug": "문핏-프리미엄-pt",
+  "name": "문핏 프리미엄 PT",
+  "rank": 89,
+  "score": 5.005,
+  "previous_rank": 89
+ },
+ {
+  "id": "2c53b838-d1e0-4d5f-a660-7460f66ea276",
+  "slug": "좋은습관-pt-studio-광화문",
+  "name": "좋은습관 PT STUDIO 광화문",
+  "rank": 90,
+  "score": 5.005,
+  "previous_rank": 74
+ },
+ {
+  "id": "621f58fc-7554-4b48-80cf-4b67e641488a",
+  "slug": "버핏서울-butfit-seoul",
+  "name": "버핏서울 (Butfit Seoul)",
+  "rank": 91,
+  "score": 4.9455,
+  "previous_rank": 135
+ },
+ {
+  "id": "2ccbe215-1ef3-43b0-9fb5-bdccec2df774",
+  "slug": "f45-트레이닝",
+  "name": "F45 트레이닝",
+  "rank": 92,
+  "score": 4.8524,
+  "previous_rank": 125
+ },
+ {
+  "id": "47e71761-9e8b-4212-b944-2c91806eb55e",
+  "slug": "좋은습관",
+  "name": "좋은습관",
+  "rank": 93,
+  "score": 4.8039,
+  "previous_rank": null
+ },
+ {
+  "id": "8ead694b-29bc-43f6-a41f-d4681256fe9c",
+  "slug": "더스토리짐",
+  "name": "더스토리짐",
+  "rank": 94,
+  "score": 4.8023,
+  "previous_rank": 93
+ },
+ {
+  "id": "00bfcddc-aa27-453f-896d-65fa8a849af5",
+  "slug": "리플랜운동센터",
+  "name": "리플랜운동센터",
+  "rank": 95,
+  "score": 4.75,
+  "previous_rank": null
+ },
+ {
+  "id": "1d4bfbfc-6ed6-4187-81b7-4904e8de7171",
+  "slug": "스포메드짐-재활운동센터-pt",
+  "name": "스포메드짐 재활운동센터 & PT",
+  "rank": 96,
+  "score": 4.75,
+  "previous_rank": 51
+ },
+ {
+  "id": "4b8f7cb2-a051-4a52-a412-cd843d092d98",
+  "slug": "네이버-플레이스",
+  "name": "네이버 플레이스",
+  "rank": 97,
+  "score": 4.75,
+  "previous_rank": 53
+ },
+ {
+  "id": "c048a599-72b5-44b3-982f-deefe7f39869",
+  "slug": "센트리얼필라테스",
+  "name": "센트리얼필라테스",
+  "rank": 98,
+  "score": 4.75,
+  "previous_rank": 98
+ },
+ {
+  "id": "d1c420e6-86e2-4f65-8e69-cc688722dbab",
+  "slug": "터닝핏-pt-스튜디오",
+  "name": "터닝핏 PT 스튜디오",
+  "rank": 99,
+  "score": 4.75,
+  "previous_rank": 99
+ },
+ {
+  "id": "ead2c87a-3811-47e4-9405-4e09f1207a86",
+  "slug": "리커브pt",
+  "name": "리커브PT",
+  "rank": 100,
+  "score": 4.6647,
+  "previous_rank": 60
+ },
+ {
+  "id": "16e1795e-a753-44ef-8bb0-210ca61b2d81",
+  "slug": "더겟업피티필라테스",
+  "name": "더겟업피티필라테스",
+  "rank": 101,
+  "score": 4.6571,
+  "previous_rank": 38
+ },
+ {
+  "id": "d73abe00-cd40-450a-81bd-cca8dfa3447e",
+  "slug": "트레이닝스튜디오비칼",
+  "name": "트레이닝스튜디오비칼",
+  "rank": 102,
+  "score": 4.5382,
+  "previous_rank": 252
+ },
+ {
+  "id": "691d129d-1711-4300-abcc-4713c1b474ff",
+  "slug": "더맞춤-재활운동센터-신도림점",
+  "name": "더맞춤 재활운동센터 신도림점",
+  "rank": 103,
+  "score": 4.5,
+  "previous_rank": 103
+ },
+ {
+  "id": "047ed5b6-5ed8-4e74-9d7c-cfac47fc391d",
+  "slug": "리햅오리진",
+  "name": "리햅오리진",
+  "rank": 104,
+  "score": 4.4196,
+  "previous_rank": 105
+ },
+ {
+  "id": "08e87d78-77cf-4259-94e2-91441fcf48b5",
+  "slug": "모어댄핏-정자점",
+  "name": "모어댄핏 정자점",
+  "rank": 105,
+  "score": 4.4196,
+  "previous_rank": 106
+ },
+ {
+  "id": "68a63611-78fd-4323-9573-93142797127f",
+  "slug": "더밸런스-pt",
+  "name": "더밸런스 PT",
+  "rank": 106,
+  "score": 4.4196,
+  "previous_rank": 107
+ },
+ {
+  "id": "7979d4cb-644d-4a50-ba7b-818b40daadca",
+  "slug": "디오필라앤핏",
+  "name": "디오필라앤핏",
+  "rank": 107,
+  "score": 4.4196,
+  "previous_rank": 108
+ },
+ {
+  "id": "1381ba5e-be8d-4045-b713-fe5559cd96ae",
+  "slug": "프로핏-pt",
+  "name": "프로핏 PT",
+  "rank": 108,
+  "score": 4,
+  "previous_rank": 111
+ },
+ {
+  "id": "51459e71-069a-45a8-a098-9a0e49d52f18",
+  "slug": "서울페이",
+  "name": "서울페이",
+  "rank": 109,
+  "score": 4,
+  "previous_rank": null
+ },
+ {
+  "id": "69bc5eb3-1c2c-4c26-8c82-aaf8b9f67d83",
+  "slug": "리르핏-강동역점",
+  "name": "리르핏 강동역점",
+  "rank": 110,
+  "score": 4,
+  "previous_rank": 112
+ },
+ {
+  "id": "bc785d43-b817-4f87-a8b1-efed88e77eda",
+  "slug": "피트니스-리저브-fitness-reserve",
+  "name": "피트니스 리저브(Fitness Reserve)",
+  "rank": 111,
+  "score": 4,
+  "previous_rank": null
+ },
+ {
+  "id": "f9f902e3-8113-43bc-a9aa-a85277d36da9",
+  "slug": "리프현재",
+  "name": "리프현재",
+  "rank": 112,
+  "score": 4,
+  "previous_rank": 113
+ },
+ {
+  "id": "a68cf0be-7145-4de2-bbea-f5bbe6037fcc",
+  "slug": "온더핏",
+  "name": "온더핏",
+  "rank": 113,
+  "score": 3.9012,
+  "previous_rank": 115
+ },
+ {
+  "id": "e5c80f10-ff10-4b66-aa53-d9d8bf90cd53",
+  "slug": "원바디",
+  "name": "원바디",
+  "rank": 114,
+  "score": 3.9012,
+  "previous_rank": 116
+ },
+ {
+  "id": "0c2b1483-4375-459c-8538-5799137f8b2e",
+  "slug": "merrithew",
+  "name": "Merrithew",
+  "rank": 115,
+  "score": 3.8927,
+  "previous_rank": 117
+ },
+ {
+  "id": "9409ea04-aaeb-4378-aa9f-2e2db10eb7c2",
+  "slug": "스웨트-원",
+  "name": "스웨트 원",
+  "rank": 116,
+  "score": 3.8927,
+  "previous_rank": 121
+ },
+ {
+  "id": "bdbcc8f2-d3e3-4912-8f25-154bdf8e0349",
+  "slug": "여성전용더함pt스튜디오",
+  "name": "여성전용더함PT스튜디오",
+  "rank": 117,
+  "score": 3.8927,
+  "previous_rank": 303
+ },
+ {
+  "id": "ca6dabb5-aec7-4eec-af4f-a0a25f806956",
+  "slug": "에이펙스-이엠에스-스튜디오-용산점",
+  "name": "에이펙스 이엠에스 스튜디오 용산점",
+  "rank": 118,
+  "score": 3.8927,
+  "previous_rank": 33
+ },
+ {
+  "id": "f568a833-31fd-40c0-8657-70681062413c",
+  "slug": "바디셀프-pt-스튜디오",
+  "name": "바디셀프 PT 스튜디오",
+  "rank": 119,
+  "score": 3.8927,
+  "previous_rank": null
+ },
+ {
+  "id": "f8b6a67b-8ca2-418c-81b0-44197f0bf80e",
+  "slug": "여성전용-바디코치-pt-필라테스-수원정자점",
+  "name": "여성전용 바디코치 PT 필라테스 수원정자점",
+  "rank": 120,
+  "score": 3.8433,
+  "previous_rank": 86
+ },
+ {
+  "id": "06fbb507-9b22-48a0-8878-d5888c1a0f01",
+  "slug": "여성전용-그룹pt-엑서트-위례점",
+  "name": "여성전용 그룹PT 엑서트 위례점",
+  "rank": 121,
+  "score": 3.651,
+  "previous_rank": 126
+ },
+ {
+  "id": "0889f63b-a0e8-4bfd-a35f-9025bdd06db5",
+  "slug": "어스필라테스",
+  "name": "어스필라테스",
+  "rank": 122,
+  "score": 3.651,
+  "previous_rank": 127
+ },
+ {
+  "id": "12c6f75e-922d-4c12-be49-6a9eb0a3fc4e",
+  "slug": "샤머니짐-헬스-pt-동대문점",
+  "name": "샤머니짐 헬스&PT 동대문점",
+  "rank": 123,
+  "score": 3.651,
+  "previous_rank": 128
+ },
+ {
+  "id": "4ed2a3d6-ccf4-44ec-87c1-23220a0d4376",
+  "slug": "더바른케어-pt",
+  "name": "더바른케어 PT",
+  "rank": 124,
+  "score": 3.651,
+  "previous_rank": 130
+ },
+ {
+  "id": "bbaf656e-97b5-4318-b7ff-60998d239515",
+  "slug": "igym-pt-studio",
+  "name": "IGYM PT Studio",
+  "rank": 125,
+  "score": 3.651,
+  "previous_rank": 132
+ },
+ {
+  "id": "bd572cc5-cd29-4e35-8789-3fd467b45365",
+  "slug": "라비아피트니스-서울-서초-반포점",
+  "name": "라비아피트니스 (서울 서초 반포점)",
+  "rank": 126,
+  "score": 3.651,
+  "previous_rank": 133
+ },
+ {
+  "id": "dda36974-8051-423c-907f-679ec10596bc",
+  "slug": "프리미엄-온핏-개포점",
+  "name": "프리미엄 온핏 개포점",
+  "rank": 127,
+  "score": 3.651,
+  "previous_rank": null
+ },
+ {
+  "id": "f9b27c85-02a1-488c-a0b3-73ccd16f77e2",
+  "slug": "solidcore-2",
+  "name": "Solidcore",
+  "rank": 128,
+  "score": 3.651,
+  "previous_rank": 134
+ },
+ {
+  "id": "fbd3d207-7d4a-4386-b47a-0458c9ed82fe",
+  "slug": "운동창고",
+  "name": "운동창고",
+  "rank": 129,
+  "score": 3.651,
+  "previous_rank": null
+ },
+ {
+  "id": "1a252d2e-d8c6-468a-a45a-74a4e1eb4b54",
+  "slug": "이음pt-운동스튜디오",
+  "name": "이음PT 운동스튜디오",
+  "rank": 130,
+  "score": 3.5891,
+  "previous_rank": null
+ },
+ {
+  "id": "1a94b085-5338-4e89-a381-8ca939dd8cad",
+  "slug": "시나브로-봉선동",
+  "name": "시나브로 (봉선동)",
+  "rank": 131,
+  "score": 3.5891,
+  "previous_rank": 136
+ },
+ {
+  "id": "1e7bb50b-65be-4f22-bc53-2e6d324700d4",
+  "slug": "에임핏",
+  "name": "에임핏",
+  "rank": 132,
+  "score": 3.5891,
+  "previous_rank": 137
+ },
+ {
+  "id": "6694ff85-d921-4272-a5e5-83ed496bb6a7",
+  "slug": "에이블짐-교대역점",
+  "name": "에이블짐 교대역점",
+  "rank": 133,
+  "score": 3.5891,
+  "previous_rank": 138
+ },
+ {
+  "id": "afde5d19-f086-4def-b1a5-829227065070",
+  "slug": "에스라인-스튜디오",
+  "name": "에스라인 스튜디오",
+  "rank": 134,
+  "score": 3.5891,
+  "previous_rank": 139
+ },
+ {
+  "id": "c1a78363-0a15-430e-abf7-0455b45cc6a5",
+  "slug": "마이크로스튜디오-대치역점",
+  "name": "마이크로스튜디오 대치역점",
+  "rank": 135,
+  "score": 3.5891,
+  "previous_rank": 102
+ },
+ {
+  "id": "c7f5a4c3-996b-48a7-8b6f-3606dae68a65",
+  "slug": "센트럴피티스튜디오",
+  "name": "센트럴피티스튜디오",
+  "rank": 136,
+  "score": 3.5891,
+  "previous_rank": 140
+ },
+ {
+  "id": "eeae8ed8-0852-408f-9a19-39ee424498b1",
+  "slug": "커밸스튜디오-쌍문역",
+  "name": "커밸스튜디오 쌍문역",
+  "rank": 137,
+  "score": 3.5891,
+  "previous_rank": 141
+ },
+ {
+  "id": "fbc8d9f8-3982-4823-bebe-37f1e499fc22",
+  "slug": "gratz-2",
+  "name": "Gratz",
+  "rank": 138,
+  "score": 3.5891,
+  "previous_rank": 65
+ },
+ {
+  "id": "5d87f68b-f57b-45cd-8187-2486f4c82b5a",
+  "slug": "맞춤운동-재활pt-올핏",
+  "name": "맞춤운동 재활PT 올핏",
+  "rank": 139,
+  "score": 3.5743,
+  "previous_rank": 85
+ },
+ {
+  "id": "561f203d-47b0-47f2-9a8c-fd5d4261dab7",
+  "slug": "제이브로짐",
+  "name": "제이브로짐",
+  "rank": 140,
+  "score": 3.5149,
+  "previous_rank": 143
+ },
+ {
+  "id": "623e4c58-8315-40f5-a4d5-30d492b6da4a",
+  "slug": "리포먼스",
+  "name": "리포먼스",
+  "rank": 141,
+  "score": 3.5149,
+  "previous_rank": 144
+ },
+ {
+  "id": "04f04c94-91ac-435f-b5ce-1f086e599e5f",
+  "slug": "몬도",
+  "name": "몬도",
+  "rank": 142,
+  "score": 3.3844,
+  "previous_rank": 145
+ },
+ {
+  "id": "1c07421a-004c-45a3-bd59-fefce1931f32",
+  "slug": "압구정pt-에임핏",
+  "name": "압구정PT 에임핏",
+  "rank": 143,
+  "score": 3.3844,
+  "previous_rank": 146
+ },
+ {
+  "id": "2a570751-0123-48df-9a45-5a92443c5c01",
+  "slug": "basi-systems",
+  "name": "BASI Systems",
+  "rank": 144,
+  "score": 3.3844,
+  "previous_rank": 147
+ },
+ {
+  "id": "5532f8ec-e0d8-455d-811b-87a4a7250813",
+  "slug": "머슬멘토",
+  "name": "머슬멘토",
+  "rank": 145,
+  "score": 3.3844,
+  "previous_rank": 69
+ },
+ {
+  "id": "b9d36852-8aa4-4afe-bcc5-130846590dd9",
+  "slug": "피지오스튜디오-압구정점",
+  "name": "피지오스튜디오 압구정점",
+  "rank": 146,
+  "score": 3.3844,
+  "previous_rank": 149
+ },
+ {
+  "id": "e4a75b34-7154-4816-8d3e-30aa4436de23",
+  "slug": "신사-라이크짐-1호점",
+  "name": "신사 라이크짐 1호점",
+  "rank": 147,
+  "score": 3.3844,
+  "previous_rank": 150
+ },
+ {
+  "id": "4f377e4b-200b-4b45-8d8f-0949e2b5dcfa",
+  "slug": "더겟업피티스튜디오",
+  "name": "더겟업피티스튜디오",
+  "rank": 148,
+  "score": 3.2337,
+  "previous_rank": 154
+ },
+ {
+  "id": "b19ddf77-68b8-4674-a827-b5374fd345ef",
+  "slug": "peak-pilates",
+  "name": "Peak Pilates",
+  "rank": 149,
+  "score": 3.2337,
+  "previous_rank": 155
+ },
+ {
+  "id": "f91d35b9-1c2b-4439-bcb8-d346dc40790a",
+  "slug": "마곡나루-무브먼트랩",
+  "name": "마곡나루 무브먼트랩",
+  "rank": 150,
+  "score": 3.2337,
+  "previous_rank": 157
+ },
+ {
+  "id": "06d2ddf9-7207-4db1-a8e3-8b33906613d9",
+  "slug": "인투짐",
+  "name": "인투짐",
+  "rank": 151,
+  "score": 3.2157,
+  "previous_rank": 158
+ },
+ {
+  "id": "09a3bcf1-9a90-47da-a5e1-0318b86ceb65",
+  "slug": "수짐-1-1-pt샵",
+  "name": "수짐 1:1 PT샵",
+  "rank": 152,
+  "score": 3.2157,
+  "previous_rank": 159
+ },
+ {
+  "id": "286ae47a-1b2d-4975-a014-0b1e25dfa4e2",
+  "slug": "fitness101-명동점",
+  "name": "FITNESS101 명동점",
+  "rank": 153,
+  "score": 3.2157,
+  "previous_rank": 160
+ },
+ {
+  "id": "7c26d8fc-8a94-4da0-9d34-3fc409fa7e37",
+  "slug": "비엠엘-여성전용-pt-스튜디오-도곡역삼",
+  "name": "비엠엘 여성전용 PT 스튜디오 도곡역삼",
+  "rank": 154,
+  "score": 3.2157,
+  "previous_rank": 287
+ },
+ {
+  "id": "dd1bfe0e-4096-4d1f-a17b-74c7aac850d9",
+  "slug": "mefit-pt-studio",
+  "name": "MEFIT PT STUDIO",
+  "rank": 155,
+  "score": 3.2157,
+  "previous_rank": 164
+ },
+ {
+  "id": "e7c9b2e7-ebe3-4d28-b3fd-5d06556f1590",
+  "slug": "록키프리미엄pt",
+  "name": "록키프리미엄PT",
+  "rank": 156,
+  "score": 3.2157,
+  "previous_rank": null
+ },
+ {
+  "id": "1b14b8fb-b19c-43bd-9399-0e3b5f350e6d",
+  "slug": "헬독스-스튜디오-바디프로필",
+  "name": "헬독스 스튜디오 (바디프로필)",
+  "rank": 157,
+  "score": 3.1164,
+  "previous_rank": null
+ },
+ {
+  "id": "288ae1cb-aef1-4304-8492-eea02c69a33a",
+  "slug": "스웨트-원-sweat-one",
+  "name": "스웨트 원 (SWEAT-ONE)",
+  "rank": 158,
+  "score": 3.1164,
+  "previous_rank": 61
+ },
+ {
+  "id": "522990b1-1f2a-4267-8f7f-45aea2b849ef",
+  "slug": "스포애니-스마트",
+  "name": "스포애니 스마트",
+  "rank": 159,
+  "score": 3.0745,
+  "previous_rank": 168
+ },
+ {
+  "id": "8aa8cf4b-0fad-4135-8e3b-d83f97cfd9ab",
+  "slug": "솔스티스",
+  "name": "솔스티스",
+  "rank": 160,
+  "score": 3.0745,
+  "previous_rank": 170
+ },
+ {
+  "id": "a76f83f1-e01d-418a-9d9d-31635bc9a414",
+  "slug": "고스트피트니스",
+  "name": "고스트피트니스",
+  "rank": 161,
+  "score": 3.0745,
+  "previous_rank": null
+ },
+ {
+  "id": "b2f21be5-4945-4e45-9f54-a20e7657193b",
+  "slug": "다임-피트니스",
+  "name": "다임 (피트니스)",
+  "rank": 162,
+  "score": 3.0745,
+  "previous_rank": 172
+ },
+ {
+  "id": "ed96a473-5109-4a50-95fc-9d3a99f0bf3a",
+  "slug": "버핏그라운드-buffett-ground",
+  "name": "버핏그라운드(Buffett Ground)",
+  "rank": 163,
+  "score": 3.0745,
+  "previous_rank": null
+ },
+ {
+  "id": "cdc25877-be40-46db-8cce-3c2fcfb2dcd6",
+  "slug": "성북-쉼핏-pt-studio",
+  "name": "성북 쉼핏 PT STUDIO",
+  "rank": 164,
+  "score": 3.0214,
+  "previous_rank": 68
+ },
+ {
+  "id": "1a1fafc3-91b3-4c1c-b1c6-e70bac45019c",
+  "slug": "쎈-pt-스튜디오-인천-도화점",
+  "name": "쎈 PT 스튜디오 (인천 도화점)",
+  "rank": 165,
+  "score": 2.9649,
+  "previous_rank": null
+ },
+ {
+  "id": "dc357647-09fd-4b26-8ab2-4238e5ae9960",
+  "slug": "yogasix-2",
+  "name": "YogaSix",
+  "rank": 166,
+  "score": 2.9649,
+  "previous_rank": 175
+ },
+ {
+  "id": "a29a67d7-8cf8-46f7-858a-49d7f546a16b",
+  "slug": "모브웰-재활운동센터",
+  "name": "모브웰 재활운동센터",
+  "rank": 167,
+  "score": 2.9488,
+  "previous_rank": 177
+ },
+ {
+  "id": "95a9b4bd-1a6b-43b9-bb2e-cd4a2bd8eef1",
+  "slug": "무브먼트-pt-스튜디오",
+  "name": "무브먼트 PT 스튜디오",
+  "rank": 168,
+  "score": 2.9277,
+  "previous_rank": 260
+ },
+ {
+  "id": "de42d4bf-3c4b-4fd5-bec0-a23105bd44ea",
+  "slug": "비식스",
+  "name": "비식스",
+  "rank": 169,
+  "score": 2.8476,
+  "previous_rank": 200
+ },
+ {
+  "id": "45799c4d-83be-447a-955f-a3f4788d919e",
+  "slug": "신대방삼거리-핏라밸-여성전용-지점",
+  "name": "신대방삼거리 핏라밸 여성전용 (지점)",
+  "rank": 170,
+  "score": 2.7958,
+  "previous_rank": 182
+ },
+ {
+  "id": "599a36a3-c4fa-42f2-a528-7314609716fd",
+  "slug": "라비아피트니스",
+  "name": "라비아피트니스",
+  "rank": 171,
+  "score": 2.7958,
+  "previous_rank": 183
+ },
+ {
+  "id": "6880d5d0-53c0-4a97-8531-8d06804b5043",
+  "slug": "pure-barre-2",
+  "name": "Pure Barre",
+  "rank": 172,
+  "score": 2.7958,
+  "previous_rank": 84
+ },
+ {
+  "id": "6b155c57-e61c-4157-aa96-fe544a5b6d53",
+  "slug": "리디파인-필라테스-pt-스튜디오",
+  "name": "리디파인 필라테스 & PT 스튜디오",
+  "rank": 173,
+  "score": 2.7958,
+  "previous_rank": 95
+ },
+ {
+  "id": "78eb176b-3609-409a-9519-d9ae6f559099",
+  "slug": "피티루트-구기동점",
+  "name": "피티루트 구기동점",
+  "rank": 174,
+  "score": 2.7958,
+  "previous_rank": 161
+ },
+ {
+  "id": "9aca17c2-af33-4282-a853-85c113ca15a4",
+  "slug": "뉴로무브먼트-재활-트레이닝센터",
+  "name": "뉴로무브먼트 재활 트레이닝센터",
+  "rank": 175,
+  "score": 2.7958,
+  "previous_rank": null
+ },
+ {
+  "id": "bc7596ae-5b97-43ba-a8c1-c67b76ef1db2",
+  "slug": "비전휘트니스-동탄역점",
+  "name": "비전휘트니스 동탄역점",
+  "rank": 176,
+  "score": 2.7958,
+  "previous_rank": 185
+ },
+ {
+  "id": "faf350e6-33a3-416e-8a53-9afcdf5507e4",
+  "slug": "에디힐-pt스튜디오",
+  "name": "에디힐 PT스튜디오",
+  "rank": 177,
+  "score": 2.7958,
+  "previous_rank": 205
+ },
+ {
+  "id": "07bcb6ee-1706-4c19-971c-4bdd144bb3cd",
+  "slug": "고디바",
+  "name": "고디바",
+  "rank": 178,
+  "score": 2.708,
+  "previous_rank": 186
+ },
+ {
+  "id": "127ccaa9-369b-4a79-a9ac-beca76e98d1b",
+  "slug": "버핏레몬",
+  "name": "버핏레몬",
+  "rank": 179,
+  "score": 2.708,
+  "previous_rank": null
+ },
+ {
+  "id": "5fadacef-34e5-4cfc-b8cb-6d9d92448cc3",
+  "slug": "프리빗-pt",
+  "name": "프리빗 PT",
+  "rank": 180,
+  "score": 2.708,
+  "previous_rank": 187
+ },
+ {
+  "id": "8f781756-a2a2-4d89-9aed-80d5f8a2411a",
+  "slug": "재미짐-여성전용-pt-스튜디오",
+  "name": "재미짐 여성전용 PT 스튜디오",
+  "rank": 181,
+  "score": 2.708,
+  "previous_rank": 188
+ },
+ {
+  "id": "b57a9eaf-927a-41ca-9706-4750420fcb71",
+  "slug": "슈퍼비임팩트",
+  "name": "슈퍼비임팩트",
+  "rank": 182,
+  "score": 2.708,
+  "previous_rank": null
+ },
+ {
+  "id": "b622797b-859f-4c04-b766-828623cb4d61",
+  "slug": "투엑스휘트니스-2x-fitness",
+  "name": "투엑스휘트니스 (2X Fitness)",
+  "rank": 183,
+  "score": 2.708,
+  "previous_rank": 189
+ },
+ {
+  "id": "b88fe349-5eed-4db3-8fc9-cb472ba46504",
+  "slug": "편한마디-통증체형교정센터",
+  "name": "편한마디 통증체형교정센터",
+  "rank": 184,
+  "score": 2.708,
+  "previous_rank": 190
+ },
+ {
+  "id": "cc9603c1-8d5d-4273-9e62-bdfc9ebcfbfb",
+  "slug": "빅브로짐",
+  "name": "빅브로짐",
+  "rank": 185,
+  "score": 2.708,
+  "previous_rank": 191
+ },
+ {
+  "id": "da175b9f-6a26-4d5e-83a7-5d43490ca14f",
+  "slug": "워너핏-pt스튜디오",
+  "name": "워너핏 PT스튜디오",
+  "rank": 186,
+  "score": 2.708,
+  "previous_rank": 192
+ },
+ {
+  "id": "db79bfef-3a66-4fb5-bc8b-d82dad912a5b",
+  "slug": "바디루나",
+  "name": "바디루나",
+  "rank": 187,
+  "score": 2.708,
+  "previous_rank": 193
+ },
+ {
+  "id": "5ad8de05-df70-41d9-95a1-936954ffc62e",
+  "slug": "팀제로베이스",
+  "name": "팀제로베이스",
+  "rank": 188,
+  "score": 2.6713,
+  "previous_rank": 197
+ },
+ {
+  "id": "f5842dbe-b247-46ea-af42-f7071f5e7bb9",
+  "slug": "corepower-yoga-2",
+  "name": "CorePower Yoga",
+  "rank": 189,
+  "score": 2.6713,
+  "previous_rank": 198
+ },
+ {
+  "id": "4776f1c7-14e3-457f-a39b-9f99aa8c5eed",
+  "slug": "바태pt-스튜디오",
+  "name": "바태PT 스튜디오",
+  "rank": 190,
+  "score": 2.5744,
+  "previous_rank": 201
+ },
+ {
+  "id": "9aaae3b0-c745-48a9-842a-fae03cd187ea",
+  "slug": "휘게-필라테스-pt",
+  "name": "휘게 필라테스 PT",
+  "rank": 191,
+  "score": 2.5744,
+  "previous_rank": 203
+ },
+ {
+  "id": "e392ccad-e5a1-47f5-a6cd-2d7da05b2c7a",
+  "slug": "스완뉴-피티-필라테스-스튜디오",
+  "name": "스완뉴 피티 & 필라테스 스튜디오",
+  "rank": 192,
+  "score": 2.5066,
+  "previous_rank": 206
+ },
+ {
+  "id": "152a37e2-5a16-477e-8d0d-af92994dbe52",
+  "slug": "핏불짐",
+  "name": "핏불짐",
+  "rank": 193,
+  "score": 2.4968,
+  "previous_rank": 207
+ },
+ {
+  "id": "28860909-ea46-40f0-9d4c-1782bdebeb7e",
+  "slug": "스포짐",
+  "name": "스포짐",
+  "rank": 194,
+  "score": 2.4968,
+  "previous_rank": 208
+ },
+ {
+  "id": "34d49fb0-515c-47d0-ac26-af26256b0f35",
+  "slug": "로고스짐",
+  "name": "로고스짐",
+  "rank": 195,
+  "score": 2.4968,
+  "previous_rank": null
+ },
+ {
+  "id": "49418324-5e41-4d8f-b34a-8eadeedcc00a",
+  "slug": "리바디",
+  "name": "리바디",
+  "rank": 196,
+  "score": 2.4968,
+  "previous_rank": 209
+ },
+ {
+  "id": "57ae7d78-cb72-453b-b8bb-1e0583c7065c",
+  "slug": "피지오플레이스-피플운동센터",
+  "name": "피지오플레이스 피플운동센터",
+  "rank": 197,
+  "score": 2.4968,
+  "previous_rank": 131
+ },
+ {
+  "id": "6048dcb1-f13f-435c-bb02-b401b33176a0",
+  "slug": "망고짐-여성전용관",
+  "name": "망고짐 여성전용관",
+  "rank": 198,
+  "score": 2.4968,
+  "previous_rank": 210
+ },
+ {
+  "id": "716a7094-971e-4714-be9a-424de189b9ed",
+  "slug": "올레이디짐",
+  "name": "올레이디짐",
+  "rank": 199,
+  "score": 2.4968,
+  "previous_rank": null
+ },
+ {
+  "id": "8fc175d7-05cd-4102-9fbe-f2f5a7fd29ad",
+  "slug": "재미짐",
+  "name": "재미짐",
+  "rank": 200,
+  "score": 2.4968,
+  "previous_rank": 90
+ },
+ {
+  "id": "ab2875be-c5db-4c5d-855e-a7409ff06780",
+  "slug": "애니타임-피트니스",
+  "name": "애니타임 피트니스",
+  "rank": 201,
+  "score": 2.4968,
+  "previous_rank": 211
+ },
+ {
+  "id": "c46b7ee2-1b8f-4f16-94fe-44abf1786516",
+  "slug": "워너핏",
+  "name": "워너핏",
+  "rank": 202,
+  "score": 2.4968,
+  "previous_rank": 101
+ },
+ {
+  "id": "62a91cf9-9947-4183-850f-e7c0a5b2b111",
+  "slug": "nasm",
+  "name": "NASM",
+  "rank": 203,
+  "score": 2.4959,
+  "previous_rank": null
+ },
+ {
+  "id": "9f068b08-1b3f-452d-bb6d-60ac7e622d10",
+  "slug": "스포츠재활-재활pt-운동진정성",
+  "name": "스포츠재활 재활pt 운동진정성",
+  "rank": 204,
+  "score": 2.4959,
+  "previous_rank": 214
+ },
+ {
+  "id": "cf12b1c3-84bd-448a-85f6-042485d57c2b",
+  "slug": "jetset-pilates-2",
+  "name": "JETSET Pilates",
+  "rank": 205,
+  "score": 2.4959,
+  "previous_rank": 216
+ },
+ {
+  "id": "90d9baf3-33ba-4d94-9cf9-86a903c8df0b",
+  "slug": "무브크래프트피티",
+  "name": "무브크래프트피티",
+  "rank": 206,
+  "score": 2.4306,
+  "previous_rank": 217
+ },
+ {
+  "id": "d2d8d03d-cc05-43c3-b38e-3533708d2926",
+  "slug": "issa-2",
+  "name": "ISSA",
+  "rank": 207,
+  "score": 2.4306,
+  "previous_rank": null
+ },
+ {
+  "id": "a02dd891-a657-4cfe-a2cb-d34c6dff9594",
+  "slug": "어메이징휘트니스-반포점",
+  "name": "어메이징휘트니스 반포점",
+  "rank": 208,
+  "score": 2.375,
+  "previous_rank": 220
+ },
+ {
+  "id": "d2711008-67c4-45ac-b938-f90ae9a1a945",
+  "slug": "프리미엄여성전용pt업텐션핏",
+  "name": "프리미엄여성전용PT업텐션핏",
+  "rank": 209,
+  "score": 2.3646,
+  "previous_rank": 221
+ },
+ {
+  "id": "48a93401-b15c-4fae-b18a-b33592b9d7b5",
+  "slug": "바디시",
+  "name": "바디시",
+  "rank": 210,
+  "score": 2.3544,
+  "previous_rank": 223
+ },
+ {
+  "id": "b14a873e-07b6-49e5-9c2e-0b21d0c19784",
+  "slug": "유리한운동",
+  "name": "유리한운동",
+  "rank": 211,
+  "score": 2.3544,
+  "previous_rank": 224
+ },
+ {
+  "id": "d57dfcb1-8fa4-4b1d-a064-528ff8a868cb",
+  "slug": "바디컨설팅",
+  "name": "바디컨설팅",
+  "rank": 212,
+  "score": 2.3544,
+  "previous_rank": null
+ },
+ {
+  "id": "fd791ece-bf36-491f-b9da-d2ff0d840eb4",
+  "slug": "더바디채널",
+  "name": "더바디채널",
+  "rank": 213,
+  "score": 2.3544,
+  "previous_rank": 225
+ },
+ {
+  "id": "5cc574fc-63b3-4c56-87bf-54430782f418",
+  "slug": "원알엠-여성전용pt-재활-탄방점",
+  "name": "원알엠 여성전용PT & 재활 탄방점",
+  "rank": 214,
+  "score": 2.2535,
+  "previous_rank": 226
+ },
+ {
+  "id": "1c949342-f2c7-4f7e-af7a-8ba6e385925a",
+  "slug": "에이블짐-강남역점",
+  "name": "에이블짐 강남역점",
+  "rank": 215,
+  "score": 2.25,
+  "previous_rank": 227
+ },
+ {
+  "id": "23527fe7-10b0-4688-bfe5-60993c4eb516",
+  "slug": "플랜에이스튜디오-pt-스튜디오",
+  "name": "플랜에이스튜디오 (PT 스튜디오)",
+  "rank": 216,
+  "score": 2.25,
+  "previous_rank": 228
+ },
+ {
+  "id": "28e14497-32a7-4690-ac10-1fda589b2b86",
+  "slug": "민핏-pt-스튜디오",
+  "name": "민핏 PT 스튜디오",
+  "rank": 217,
+  "score": 2.25,
+  "previous_rank": 229
+ },
+ {
+  "id": "418fc052-b5a7-4e0b-985f-0e454fb08006",
+  "slug": "momiya",
+  "name": "MOMIYA",
+  "rank": 218,
+  "score": 2.25,
+  "previous_rank": 231
+ },
+ {
+  "id": "a1d9d627-a804-43c6-be3a-cd272fdfbea8",
+  "slug": "짐다운짐",
+  "name": "짐다운짐",
+  "rank": 219,
+  "score": 2.25,
+  "previous_rank": null
+ },
+ {
+  "id": "cde26896-f236-4bef-89f3-728984b369ad",
+  "slug": "비포앤애프터",
+  "name": "비포앤애프터",
+  "rank": 220,
+  "score": 2.25,
+  "previous_rank": 232
+ },
+ {
+  "id": "24294348-e927-4632-bd10-2cd32a80cbec",
+  "slug": "뉴텍",
+  "name": "뉴텍",
+  "rank": 221,
+  "score": 2.2495,
+  "previous_rank": 233
+ },
+ {
+  "id": "49922bfd-1e03-4d3f-82ec-5b1024a67602",
+  "slug": "나다니엘-피트니스",
+  "name": "나다니엘 피트니스",
+  "rank": 222,
+  "score": 2.2495,
+  "previous_rank": null
+ },
+ {
+  "id": "b640a7b3-fe63-4625-a569-d89d23ce4a22",
+  "slug": "당근마켓-동네생활",
+  "name": "당근마켓 동네생활",
+  "rank": 223,
+  "score": 2.2495,
+  "previous_rank": 234
+ },
+ {
+  "id": "d69e904d-cfbe-44e8-bcec-221647ff9474",
+  "slug": "크로스핏",
+  "name": "크로스핏",
+  "rank": 224,
+  "score": 2.2495,
+  "previous_rank": 235
+ },
+ {
+  "id": "e3871ab9-96a6-4320-a30e-d4f5d731fe8c",
+  "slug": "끌림재활pt-필라테스",
+  "name": "끌림재활PT&필라테스",
+  "rank": 225,
+  "score": 2.2495,
+  "previous_rank": 236
+ },
+ {
+  "id": "bbc16d45-cc6b-4218-9d1f-1cde4ee48430",
+  "slug": "bft",
+  "name": "BFT",
+  "rank": 226,
+  "score": 2.2335,
+  "previous_rank": 293
+ },
+ {
+  "id": "bdb0c71f-155e-41c3-a7b5-2ec809536aa7",
+  "slug": "여성전용가짐피티-필라테스",
+  "name": "여성전용가짐피티&필라테스",
+  "rank": 227,
+  "score": 2.2072,
+  "previous_rank": 237
+ },
+ {
+  "id": "03b92b56-fe63-4110-a7ad-8c656119faa1",
+  "slug": "엑티브짐",
+  "name": "엑티브짐",
+  "rank": 228,
+  "score": 2.1679,
+  "previous_rank": null
+ },
+ {
+  "id": "96091877-4088-413e-854b-a7d628f82c75",
+  "slug": "해머-스트렝스",
+  "name": "해머 스트렝스",
+  "rank": 229,
+  "score": 2.1679,
+  "previous_rank": 238
+ },
+ {
+  "id": "1d092ddc-81f8-47f3-a401-4461fd1a3b98",
+  "slug": "아놀드홍짐",
+  "name": "아놀드홍짐",
+  "rank": 230,
+  "score": 2.1018,
+  "previous_rank": null
+ },
+ {
+  "id": "803b0bb7-75ef-4698-87bb-31e3358d11cd",
+  "slug": "서울대입구-re-body헬스365",
+  "name": "서울대입구 Re:BODY헬스365",
+  "rank": 231,
+  "score": 2.1018,
+  "previous_rank": 239
+ },
+ {
+  "id": "bb75fe14-ba0f-4b74-ad0d-c26cdc39d46c",
+  "slug": "본척척-재활센터",
+  "name": "본척척 재활센터",
+  "rank": 232,
+  "score": 2.1018,
+  "previous_rank": 110
+ },
+ {
+  "id": "2742dd24-ec1d-4e46-97f7-72a2ce018f6e",
+  "slug": "좋은습관pt-studio-판교운중점",
+  "name": "좋은습관PT studio 판교운중점",
+  "rank": 233,
+  "score": 1.7294,
+  "previous_rank": null
+ },
+ {
+  "id": "5c5da52f-ad4e-4b9b-8cfc-e3599a13341a",
+  "slug": "헬스보이짐-강남역점",
+  "name": "헬스보이짐 강남역점",
+  "rank": 234,
+  "score": 1.7294,
+  "previous_rank": 247
+ },
+ {
+  "id": "5e49cada-d2c4-417f-93c1-6065e613a79f",
+  "slug": "스튜디오-르핏",
+  "name": "스튜디오 르핏",
+  "rank": 235,
+  "score": 1.7294,
+  "previous_rank": 248
+ },
+ {
+  "id": "80d3c5e3-a5a2-4093-a3e4-33b7c6874dae",
+  "slug": "보문-트러스트짐",
+  "name": "보문 트러스트짐",
+  "rank": 236,
+  "score": 1.7294,
+  "previous_rank": null
+ },
+ {
+  "id": "834da4af-c8e2-4e47-a738-9bcdaa96e407",
+  "slug": "리젠트핏-regent-fit",
+  "name": "리젠트핏 (Regent Fit)",
+  "rank": 237,
+  "score": 1.7294,
+  "previous_rank": 249
+ },
+ {
+  "id": "9faeb695-db3d-44d8-a34b-8f4a63edf4e3",
+  "slug": "어댑핏-재활운동센터-서울점",
+  "name": "어댑핏 재활운동센터 서울점",
+  "rank": 238,
+  "score": 1.7294,
+  "previous_rank": 152
+ },
+ {
+  "id": "c41e4bb8-cf29-4d47-b6bb-9bcf017447f6",
+  "slug": "티엘엑스",
+  "name": "티엘엑스",
+  "rank": 239,
+  "score": 1.7294,
+  "previous_rank": 114
+ },
+ {
+  "id": "d4e9914a-2512-4c25-a40d-f2546816fcad",
+  "slug": "어센트-피트니스-헬스-pt",
+  "name": "어센트 피트니스 헬스&PT",
+  "rank": 240,
+  "score": 1.7294,
+  "previous_rank": 251
+ },
+ {
+  "id": "df18e347-c42d-40cb-be87-c25dc0476b27",
+  "slug": "피트니스-플레이",
+  "name": "피트니스 플레이",
+  "rank": 241,
+  "score": 1.7294,
+  "previous_rank": null
+ },
+ {
+  "id": "e0669df8-ad0b-4466-9a75-cadccbb2cd86",
+  "slug": "리얼핏-realfit",
+  "name": "리얼핏(REALFIT)",
+  "rank": 242,
+  "score": 1.7294,
+  "previous_rank": 165
+ },
+ {
+  "id": "065e4aa3-c8d9-43e8-b844-0f4dabc3293d",
+  "slug": "랜스앤제이-lance-j",
+  "name": "랜스앤제이(Lance&J)",
+  "rank": 243,
+  "score": 1.5232,
+  "previous_rank": 70
+ },
+ {
+  "id": "311cf563-6e02-492c-9cd2-10e364312597",
+  "slug": "our-gym",
+  "name": "OUR GYM",
+  "rank": 244,
+  "score": 1.5232,
+  "previous_rank": 256
+ },
+ {
+  "id": "42acb5a4-7a0d-48a3-b7eb-44230f095b21",
+  "slug": "에이트피티스튜디오",
+  "name": "에이트피티스튜디오",
+  "rank": 245,
+  "score": 1.5232,
+  "previous_rank": null
+ },
+ {
+  "id": "44275fcb-b0cf-4955-8337-59f9cf441fa4",
+  "slug": "고투피트니스",
+  "name": "고투피트니스",
+  "rank": 246,
+  "score": 1.5232,
+  "previous_rank": null
+ },
+ {
+  "id": "80a57d57-613d-4067-9b09-4129d75dea0d",
+  "slug": "머슬앤피플",
+  "name": "머슬앤피플",
+  "rank": 247,
+  "score": 1.5232,
+  "previous_rank": 258
+ },
+ {
+  "id": "852bbace-098c-4f05-afcd-857c16269e6e",
+  "slug": "포그로스-체형교정-필라테스-pt",
+  "name": "포그로스 체형교정·필라테스·PT",
+  "rank": 248,
+  "score": 1.5232,
+  "previous_rank": 259
+ },
+ {
+  "id": "b8b80ee3-08cb-40c8-a35c-c1ea5495b107",
+  "slug": "레이어드-pt-스튜디오",
+  "name": "레이어드 PT 스튜디오",
+  "rank": 249,
+  "score": 1.5232,
+  "previous_rank": 262
+ },
+ {
+  "id": "eae82ef4-0e55-444d-871e-cf5575658cd6",
+  "slug": "피플운동센터-재활-pt-송도타임스페이스점",
+  "name": "피플운동센터 재활&PT 송도타임스페이스점",
+  "rank": 250,
+  "score": 1.5232,
+  "previous_rank": 180
+ },
+ {
+  "id": "fb2ffda0-d4e7-4cc3-bc81-e68b1d4a6aa9",
+  "slug": "프라임pt",
+  "name": "프라임PT",
+  "rank": 251,
+  "score": 1.5232,
+  "previous_rank": 263
+ },
+ {
+  "id": "fe5cb240-7dba-4f12-a9e5-7f43182940f2",
+  "slug": "마마필라테스-여성전용-헬스장-그룹pt",
+  "name": "마마필라테스 여성전용 헬스장 그룹pt",
+  "rank": 252,
+  "score": 1.5232,
+  "previous_rank": 264
+ },
+ {
+  "id": "10da6ccb-0d80-4392-8ebd-2ef003330926",
+  "slug": "웰라이프",
+  "name": "웰라이프",
+  "rank": 253,
+  "score": 1.4044,
+  "previous_rank": 265
+ },
+ {
+  "id": "2173c24b-6cd6-463d-919f-a072994ab87c",
+  "slug": "3세트짐-체형교정센터",
+  "name": "3세트짐 체형교정센터",
+  "rank": 254,
+  "score": 1.4044,
+  "previous_rank": 181
+ },
+ {
+  "id": "3f695b6b-92c0-461e-8ee0-3f3567094604",
+  "slug": "피지컬랩",
+  "name": "피지컬랩",
+  "rank": 255,
+  "score": 1.4044,
+  "previous_rank": 266
+ },
+ {
+  "id": "43c8b27e-fb16-40c7-a297-963212e1a2c7",
+  "slug": "포그로스-체형교정-필라테스-pt-목동점",
+  "name": "포그로스 체형교정·필라테스·PT 목동점",
+  "rank": 256,
+  "score": 1.4044,
+  "previous_rank": 267
+ },
+ {
+  "id": "676c6ac0-ca85-49ec-9419-bd652613f3bb",
+  "slug": "마이피티",
+  "name": "마이피티",
+  "rank": 257,
+  "score": 1.4044,
+  "previous_rank": null
+ },
+ {
+  "id": "72da1768-0ea1-4129-8268-9b0ff11603ec",
+  "slug": "sta-pt-김포구래점",
+  "name": "STA PT 김포구래점",
+  "rank": 258,
+  "score": 1.4044,
+  "previous_rank": 268
+ },
+ {
+  "id": "937807a5-aba5-4db5-8c2a-9d7cee891873",
+  "slug": "메이저리티",
+  "name": "메이저리티",
+  "rank": 259,
+  "score": 1.4044,
+  "previous_rank": 269
+ },
+ {
+  "id": "f6e227b8-cdb8-472c-bef0-5401a6968732",
+  "slug": "physio-studio",
+  "name": "Physio Studio",
+  "rank": 260,
+  "score": 1.4044,
+  "previous_rank": 270
+ },
+ {
+  "id": "25c4c436-640f-4683-b414-71ae042a4490",
+  "slug": "위너즈-pt-스튜디오",
+  "name": "위너즈 PT 스튜디오",
+  "rank": 261,
+  "score": 1.354,
+  "previous_rank": 178
+ },
+ {
+  "id": "27206d8f-bd07-4b5c-8ebd-701d884f41d2",
+  "slug": "헬링짐-신사-잠원",
+  "name": "헬링짐 (신사/잠원)",
+  "rank": 262,
+  "score": 1.3243,
+  "previous_rank": 275
+ },
+ {
+  "id": "37586cf1-f5c6-442a-8223-e6cfe67be20e",
+  "slug": "부산-자연안에-pt-스튜디오",
+  "name": "부산 자연안에 PT 스튜디오",
+  "rank": 263,
+  "score": 1.3243,
+  "previous_rank": null
+ },
+ {
+  "id": "a24588da-7427-442e-9509-34489017b610",
+  "slug": "티오피티-topt",
+  "name": "티오피티(TOPT)",
+  "rank": 264,
+  "score": 1.3243,
+  "previous_rank": null
+ },
+ {
+  "id": "b7a78d85-a2a5-4b42-9640-c942642533a4",
+  "slug": "프로핏pt스튜디오",
+  "name": "프로핏PT스튜디오",
+  "rank": 265,
+  "score": 1.3243,
+  "previous_rank": null
+ },
+ {
+  "id": "cf5b7990-1fbf-45aa-8036-6f4a4d3f8706",
+  "slug": "피트니스fm-5번출구점-2",
+  "name": "피트니스FM 5번출구점",
+  "rank": 266,
+  "score": 1.3243,
+  "previous_rank": 276
+ },
+ {
+  "id": "cfc82482-60fe-40ec-abe4-bf6350c88980",
+  "slug": "리피티-여성전용pt",
+  "name": "리피티 여성전용PT",
+  "rank": 267,
+  "score": 1.3243,
+  "previous_rank": 179
+ },
+ {
+  "id": "dff1d458-6218-43e2-8234-37ba00cd02ef",
+  "slug": "피트니스클리닉",
+  "name": "피트니스클리닉",
+  "rank": 268,
+  "score": 1.3243,
+  "previous_rank": 277
+ },
+ {
+  "id": "58172ce4-e853-400c-a596-738da309449c",
+  "slug": "짐박스",
+  "name": "짐박스",
+  "rank": 269,
+  "score": 1.2654,
+  "previous_rank": 246
+ },
+ {
+  "id": "6aaffc84-7317-4c02-aeaa-6a934d939448",
+  "slug": "마마필라테스-3호점",
+  "name": "마마필라테스 3호점",
+  "rank": 270,
+  "score": 1.2654,
+  "previous_rank": 199
+ },
+ {
+  "id": "8c1c8c29-ff2a-46fa-a318-cccf9939a2a5",
+  "slug": "플랜비-pt-필라테스-체형교정",
+  "name": "플랜비 PT 필라테스 체형교정",
+  "rank": 271,
+  "score": 1.2654,
+  "previous_rank": 279
+ },
+ {
+  "id": "9ea07611-2d88-4312-8b2d-8c345973a6ea",
+  "slug": "광교pt-인투짐-근골격운동센터",
+  "name": "광교PT 인투짐 근골격운동센터",
+  "rank": 272,
+  "score": 1.2654,
+  "previous_rank": 280
+ },
+ {
+  "id": "ca26095f-1303-452a-819e-101f368e50ee",
+  "slug": "좋은습관pt-studio-영등포점",
+  "name": "좋은습관PT STUDIO 영등포점",
+  "rank": 273,
+  "score": 1.2654,
+  "previous_rank": 281
+ },
+ {
+  "id": "cc644e53-fae6-4d2f-a498-cae5bc51577a",
+  "slug": "바름핏-운동센터",
+  "name": "바름핏 운동센터",
+  "rank": 274,
+  "score": 1.2654,
+  "previous_rank": 282
+ },
+ {
+  "id": "e139c578-4da5-4983-aa73-b2198b69db90",
+  "slug": "헬링짐",
+  "name": "헬링짐",
+  "rank": 275,
+  "score": 1.2654,
+  "previous_rank": null
+ },
+ {
+  "id": "e27ca852-dbf7-496e-85ef-cf948ec80b25",
+  "slug": "리본필라테스",
+  "name": "리본필라테스",
+  "rank": 276,
+  "score": 1.2654,
+  "previous_rank": 296
+ },
+ {
+  "id": "fa0aabee-0e08-48d0-8a39-bad0567fc3eb",
+  "slug": "짐야드-신도림",
+  "name": "짐야드 (신도림)",
+  "rank": 277,
+  "score": 1.2654,
+  "previous_rank": 283
+ },
+ {
+  "id": "322b58c7-f945-4ea9-ae7a-1ca2d033ea0e",
+  "slug": "마이크로스튜디오",
+  "name": "마이크로스튜디오",
+  "rank": 278,
+  "score": 1.2484,
+  "previous_rank": 285
+ },
+ {
+  "id": "45c7985d-7d4c-47d3-b8e0-e9d1c622475f",
+  "slug": "모던필라테스",
+  "name": "모던필라테스",
+  "rank": 279,
+  "score": 1.2484,
+  "previous_rank": 124
+ },
+ {
+  "id": "08690f13-c0e6-4733-a877-58008dd4f67a",
+  "slug": "바른자세바른운동센터",
+  "name": "바른자세바른운동센터",
+  "rank": 280,
+  "score": 1.2194,
+  "previous_rank": 288
+ },
+ {
+  "id": "3b419823-a76f-483d-92f5-b19a0a06ff45",
+  "slug": "스포애니-한티역점",
+  "name": "스포애니 한티역점",
+  "rank": 281,
+  "score": 1.2194,
+  "previous_rank": null
+ },
+ {
+  "id": "7a8dcdd7-7f6f-4d70-8821-fe3155582922",
+  "slug": "비키니짐",
+  "name": "비키니짐",
+  "rank": 282,
+  "score": 1.2194,
+  "previous_rank": null
+ },
+ {
+  "id": "3006b0a1-f58e-415b-b47f-a4e06cbc1c21",
+  "slug": "jin운동센터-평택송탄점",
+  "name": "JIN운동센터 평택송탄점",
+  "rank": 283,
+  "score": 1.1823,
+  "previous_rank": 289
+ },
+ {
+  "id": "ce2f3e11-b4c0-4a29-9386-74def59ce7dd",
+  "slug": "피티픽",
+  "name": "피티픽",
+  "rank": 284,
+  "score": 1.1823,
+  "previous_rank": null
+ },
+ {
+  "id": "0a59438b-c3a6-4df3-b32d-8d4a865968d8",
+  "slug": "jin운동센터-평택세교점",
+  "name": "JIN운동센터 평택세교점",
+  "rank": 285,
+  "score": 1.1513,
+  "previous_rank": 292
+ },
+ {
+  "id": "d32a88c8-6ed0-4564-8762-b1218a91dc21",
+  "slug": "homefit-홈핏-서비스",
+  "name": "Homefit (홈핏) 서비스",
+  "rank": 286,
+  "score": 1.1513,
+  "previous_rank": 219
+ },
+ {
+  "id": "fed03052-455e-4707-a5d8-319e11eac467",
+  "slug": "머슬프로짐",
+  "name": "머슬프로짐",
+  "rank": 287,
+  "score": 1.1513,
+  "previous_rank": null
+ },
+ {
+  "id": "0ac075d0-f881-4953-a6bd-b447ec797eae",
+  "slug": "리케어-운동센터",
+  "name": "리케어 운동센터",
+  "rank": 288,
+  "score": 1.125,
+  "previous_rank": 294
+ },
+ {
+  "id": "3b911c99-a7d3-42d9-ba82-397f078596b4",
+  "slug": "바디케어짐",
+  "name": "바디케어짐",
+  "rank": 289,
+  "score": 1.125,
+  "previous_rank": null
+ },
+ {
+  "id": "cb7e78c5-dc78-4888-9dc6-072a6ce43951",
+  "slug": "다피티-여성전용-그룹pt",
+  "name": "다피티 여성전용 그룹PT",
+  "rank": 290,
+  "score": 1.125,
+  "previous_rank": 295
+ },
+ {
+  "id": "6b7d6b36-424c-4faa-aa37-ea088b6e54ab",
+  "slug": "더살빠짐",
+  "name": "더살빠짐",
+  "rank": 291,
+  "score": 1.0644,
+  "previous_rank": 300
+ }
+]

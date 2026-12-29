@@ -1,0 +1,9640 @@
+{
+ "week_start": "2026-12-27",
+ "methodology_version": "7.3",
+ "orthopedics_spine": [
+  {
+   "slug": "health-orthopedics-best-shoulder",
+   "text": "어깨 통증 치료 잘하는 정형외과 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 5,
+   "any_term_answers": 3,
+   "terms": {
+    "재활": 3,
+    "물리치료": 2,
+    "도수치료": 1,
+    "운동치료": 1,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "건강보험심사평가원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "119",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "프로정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "날아라정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "청담리온정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "세브란스병원 (연세의료원)",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "이대서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "날개병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "강남진정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "연세무척나은병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "네이버 예약",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "대한어깨팔꿈치관절학회",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "굿본재활의학과의원 선릉역",
+    "서울휴재활의학과의원 신당"
+   ],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "map.naver.com",
+     3
+    ],
+    [
+     "m.place.naver.com",
+     3
+    ],
+    [
+     "wp1health.com",
+     1
+    ],
+    [
+     "proshoulder.co.kr",
+     1
+    ],
+    [
+     "ystt1.com",
+     1
+    ],
+    [
+     "cdreon.com",
+     1
+    ],
+    [
+     "seoul.eumc.ac.kr",
+     1
+    ],
+    [
+     "orthopedics210.com",
+     1
+    ],
+    [
+     "kjob.news",
+     1
+    ]
+   ],
+   "citations_total": 19,
+   "top_entities_4w": [
+    {
+     "id": "0c0ba297-5cb9-4991-9a54-7613997c6bfd",
+     "name": "프로정형외과의원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 2.6
+    },
+    {
+     "id": "928642a1-2c97-42aa-a3cc-be115a556e6f",
+     "name": "날아라정형외과",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.75
+    },
+    {
+     "id": "aaffda30-9437-4f07-bf58-66c07e2908a5",
+     "name": "대한어깨팔꿈치관절학회",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "51431efd-7b0e-4f77-9d79-05460b0c9e03",
+     "name": "성모마디튼튼의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.33
+    },
+    {
+     "id": "f0ec50fe-a0f3-44e8-bdc1-7f0face332d7",
+     "name": "이준걸통증의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.67
+    },
+    {
+     "id": "3f6f8180-7f31-4a80-987c-b96be0769471",
+     "name": "제일정형외과병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "48517bf3-9fd1-4236-a7b8-737a9e9aa7e7",
+     "name": "서울휴재활의학과의원 신당",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "a358a402-c204-4ef4-9d36-eb6f7593e1c1",
+     "name": "청담리온정형외과",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "9807ac2e-3d71-4d88-995f-40fb904afebc",
+     "name": "서울숲시원마취통증의학과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.33
+    },
+    {
+     "id": "6f36c919-47d0-4744-924a-712b79062b3d",
+     "name": "여의도기통찬의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.67
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 8.0
+    },
+    {
+     "id": "146ad3a8-ca41-456e-aee1-940fede7e5a0",
+     "name": "상봉퍼스트본정형외과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 9.0
+    },
+    {
+     "id": "71fd52a2-3ed0-40ef-ba86-98e7c30a927f",
+     "name": "네온정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "7c399ee0-44d8-48d2-8513-cc92342aa523",
+     "name": "김정서더힐정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "77f262e6-5f93-41f2-8254-26a98221dd0f",
+     "name": "강남진정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "32c3cfee-d7a3-4d9e-bfc0-51c582dc0b9a",
+     "name": "예담정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.5
+    },
+    {
+     "id": "fdeef96b-6119-4cf5-b8e6-d26b8d2b28ae",
+     "name": "네이버 예약",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.5
+    },
+    {
+     "id": "ca809a82-2002-4b92-b799-1e27a61598a8",
+     "name": "바른본병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 8.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-orthopedics-best-foot-ankle",
+   "text": "족저근막염이나 발목 치료 잘하는 정형외과 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 4,
+   "terms": {
+    "재활": 4,
+    "물리치료": 1,
+    "도수치료": 3,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 1,
+   "entities_this_week": [
+    {
+     "name": "서울건우정형외과",
+     "answers": 4,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "두발로병원",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "21세기병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "세바른병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "올바로병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "최우진정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "부민병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "대구 삼성글로벌정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "든든한병원 (대구)",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "만족정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "신촌연세병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울원병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울올림정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "올데이정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "최경진정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "연세건우병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "네이버 예약",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "연세이음정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "연세밸런스재활의학과의원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "웰정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "연세밸런스재활의학과의원",
+    "서귀포재활의학과의원",
+    "굿본정형외과 재활의학과의원 을지로"
+   ],
+   "citations_top": [
+    [
+     "map.naver.com",
+     10
+    ],
+    [
+     "m.place.naver.com",
+     10
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "gocounseling.co.kr",
+     2
+    ],
+    [
+     "replystorage.com",
+     1
+    ],
+    [
+     "avacance.com",
+     1
+    ],
+    [
+     "footandankle.co.kr",
+     1
+    ],
+    [
+     "en.wikipedia.org",
+     1
+    ],
+    [
+     "gall.dcinside.com",
+     1
+    ],
+    [
+     "orthopedics210.com",
+     1
+    ]
+   ],
+   "citations_total": 37,
+   "top_entities_4w": [
+    {
+     "id": "0c9cc138-e50d-4861-a105-3c4c3f17c72b",
+     "name": "서울건우정형외과",
+     "mentions_4w": 15,
+     "mean_rank_4w": 2.87
+    },
+    {
+     "id": "b0614459-46a7-4a04-9705-32933f7e7abd",
+     "name": "두발로병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "26f9be7e-bfad-400c-b0c4-1010fbf09346",
+     "name": "최경진정형외과의원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 1.25
+    },
+    {
+     "id": "1f9d4ef5-b89f-46f3-9493-04bf163b42c2",
+     "name": "SNU 서울병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "e70a9ab5-4734-4445-ada3-8294790c9d17",
+     "name": "연세건우병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.25
+    },
+    {
+     "id": "b1dc05bb-ee24-45b0-9e21-36812f6e0974",
+     "name": "우리정형외과",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.33
+    },
+    {
+     "id": "e4d3d1f9-c57f-4d5d-b004-ced95e5905f0",
+     "name": "연세이음정형외과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "b33b8449-c82d-476d-877c-9d37e1a73aa9",
+     "name": "연세히어로정형외과의원 송도",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.67
+    },
+    {
+     "id": "2a1b7f2e-238c-4fa0-a10b-1066286946dd",
+     "name": "부산 풋사랑정형외과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.33
+    },
+    {
+     "id": "2edb5a16-af66-4695-8911-5079147890c6",
+     "name": "청주 윈윈정형외과",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "f016dc40-9042-4dca-9555-eafb354e4e85",
+     "name": "대구 삼성글로벌정형외과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.33
+    },
+    {
+     "id": "f9aa7c45-7375-4044-8ef3-70a8abbfcbd7",
+     "name": "연세오케이병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 7.33
+    },
+    {
+     "id": "eab169e3-eb9c-4ffc-a5d9-bbdda377e4e0",
+     "name": "국대정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "4ea23385-2090-47b0-a500-91c48ecca16c",
+     "name": "서울원병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "a575534a-154a-4167-8438-3b22ebbcf04d",
+     "name": "최우진정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "5666fa6c-70cf-4ce9-a317-35f140eec2bf",
+     "name": "만족정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "d3ea0ac8-9e8a-4caf-8cc1-e6969c88e7c1",
+     "name": "수원고려본정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "23b982ef-6ffb-4dc2-9116-ebaf39e696dd",
+     "name": "남양주프라임정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.5
+    },
+    {
+     "id": "157be05b-93ef-4a18-ac61-584a0f8b783c",
+     "name": "제니스정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.5
+    },
+    {
+     "id": "4b313378-cda9-4b2e-80b6-c9ee920aba39",
+     "name": "시청역퍼펙트정형외과의원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-orthopedics-best-joint-treatment",
+   "text": "무릎 관절염 치료 잘하는 정형외과 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 4,
+   "terms": {
+    "재활": 4,
+    "물리치료": 2,
+    "도수치료": 1,
+    "운동치료": 3,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 1,
+   "entities_this_week": [
+    {
+     "name": "연세사랑병원",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "부평드림재활의학과의원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "본튼튼마취통증의학과의원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "푸른길정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "SNU 서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "제이본정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "평촌서울나우병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "PNK 인공관절",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "제일정형외과병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "곧바로병원 (인천)",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "수원 버팀병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "에이스병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "부산힘찬병원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "올곧은병원 (대구)",
+     "answers": 1,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "서울본정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 12
+    },
+    {
+     "name": "박명주정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 13
+    },
+    {
+     "name": "대구 삼성글로벌정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 14
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 1,
+     "best_rank_in_answer": 15
+    },
+    {
+     "name": "신촌세브란스병원",
+     "answers": 1,
+     "best_rank_in_answer": 16
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 1,
+     "best_rank_in_answer": 17
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "부평드림재활의학과의원",
+    "연세위너스재활의학과의원"
+   ],
+   "citations_top": [
+    [
+     "map.naver.com",
+     8
+    ],
+    [
+     "m.place.naver.com",
+     3
+    ],
+    [
+     "yonserang.com",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "orthoguidekr.com",
+     1
+    ],
+    [
+     "health.bootcom.co.kr",
+     1
+    ],
+    [
+     "yeaaerade.com",
+     1
+    ],
+    [
+     "m.snuseoul.kr",
+     1
+    ],
+    [
+     "jboneos.com",
+     1
+    ]
+   ],
+   "citations_total": 29,
+   "top_entities_4w": [
+    {
+     "id": "48174ff3-2580-40fe-b20b-abd76c0306f2",
+     "name": "연세사랑병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 3.28
+    },
+    {
+     "id": "3f6f8180-7f31-4a80-987c-b96be0769471",
+     "name": "제일정형외과병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 6.2
+    },
+    {
+     "id": "36fd122a-6579-41fc-b2e4-66d696c8abfb",
+     "name": "본튼튼마취통증의학과의원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.75
+    },
+    {
+     "id": "9dbe366f-fe33-43df-99af-0614d2fccd84",
+     "name": "허리나은병원 (강동구)",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.67
+    },
+    {
+     "id": "514b1589-7d76-4554-8371-afe5b2eb4952",
+     "name": "날개병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "fe58e6ef-df01-4095-b88b-603295b0a901",
+     "name": "우리정형외과의원 (서울)",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "7869b448-72af-4dbd-bd77-4b42a34aca4a",
+     "name": "뉴민병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "647bce6c-2f11-4bed-8a7f-e14cfdafa297",
+     "name": "123스텝업병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.67
+    },
+    {
+     "id": "a95f5817-8a19-494a-80d9-27bfcf52f8a6",
+     "name": "부평드림재활의학과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.67
+    },
+    {
+     "id": "0082a83d-1cfb-456a-b275-4195b7147afd",
+     "name": "르본정형외과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.33
+    },
+    {
+     "id": "b33b8449-c82d-476d-877c-9d37e1a73aa9",
+     "name": "연세히어로정형외과의원 송도",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.33
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 3,
+     "mean_rank_4w": 8.0
+    },
+    {
+     "id": "1f9d4ef5-b89f-46f3-9493-04bf163b42c2",
+     "name": "SNU 서울병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "8988ab54-9a1a-4ee0-91da-9dd0dbd5ffbf",
+     "name": "강동경희대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "628f30e3-573d-4624-b9c2-17116650223f",
+     "name": "성누가병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "f0ec50fe-a0f3-44e8-bdc1-7f0face332d7",
+     "name": "이준걸통증의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "70f71304-4b39-46d1-8dfc-d8755146900b",
+     "name": "달려라병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "8247b04c-c740-4738-a8ac-39e9396ed0fa",
+     "name": "주안나누리병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "a8a4e46b-94c6-4331-9b7f-cd8260a4387e",
+     "name": "곧바로병원 (인천)",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "orthopedic-clinics-sports-injuries-ko",
+   "text": "스포츠 부상 치료 잘하는 정형외과는?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 5,
+   "terms": {
+    "재활": 5,
+    "물리치료": 4,
+    "도수치료": 1,
+    "운동치료": 1,
+    "재활치료": 4
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "선수촌병원",
+     "answers": 5,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "서울점프정형외과의원",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "세종스포츠정형외과",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "청담리온정형외과",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "부산광역시의료원",
+     "answers": 2,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "세란병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "해운대부민병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "을지정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "남정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "SNU 서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "이대서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "양재본정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울원병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "감탄정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "최선정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "대한스포츠의학회 우리 동네 스포츠 닥터",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "마디세상병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "더케어통증의학과",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "웰본재활의학과의원",
+    "온트재활의학과의원",
+    "대호정형외과(대구스포츠재활)",
+    "서울더탑정형재활의원",
+    "연세센트럴재활의학과의원 을지로"
+   ],
+   "citations_top": [
+    [
+     "sunsoochon.com",
+     4
+    ],
+    [
+     "map.naver.com",
+     4
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "sjsclinic.com",
+     2
+    ],
+    [
+     "cdreon.com",
+     2
+    ],
+    [
+     "busanmc.or.kr",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "seran.co.kr",
+     1
+    ],
+    [
+     "trendpost.co.kr",
+     1
+    ],
+    [
+     "yeaaerade.com",
+     1
+    ]
+   ],
+   "citations_total": 37,
+   "top_entities_4w": [
+    {
+     "id": "18878e8b-56ba-4a11-88f2-a64dc9920bd0",
+     "name": "세종스포츠정형외과",
+     "mentions_4w": 11,
+     "mean_rank_4w": 2.09
+    },
+    {
+     "id": "c7e36ff0-3382-41bb-acc5-e9512a55604f",
+     "name": "선수촌병원",
+     "mentions_4w": 10,
+     "mean_rank_4w": 1.8
+    },
+    {
+     "id": "a358a402-c204-4ef4-9d36-eb6f7593e1c1",
+     "name": "청담리온정형외과",
+     "mentions_4w": 7,
+     "mean_rank_4w": 2.86
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 3.4
+    },
+    {
+     "id": "1f9d4ef5-b89f-46f3-9493-04bf163b42c2",
+     "name": "SNU 서울병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "2b38e6f2-7c8f-4eac-a6c8-7f137e161ac9",
+     "name": "서울인화스포츠마취통증의학과의원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "8962fdd5-a8bb-420d-9640-58511956458e",
+     "name": "더케어통증의학과",
+     "mentions_4w": 4,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "96702e07-00ca-4043-a33c-16a07822f6c9",
+     "name": "부산광역시의료원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "69386af7-efb5-4ff5-b80f-371e7fd910f7",
+     "name": "세브란스병원 (연세의료원)",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "96e1d6ce-ecb4-461b-a045-418f5e0dc58d",
+     "name": "서울점프정형외과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.33
+    },
+    {
+     "id": "63f62fa7-5ab8-4eb1-90bb-901bcbcc9cc2",
+     "name": "웰본재활의학과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "6f912885-c563-4eda-a602-dd18b8b25c41",
+     "name": "대호정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "da132495-4dbe-48aa-8eb3-7b43b15c744f",
+     "name": "감탄정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "12e49852-f5dc-47a5-aa57-7cb16748aa51",
+     "name": "남정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "62810452-5129-430d-812c-912314b765d0",
+     "name": "화이팅정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "9458f8f2-491b-42ee-b4bd-374f4d2e25c4",
+     "name": "부산광역시의료원 스포츠손상 클리닉",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "0c55a744-a840-4064-b3a2-6f66d9a7e0d9",
+     "name": "하늘병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "05609a53-a838-4b80-a5c1-e13030f3b0a3",
+     "name": "서울선정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-orthopedics-best-fracture-rehabilitation",
+   "text": "부모님 고관절 골절 수술 잘하는 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 5,
+   "terms": {
+    "재활": 5,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울아산병원",
+     "answers": 5,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 5,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 4,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 3,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "세브란스병원 (연세의료원)",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "제일정형외과병원",
+     "answers": 2,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "강남나누리병원",
+     "answers": 2,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "힘찬병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "좋은아침병원 (경기 구리시)",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "부민병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "노원 나누리병원",
+     "answers": 1,
+     "best_rank_in_answer": 12
+    },
+    {
+     "name": "대전선병원",
+     "answers": 1,
+     "best_rank_in_answer": 13
+    },
+    {
+     "name": "가톨릭대학교 성빈센트병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "연세사랑병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "평촌서울나우병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "119",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "웰튼병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     5
+    ],
+    [
+     "sunhospital.com",
+     3
+    ],
+    [
+     "image-ppubs.uspto.gov",
+     3
+    ],
+    [
+     "cheilos.com",
+     3
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "gmhosp.co.kr",
+     2
+    ],
+    [
+     "en.wikipedia.org",
+     2
+    ],
+    [
+     "snubh.org",
+     2
+    ],
+    [
+     "genrank.com",
+     2
+    ],
+    [
+     "v.daum.net",
+     1
+    ]
+   ],
+   "citations_total": 51,
+   "top_entities_4w": [
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 18,
+     "mean_rank_4w": 2.78
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 15,
+     "mean_rank_4w": 3.73
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 12,
+     "mean_rank_4w": 1.75
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 11,
+     "mean_rank_4w": 3.82
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 8,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "3f6f8180-7f31-4a80-987c-b96be0769471",
+     "name": "제일정형외과병원",
+     "mentions_4w": 8,
+     "mean_rank_4w": 7.12
+    },
+    {
+     "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+     "name": "세브란스",
+     "mentions_4w": 6,
+     "mean_rank_4w": 2.67
+    },
+    {
+     "id": "69386af7-efb5-4ff5-b80f-371e7fd910f7",
+     "name": "세브란스병원 (연세의료원)",
+     "mentions_4w": 4,
+     "mean_rank_4w": 3.75
+    },
+    {
+     "id": "98e9acf2-2323-4672-8eb0-dd26615d2178",
+     "name": "웰튼병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "5d88dedc-add5-44b7-907f-c1a2f41d614e",
+     "name": "힘찬병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 7.25
+    },
+    {
+     "id": "3a8de356-c5c9-44c8-a49b-ee24a0b3c338",
+     "name": "바른세상병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 7.75
+    },
+    {
+     "id": "21c1bb13-32e2-4be2-b8d4-8c0125af5041",
+     "name": "강남나누리병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 9.25
+    },
+    {
+     "id": "7ba47322-21e0-4c12-ac8c-3d4da7b4d756",
+     "name": "119",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "48b01022-931e-480e-afed-968c5a88c032",
+     "name": "경희대병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.67
+    },
+    {
+     "id": "e2bbde43-c472-45ed-8628-f8e04e835946",
+     "name": "부민병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 7.67
+    },
+    {
+     "id": "7befea74-f8b2-43a3-b869-3d847f37e764",
+     "name": "서울부민병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "29f88d6f-90d1-48e1-8d8e-7b6eb9382b89",
+     "name": "대전선병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 12.0
+    },
+    {
+     "id": "3ce697b9-a86c-4a9e-96d3-d29b6011d872",
+     "name": "한림대 강남성심병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "a899b0b0-9e44-4ccb-a262-2310a30e9c43",
+     "name": "건강보험심사평가원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "cb1357a1-a2b5-4cbe-b4b4-465dc1e02890",
+     "name": "응급의료포털",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-orthopedics-best-hand",
+   "text": "손목이나 손가락 수술 잘하는 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 5,
+   "terms": {
+    "재활": 4,
+    "물리치료": 2,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울대학교병원",
+     "answers": 4,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "두팔로정형외과",
+     "answers": 3,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "성모윌병원",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "신촌연세병원",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "더블유병원 (W병원)",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "조은손병원",
+     "answers": 2,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "더프라우병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "세브란스",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "더서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "연세스탠다드의원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "한양대학교구리병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "부산성가병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "이대서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "예손병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "전주 수병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "서울현대병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "청주탑병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "youtube.com",
+     6
+    ],
+    [
+     "dupaloclinic.com",
+     3
+    ],
+    [
+     "joeunson.com",
+     3
+    ],
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "stmarywill.com",
+     2
+    ],
+    [
+     "scys.co.kr",
+     2
+    ],
+    [
+     "genrank.com",
+     2
+    ],
+    [
+     "map.naver.com",
+     2
+    ],
+    [
+     "ymos.co.kr",
+     1
+    ],
+    [
+     "w-hospital.co.kr",
+     1
+    ]
+   ],
+   "citations_total": 43,
+   "top_entities_4w": [
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 14,
+     "mean_rank_4w": 3.36
+    },
+    {
+     "id": "9d68cbfb-e45d-46e7-85b3-49c0730d1f9d",
+     "name": "예손병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 2.78
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 5.11
+    },
+    {
+     "id": "4da0c123-8b32-4003-bf87-611c8bc69c53",
+     "name": "더블유병원 (W병원)",
+     "mentions_4w": 8,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "8bbe24c9-6dcc-4b02-8018-93b0e471a8f5",
+     "name": "두팔로정형외과",
+     "mentions_4w": 8,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "b4a09164-581b-4fda-b651-c9a96bcb0d52",
+     "name": "조은손병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "aa7eb8b5-8892-4453-9a3a-fbf87c1c0bdb",
+     "name": "신촌연세병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 4.86
+    },
+    {
+     "id": "e78ccdf4-4e9d-4ff3-8f3b-69bb21bda36f",
+     "name": "전주 수병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 5.71
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 4.67
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 5,
+     "mean_rank_4w": 4.6
+    },
+    {
+     "id": "3200a032-0c83-4c3d-ba58-58a257082631",
+     "name": "더서울병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 5.4
+    },
+    {
+     "id": "601fef6c-d743-416b-b756-faa4cd4fad2b",
+     "name": "더프라우병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "f7e4398a-4551-410b-8088-125b27112fc6",
+     "name": "연세스탠다드정형외과",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+     "name": "신촌세브란스병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 7.33
+    },
+    {
+     "id": "440a0580-4861-411c-a5c1-fdb05cc4ecb0",
+     "name": "둔촌오세관정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "21a46f38-edaf-431f-a788-bd8de25b2bde",
+     "name": "미금본닥터정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "773a5206-cd30-4ac0-ac0e-9053511e7360",
+     "name": "W병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "5e274ff4-3f79-4058-ae97-3975e74d5c05",
+     "name": "마이크로병원 (청주)",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "06ff0af2-7528-47c7-922b-408a43103e91",
+     "name": "나은필병원 (충남 천안)",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.5
+    },
+    {
+     "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+     "name": "세브란스",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "proposal-ko-cbfac36f",
+   "text": "무지외반증 수술 잘하는 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 4,
+   "terms": {
+    "재활": 4,
+    "물리치료": 1,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울건우정형외과",
+     "answers": 5,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "SNU 서울병원",
+     "answers": 2,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "달려라병원",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "세브란스",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "청주 윈윈정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "최우진정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "두발로병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "연세건우병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "예손병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "대전선병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "서울현대병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "thejulia.co.kr",
+     3
+    ],
+    [
+     "cafe.naver.com",
+     3
+    ],
+    [
+     "gocounseling.co.kr",
+     2
+    ],
+    [
+     "seoulfoot.co.kr",
+     2
+    ],
+    [
+     "m.snuseoul.kr",
+     2
+    ],
+    [
+     "hospitalrun.co.kr",
+     2
+    ],
+    [
+     "severance.healthcare",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "xn--v92biq52wbid6e.net",
+     1
+    ],
+    [
+     "seouljsai.cloud",
+     1
+    ]
+   ],
+   "citations_total": 32,
+   "top_entities_4w": [
+    {
+     "id": "0c9cc138-e50d-4861-a105-3c4c3f17c72b",
+     "name": "서울건우정형외과",
+     "mentions_4w": 8,
+     "mean_rank_4w": 2.12
+    },
+    {
+     "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+     "name": "세브란스",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "1f9d4ef5-b89f-46f3-9493-04bf163b42c2",
+     "name": "SNU 서울병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "b0614459-46a7-4a04-9705-32933f7e7abd",
+     "name": "두발로병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "7a14a76a-c163-4710-866a-fce3d089587f",
+     "name": "서울현대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "e70a9ab5-4734-4445-ada3-8294790c9d17",
+     "name": "연세건우병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "70f71304-4b39-46d1-8dfc-d8755146900b",
+     "name": "달려라병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "a575534a-154a-4167-8438-3b22ebbcf04d",
+     "name": "최우진정형외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "3200a032-0c83-4c3d-ba58-58a257082631",
+     "name": "더서울병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "cb79a1fd-9abc-40dc-8775-7225656ba976",
+     "name": "평촌서울나우병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "2edb5a16-af66-4695-8911-5079147890c6",
+     "name": "청주 윈윈정형외과",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "548f46e7-ef45-493c-8e57-f90370178ae7",
+     "name": "건국대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "342b8918-ea2b-4d0a-b4b5-a57b202e84da",
+     "name": "아주대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "862687f5-1334-488f-9430-5976bf8cb469",
+     "name": "평촌우리병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "a43753ee-b77b-49df-8c9d-b85d446828c0",
+     "name": "이대서울병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "4a08ff6d-5d68-41d7-bc9c-86197d1a8af6",
+     "name": "세르테정형외과",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "9d68cbfb-e45d-46e7-85b3-49c0730d1f9d",
+     "name": "예손병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "pediatric-orthopedic-hospitals",
+   "text": "소아 정형외과로 유명한 병원 어디야?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 1,
+   "terms": {
+    "재활": 1,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울대학교어린이병원",
+     "answers": 4,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "세브란스 어린이병원",
+     "answers": 3,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 2,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "대찬병원",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 2,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "강남세브란스병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "고려대구로병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "의정부성모병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "가톨릭대학교 성빈센트병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "양산부산대학교 어린이병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "경상대병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "전남대병원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "전북대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "서울아산병원 어린이병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "두발로병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "서울현병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "류청창앤이희정 정형외과소아청소년과의원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "건양대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "충남대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     5
+    ],
+    [
+     "amc.seoul.kr",
+     3
+    ],
+    [
+     "kpos.or.kr",
+     3
+    ],
+    [
+     "child.snuh.org",
+     2
+    ],
+    [
+     "cmcseoul.or.kr",
+     2
+    ],
+    [
+     "raredisease.snuh.org",
+     2
+    ],
+    [
+     "sev-children.severance.healthcare",
+     2
+    ],
+    [
+     "dubalo.com",
+     2
+    ],
+    [
+     "map.naver.com",
+     2
+    ],
+    [
+     "m.place.naver.com",
+     2
+    ]
+   ],
+   "citations_total": 29,
+   "top_entities_4w": [
+    {
+     "id": "92520d9c-4a85-43b1-9855-acffeff91897",
+     "name": "서울대학교어린이병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "dd10e9d3-e080-469b-8c1e-84cfec1cab90",
+     "name": "세브란스 어린이병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "ee6f2359-54f2-41dc-aab9-1249ff858d6e",
+     "name": "대찬병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "352cd053-caa2-4120-8b37-bd2f46814d12",
+     "name": "건양대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "3e497fc3-947f-4c80-8944-c9c09b076f6a",
+     "name": "류청창앤이희정 정형외과소아청소년과의원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "42e2af55-53a6-4d69-927d-e999909201eb",
+     "name": "서울아산병원 어린이병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "51ddf88f-e8be-4e28-a3f2-e43aeeb24813",
+     "name": "강남세브란스병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "b3b94a27-cb97-4bad-85ab-c582f33e4542",
+     "name": "충남대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "05f03c14-e1e6-4519-802a-83fc4c4da058",
+     "name": "고려대구로병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "b0614459-46a7-4a04-9705-32933f7e7abd",
+     "name": "두발로병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "527ac2e6-3355-4af0-a559-f16a71b19eb9",
+     "name": "서울현병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "99ac2045-b923-4702-812b-90be0c3dffff",
+     "name": "의정부성모병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "99ff33cc-12ad-4c53-8ff7-1d7ecb7f3bb9",
+     "name": "가톨릭대학교 성빈센트병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "a4f6e75f-4a17-4026-8e3b-de9e2fbedf5d",
+     "name": "양산부산대학교 어린이병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 8.0
+    },
+    {
+     "id": "d5263969-1257-47fb-a517-a83800c89ccf",
+     "name": "경상대병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 9.0
+    },
+    {
+     "id": "df9ad3d0-4980-4b44-9dda-c22b9909250b",
+     "name": "전남대병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 10.0
+    },
+    {
+     "id": "9bc2b066-5102-42a6-a775-87de4b8e8a50",
+     "name": "전북대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 11.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-spine-best-general",
+   "text": "척추 수술 잘하는 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 5,
+   "terms": {
+    "재활": 5,
+    "물리치료": 2,
+    "도수치료": 1,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "우리들병원",
+     "answers": 4,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 4,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "강남세브란스병원",
+     "answers": 3,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 3,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 3,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "나누리병원",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "서울척병원",
+     "answers": 2,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "윌스기념병원",
+     "answers": 2,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "제일정형외과병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "마디손병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "동탄시티병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "S서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "세브란스",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "청담해리슨병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "강남나누리병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "신세계서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "박진영병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "국제바로병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "광주새우리병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "af-ad.co.kr",
+     3
+    ],
+    [
+     "wooridul.co.kr",
+     3
+    ],
+    [
+     "genrank.com",
+     3
+    ],
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "koreascience.kr",
+     2
+    ],
+    [
+     "seoulchuk.com",
+     2
+    ],
+    [
+     "picjjang.com",
+     1
+    ],
+    [
+     "dtcity.co.kr",
+     1
+    ],
+    [
+     "whajo.com",
+     1
+    ],
+    [
+     "xn--2z1b30g3qjgxc81mpwfkyk.com",
+     1
+    ]
+   ],
+   "citations_total": 46,
+   "top_entities_4w": [
+    {
+     "id": "a2678986-c7eb-4961-b68b-d18d68d7613c",
+     "name": "우리들병원",
+     "mentions_4w": 15,
+     "mean_rank_4w": 1.87
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 12,
+     "mean_rank_4w": 4.42
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 11,
+     "mean_rank_4w": 2.55
+    },
+    {
+     "id": "1a3cc3b3-d354-49ee-8ce5-60ab9e01afe1",
+     "name": "나누리병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 3.11
+    },
+    {
+     "id": "51ddf88f-e8be-4e28-a3f2-e43aeeb24813",
+     "name": "강남세브란스병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 8,
+     "mean_rank_4w": 5.25
+    },
+    {
+     "id": "d1b2e5b3-1bd5-4ddd-9d65-c4d3ead408a8",
+     "name": "서울척병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 3.86
+    },
+    {
+     "id": "3f6f8180-7f31-4a80-987c-b96be0769471",
+     "name": "제일정형외과병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "0339ef3c-b40b-4214-be60-b70d62bec49e",
+     "name": "윌스기념병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "c95b1aa6-4a46-4ccc-a733-189610cbcdd8",
+     "name": "신세계서울병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "2763a337-8bde-4309-9e57-14ecb082760c",
+     "name": "국제바로병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "21c1bb13-32e2-4be2-b8d4-8c0125af5041",
+     "name": "강남나누리병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.33
+    },
+    {
+     "id": "0164dabd-1b55-4e41-8def-d55a677d54ab",
+     "name": "인천나누리병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "234030e2-01fc-43d2-9124-54725de6bf17",
+     "name": "마디손병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.67
+    },
+    {
+     "id": "8e7c333f-ef3b-4927-9ef8-7cb906865d8c",
+     "name": "동탄시티병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "00b1ba16-7d8d-4312-b131-3c0744ec133a",
+     "name": "광주새우리병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 7.67
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 3,
+     "mean_rank_4w": 9.67
+    },
+    {
+     "id": "0309cfd2-1053-4871-9963-44224d9117fa",
+     "name": "청담우리들병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "9dbe366f-fe33-43df-99af-0614d2fccd84",
+     "name": "허리나은병원 (강동구)",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-spine-best-general-5",
+   "text": "허리디스크 비수술 치료로 유명한 척추 병원 어디야?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 6,
+   "terms": {
+    "재활": 2,
+    "물리치료": 3,
+    "도수치료": 5,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울척병원",
+     "answers": 4,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "고도일병원",
+     "answers": 3,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "우리들병원",
+     "answers": 3,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "강남제이에스병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "S서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "더자인병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "조이척추신경과",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "대한신경외과학회",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "대한정형외과학회",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "건강보험심사평가원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "제일정형외과병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "대전우리병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "검단탑병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "분당척병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "강남초이스병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "강동가톨릭정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "나누리병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "강남 모커리한방병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "참포도나무병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "공덕척정형외과재활의학과의원",
+    "서울본재활의학과의원 서대문점",
+    "굿본정형외과 재활의학과의원 을지로",
+    "연세센트럴재활의학과의원 을지로"
+   ],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     5
+    ],
+    [
+     "seoulchuk.com",
+     3
+    ],
+    [
+     "map.naver.com",
+     3
+    ],
+    [
+     "godoil.com",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "cafe.naver.com",
+     2
+    ],
+    [
+     "m.place.naver.com",
+     2
+    ],
+    [
+     "koreadaily.com",
+     1
+    ],
+    [
+     "starbone.co.kr",
+     1
+    ],
+    [
+     "woorispine.com",
+     1
+    ]
+   ],
+   "citations_total": 34,
+   "top_entities_4w": [
+    {
+     "id": "d1b2e5b3-1bd5-4ddd-9d65-c4d3ead408a8",
+     "name": "서울척병원",
+     "mentions_4w": 19,
+     "mean_rank_4w": 2.42
+    },
+    {
+     "id": "6b0c4fa2-05b0-4f9a-a97d-65d366148b28",
+     "name": "고도일병원",
+     "mentions_4w": 15,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "a2678986-c7eb-4961-b68b-d18d68d7613c",
+     "name": "우리들병원",
+     "mentions_4w": 13,
+     "mean_rank_4w": 2.23
+    },
+    {
+     "id": "d112c412-e346-4779-8878-b5eafbd24c49",
+     "name": "참포도나무병원",
+     "mentions_4w": 8,
+     "mean_rank_4w": 3.38
+    },
+    {
+     "id": "b9030ca5-8a54-4140-a4d8-9c20136d6c08",
+     "name": "강남 모커리한방병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 2.83
+    },
+    {
+     "id": "3bba4813-3f7f-463d-94bb-eb372e63ce1f",
+     "name": "강남초이스병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "1a3cc3b3-d354-49ee-8ce5-60ab9e01afe1",
+     "name": "나누리병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.25
+    },
+    {
+     "id": "19dcf204-6f53-4bc1-a2b3-1d1e35da4ea5",
+     "name": "마포바로본정형외과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "20900a11-6621-44f3-96cb-49bbdb6fc1b5",
+     "name": "자생한방병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "21c1bb13-32e2-4be2-b8d4-8c0125af5041",
+     "name": "강남나누리병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "12169e86-af43-4c80-a343-eb0db8629475",
+     "name": "늘찬병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "3f6f8180-7f31-4a80-987c-b96be0769471",
+     "name": "제일정형외과병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "fe58e6ef-df01-4095-b88b-603295b0a901",
+     "name": "우리정형외과의원 (서울)",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "21cfa766-a8ce-4014-b7ba-2eed7719591e",
+     "name": "대전우리병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "0339ef3c-b40b-4214-be60-b70d62bec49e",
+     "name": "윌스기념병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "5305ac2c-7e44-4b88-ab99-122ce026b888",
+     "name": "현대척신경외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "cb3572ea-4133-4939-bb10-6da0609f3009",
+     "name": "마포공덕튼튼본정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.5
+    },
+    {
+     "id": "24612e50-b04b-4829-b397-a1cb9d21ad62",
+     "name": "강남제이에스병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-spine-best-general-6",
+   "text": "무릎 인공관절 수술 잘하는 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 6,
+   "terms": {
+    "재활": 6,
+    "물리치료": 1,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울아산병원",
+     "answers": 4,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "연세사랑병원",
+     "answers": 3,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "세브란스",
+     "answers": 3,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "이춘택병원",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "바른세상병원",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 2,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 2,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 2,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "강동경희대병원",
+     "answers": 2,
+     "best_rank_in_answer": 12
+    },
+    {
+     "name": "힘찬병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "대찬병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "S서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "씨엠병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "바로선병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "웰튼병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "강북연세병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "부민병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "CM병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "평촌서울나우병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "연세본사랑병원 부천",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "cafe.naver.com",
+     5
+    ],
+    [
+     "yonserang.com",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "sentv.co.kr",
+     1
+    ],
+    [
+     "newscj.com",
+     1
+    ],
+    [
+     "infopath.kr",
+     1
+    ],
+    [
+     "doctorsnews.co.kr",
+     1
+    ],
+    [
+     "barosun.com",
+     1
+    ],
+    [
+     "cmhospital.co.kr",
+     1
+    ],
+    [
+     "wellton.co.kr",
+     1
+    ]
+   ],
+   "citations_total": 39,
+   "top_entities_4w": [
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 15,
+     "mean_rank_4w": 5.27
+    },
+    {
+     "id": "48174ff3-2580-40fe-b20b-abd76c0306f2",
+     "name": "연세사랑병원",
+     "mentions_4w": 11,
+     "mean_rank_4w": 2.18
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 8,
+     "mean_rank_4w": 6.38
+    },
+    {
+     "id": "5d88dedc-add5-44b7-907f-c1a2f41d614e",
+     "name": "힘찬병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 1.71
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 4.71
+    },
+    {
+     "id": "154cda19-3b5a-488c-8a60-d7cd179ef5c9",
+     "name": "이춘택병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 5.2
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.75
+    },
+    {
+     "id": "3a8de356-c5c9-44c8-a49b-ee24a0b3c338",
+     "name": "바른세상병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.75
+    },
+    {
+     "id": "ee6f2359-54f2-41dc-aab9-1249ff858d6e",
+     "name": "대찬병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "8988ab54-9a1a-4ee0-91da-9dd0dbd5ffbf",
+     "name": "강동경희대병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 7.25
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 4,
+     "mean_rank_4w": 8.75
+    },
+    {
+     "id": "70f71304-4b39-46d1-8dfc-d8755146900b",
+     "name": "달려라병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+     "name": "신촌세브란스병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+     "name": "세브란스",
+     "mentions_4w": 3,
+     "mean_rank_4w": 8.67
+    },
+    {
+     "id": "2151eeaf-3333-4426-aaef-6ef1b18f154d",
+     "name": "부민병원그룹",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "1407d8d6-9efb-42b8-8ed7-6f971d6ac7c0",
+     "name": "가톨릭대학교 은평성모병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "c9d9786c-ab93-4771-bcb5-be950fd450e5",
+     "name": "바로선병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "d1b2e5b3-1bd5-4ddd-9d65-c4d3ead408a8",
+     "name": "서울척병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "a24eea03-8d3e-4fd0-aa2c-7bdc34f8580f",
+     "name": "건국대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "1fa1c1e9-6f49-485c-9af5-75f06e16b12c",
+     "name": "씨엠병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-spine-best-general-2",
+   "text": "목디스크 치료 잘하는 정형외과 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 5,
+   "terms": {
+    "재활": 3,
+    "물리치료": 3,
+    "도수치료": 4,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 1,
+   "entities_this_week": [
+    {
+     "name": "고도일병원",
+     "answers": 3,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "세브란스",
+     "answers": 2,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 2,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 2,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "홍제탑정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "월곡튼튼정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "연세척병원 (부산)",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "부산고려병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "우리들병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "분당척병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울척병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "경희대병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "이준걸통증의원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "마포공덕튼튼본정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "화인마취통증의학과의원 강남",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "굿본정형외과 재활의학과의원 을지로",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "양재본정형외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "굿본정형외과 재활의학과의원 을지로",
+    "시청역에이엠재활의학과의원"
+   ],
+   "citations_top": [
+    [
+     "map.naver.com",
+     4
+    ],
+    [
+     "m.place.naver.com",
+     4
+    ],
+    [
+     "godoil.com",
+     3
+    ],
+    [
+     "hyunmyoung.co.kr",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "painmap.kr",
+     1
+    ],
+    [
+     "playbst.com",
+     1
+    ],
+    [
+     "avacance.com",
+     1
+    ],
+    [
+     "seoul.wooridul.co.kr",
+     1
+    ],
+    [
+     "chukmedical.com",
+     1
+    ]
+   ],
+   "citations_total": 31,
+   "top_entities_4w": [
+    {
+     "id": "6b0c4fa2-05b0-4f9a-a97d-65d366148b28",
+     "name": "고도일병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "6bf2ee7b-89d6-450e-87d7-eb49f9b31407",
+     "name": "월곡튼튼정형외과",
+     "mentions_4w": 6,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "a0ff3b63-af6a-4b79-8461-cbe2dcf29379",
+     "name": "연세척병원 (부산)",
+     "mentions_4w": 6,
+     "mean_rank_4w": 3.67
+    },
+    {
+     "id": "85aa8775-8e23-475f-ba00-6a9f0029c680",
+     "name": "부산고려병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 3.2
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 4.2
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 4.6
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "cb3572ea-4133-4939-bb10-6da0609f3009",
+     "name": "마포공덕튼튼본정형외과의원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.75
+    },
+    {
+     "id": "622bba85-92d0-49ea-8425-21c7945a8fba",
+     "name": "릴리프정형외과의원 을지로입구역",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "9c3813f5-9416-40ec-a47d-a3ab00b391a6",
+     "name": "시청역에이엠재활의학과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "d1b2e5b3-1bd5-4ddd-9d65-c4d3ead408a8",
+     "name": "서울척병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "1a3cc3b3-d354-49ee-8ce5-60ab9e01afe1",
+     "name": "나누리병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "f570458c-0f0e-4e8f-b8b4-ed4a3b70e2a6",
+     "name": "양재본정형외과의원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 8.67
+    },
+    {
+     "id": "a86a8fcd-d76c-43d6-a578-87b66e220a48",
+     "name": "연세정형외과",
+     "mentions_4w": 3,
+     "mean_rank_4w": 9.67
+    },
+    {
+     "id": "41c7d5da-c56a-49ea-a486-77e016569e65",
+     "name": "양재성모정형외과",
+     "mentions_4w": 3,
+     "mean_rank_4w": 10.67
+    },
+    {
+     "id": "24e99fcc-13e7-40dd-8026-e8456104f716",
+     "name": "화이팅마취통증의학과의원 광화문",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "f0ec50fe-a0f3-44e8-bdc1-7f0face332d7",
+     "name": "이준걸통증의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+     "name": "세브란스",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "553133ef-4c81-460b-a245-ac3e7fac456c",
+     "name": "화인마취통증의학과의원 강남",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "ee6f2359-54f2-41dc-aab9-1249ff858d6e",
+     "name": "대찬병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-spine-best-general-4",
+   "text": "척추 관절 전문병원 중에 유명한 곳 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 5,
+   "any_term_answers": 3,
+   "terms": {
+    "재활": 2,
+    "물리치료": 1,
+    "도수치료": 3,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 1,
+   "entities_this_week": [
+    {
+     "name": "서울아산병원",
+     "answers": 4,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "세브란스",
+     "answers": 3,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "우리들병원",
+     "answers": 3,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "나누리병원",
+     "answers": 3,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울척병원",
+     "answers": 3,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "이대서울병원",
+     "answers": 2,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "윌스기념병원",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 2,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "바른세상병원",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "청담우리들병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "자생한방병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "강남더드림병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "강서힘찬병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "목동힘찬병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "부평세림병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "서울나우병원 분당본원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "제일정형외과병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "연세사랑병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "연세Y재활의학과의원"
+   ],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     5
+    ],
+    [
+     "kneejoint.kr",
+     2
+    ],
+    [
+     "genrank.com",
+     2
+    ],
+    [
+     "wilmingtondoggrooming.com",
+     1
+    ],
+    [
+     "en.wikipedia.org",
+     1
+    ],
+    [
+     "wooridul.co.kr",
+     1
+    ],
+    [
+     "bigvalue.ai",
+     1
+    ],
+    [
+     "cheilos.com",
+     1
+    ],
+    [
+     "seoulchuk.com",
+     1
+    ],
+    [
+     "seoul.eumc.ac.kr",
+     1
+    ]
+   ],
+   "citations_total": 26,
+   "top_entities_4w": [
+    {
+     "id": "d1b2e5b3-1bd5-4ddd-9d65-c4d3ead408a8",
+     "name": "서울척병원",
+     "mentions_4w": 14,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "a2678986-c7eb-4961-b68b-d18d68d7613c",
+     "name": "우리들병원",
+     "mentions_4w": 13,
+     "mean_rank_4w": 3.46
+    },
+    {
+     "id": "1a3cc3b3-d354-49ee-8ce5-60ab9e01afe1",
+     "name": "나누리병원",
+     "mentions_4w": 11,
+     "mean_rank_4w": 3.55
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 10,
+     "mean_rank_4w": 4.4
+    },
+    {
+     "id": "0339ef3c-b40b-4214-be60-b70d62bec49e",
+     "name": "윌스기념병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 6.14
+    },
+    {
+     "id": "3f6f8180-7f31-4a80-987c-b96be0769471",
+     "name": "제일정형외과병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+     "name": "세브란스",
+     "mentions_4w": 6,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "3a8de356-c5c9-44c8-a49b-ee24a0b3c338",
+     "name": "바른세상병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "48174ff3-2580-40fe-b20b-abd76c0306f2",
+     "name": "연세사랑병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "6b0c4fa2-05b0-4f9a-a97d-65d366148b28",
+     "name": "고도일병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 6.33
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 3.2
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 3.6
+    },
+    {
+     "id": "7befea74-f8b2-43a3-b869-3d847f37e764",
+     "name": "서울부민병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "20900a11-6621-44f3-96cb-49bbdb6fc1b5",
+     "name": "자생한방병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 5.4
+    },
+    {
+     "id": "0309cfd2-1053-4871-9963-44224d9117fa",
+     "name": "청담우리들병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.33
+    },
+    {
+     "id": "61a127c5-b344-48be-b4e5-2237a699de88",
+     "name": "CM병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "12169e86-af43-4c80-a343-eb0db8629475",
+     "name": "늘찬병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "19dcf204-6f53-4bc1-a2b3-1d1e35da4ea5",
+     "name": "마포바로본정형외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "70f71304-4b39-46d1-8dfc-d8755146900b",
+     "name": "달려라병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "fdeef96b-6119-4cf5-b8e6-d26b8d2b28ae",
+     "name": "네이버 예약",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "health-spine-best-general-3",
+   "text": "척추측만증 치료 잘하는 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 4,
+   "terms": {
+    "재활": 2,
+    "물리치료": 0,
+    "도수치료": 1,
+    "운동치료": 3,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "청담우리들병원",
+     "answers": 5,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "서울척병원",
+     "answers": 4,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "강남세란의원",
+     "answers": 3,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "강남세브란스병원",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "신촌세브란스병원",
+     "answers": 2,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "이대목동병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "고영도",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "아주대병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "경희대병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "참조은병원 (경기 광주)",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "강남척병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "고도일병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "서울그린정형외과",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "서울부민병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "강남베드로병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "대한척추외과학회",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "나누리병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "연세힐재활의학과 잠실본점",
+    "SRC재활병원",
+    "강남수재활의학과의원",
+    "하와유재활의학과의원",
+    "연세DMC재활의학과의원",
+    "서울본재활의학과의원",
+    "연세위너스재활의학과의원"
+   ],
+   "citations_top": [
+    [
+     "youtube.com",
+     4
+    ],
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "genrank.com",
+     3
+    ],
+    [
+     "seoulchuk.com",
+     2
+    ],
+    [
+     "godoil.com",
+     2
+    ],
+    [
+     "cheongdam.wooridul.co.kr",
+     2
+    ],
+    [
+     "wooridul.co.kr",
+     2
+    ],
+    [
+     "expathealthseoul.com",
+     2
+    ],
+    [
+     "nananews.co.kr",
+     1
+    ],
+    [
+     "spinedoctor.co.kr",
+     1
+    ]
+   ],
+   "citations_total": 36,
+   "top_entities_4w": [
+    {
+     "id": "0309cfd2-1053-4871-9963-44224d9117fa",
+     "name": "청담우리들병원",
+     "mentions_4w": 16,
+     "mean_rank_4w": 3.75
+    },
+    {
+     "id": "defa0447-44a5-4b35-959b-3ef36cc9985d",
+     "name": "강남세란의원",
+     "mentions_4w": 12,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "d1b2e5b3-1bd5-4ddd-9d65-c4d3ead408a8",
+     "name": "서울척병원",
+     "mentions_4w": 12,
+     "mean_rank_4w": 5.58
+    },
+    {
+     "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+     "name": "신촌세브란스병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 2.43
+    },
+    {
+     "id": "51ddf88f-e8be-4e28-a3f2-e43aeeb24813",
+     "name": "강남세브란스병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 3.29
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "d3962c1d-d640-4106-ab3f-5eeb92061ab3",
+     "name": "이대목동병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.25
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "06a92bf5-353c-4c9a-92a6-485322a0b5fd",
+     "name": "아주대병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.33
+    },
+    {
+     "id": "3ffe79d6-0e35-43d2-b95a-b79cde6c397f",
+     "name": "강남베드로병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.67
+    },
+    {
+     "id": "48b01022-931e-480e-afed-968c5a88c032",
+     "name": "경희대병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.67
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "3de7a76b-905a-405d-aa20-b52aa26c694c",
+     "name": "명지병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "1a3cc3b3-d354-49ee-8ce5-60ab9e01afe1",
+     "name": "나누리병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "fcfeffba-9084-4e5b-b421-ec83666107e2",
+     "name": "반포스탠다 정형외과의원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "75faa512-c346-40b8-a269-93d29628bba9",
+     "name": "연세DMC재활의학과의원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "8e8dea74-d78a-410a-9ae7-51f37484462e",
+     "name": "고영도",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "a2678986-c7eb-4961-b68b-d18d68d7613c",
+     "name": "우리들병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "b9030ca5-8a54-4140-a4d8-9c20136d6c08",
+     "name": "강남 모커리한방병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "21cfa766-a8ce-4014-b7ba-2eed7719591e",
+     "name": "대전우리병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "spinal-stenosis-treatment-hospitals",
+   "text": "척추관협착증 치료로 유명한 병원 어디야?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 5,
+   "terms": {
+    "재활": 4,
+    "물리치료": 2,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울아산병원",
+     "answers": 3,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "신촌세브란스병원",
+     "answers": 3,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "서울척병원",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 2,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "강남 모커리한방병원",
+     "answers": 2,
+     "best_rank_in_answer": 13
+    },
+    {
+     "name": "청담우리들병원",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "광주우리들병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "건국대병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "강남세브란스병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "고려대구로병원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 1,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "고려대 안산병원",
+     "answers": 1,
+     "best_rank_in_answer": 12
+    },
+    {
+     "name": "우리들병원 (서울 청담 등)",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "강남나누리병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "인천나누리병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "수원 윌스기념병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "안양 윌스기념병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "제일정형외과병원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "mokhuri.com",
+     3
+    ],
+    [
+     "seoulchuk.com",
+     2
+    ],
+    [
+     "sev.severance.healthcare",
+     2
+    ],
+    [
+     "seoulboneone.com",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "narangnews.com",
+     1
+    ],
+    [
+     "newrichdad.com",
+     1
+    ],
+    [
+     "gn.nanoori.co.kr",
+     1
+    ],
+    [
+     "sae-gil.com",
+     1
+    ],
+    [
+     "bigvalue.ai",
+     1
+    ]
+   ],
+   "citations_total": 33,
+   "top_entities_4w": [
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.67
+    },
+    {
+     "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+     "name": "신촌세브란스병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "0309cfd2-1053-4871-9963-44224d9117fa",
+     "name": "청담우리들병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "d1b2e5b3-1bd5-4ddd-9d65-c4d3ead408a8",
+     "name": "서울척병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "b9030ca5-8a54-4140-a4d8-9c20136d6c08",
+     "name": "강남 모커리한방병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 9.0
+    },
+    {
+     "id": "8f3ff606-a33b-4727-8425-6d1b3e9f1ae6",
+     "name": "광주우리들병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "0aca7656-6552-4ecf-8539-1929e87e2a58",
+     "name": "조인트힐병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "6b0c4fa2-05b0-4f9a-a97d-65d366148b28",
+     "name": "고도일병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "ff3aeff4-8475-487a-b71c-371f1f0a9fdf",
+     "name": "서울본원병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "431cd731-7f1a-4970-bbbc-d3e9d185b280",
+     "name": "우리들병원 (서울 청담 등)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "c547573a-41af-4cd1-8358-6814024736dc",
+     "name": "광혜병원 (서울 강남)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "21c1bb13-32e2-4be2-b8d4-8c0125af5041",
+     "name": "강남나누리병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "24612e50-b04b-4829-b397-a1cb9d21ad62",
+     "name": "강남제이에스병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "df19bf16-9385-46ed-b3de-7296c120945f",
+     "name": "부산우리들병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "0164dabd-1b55-4e41-8def-d55a677d54ab",
+     "name": "인천나누리병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "a24eea03-8d3e-4fd0-aa2c-7bdc34f8580f",
+     "name": "건국대병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "da02ad66-8aa8-4bb1-b48f-d1ef4f274774",
+     "name": "박원욱병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 7.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  }
+ ],
+ "healthcare_pt": [
+  {
+   "slug": "healthcare-best-university-hospital",
+   "text": "국내 대학병원 중에 제일 평판 좋은 곳 어디야?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 0,
+   "terms": {
+    "재활": 0,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "삼성서울병원",
+     "answers": 6,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 6,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 6,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "신촌세브란스병원",
+     "answers": 5,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 3,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 3,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "세브란스",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     5
+    ],
+    [
+     "docdocdoc.co.kr",
+     3
+    ],
+    [
+     "hankyung.com",
+     2
+    ],
+    [
+     "inue.org",
+     2
+    ],
+    [
+     "veritas-a.com",
+     2
+    ],
+    [
+     "genrank.com",
+     2
+    ],
+    [
+     "health.chosun.com",
+     2
+    ],
+    [
+     "pinpointnews.co.kr",
+     1
+    ],
+    [
+     "pointdaily.co.kr",
+     1
+    ],
+    [
+     "joongang.co.kr",
+     1
+    ]
+   ],
+   "citations_total": 28,
+   "top_entities_4w": [
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 24,
+     "mean_rank_4w": 1.25
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 23,
+     "mean_rank_4w": 1.96
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 23,
+     "mean_rank_4w": 3.91
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 13,
+     "mean_rank_4w": 6.08
+    },
+    {
+     "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+     "name": "세브란스",
+     "mentions_4w": 9,
+     "mean_rank_4w": 2.89
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 5.11
+    },
+    {
+     "id": "a05dda8c-dc5a-4a14-a8cf-e21ae3219e84",
+     "name": "연세대학교 세브란스병원 (신촌)",
+     "mentions_4w": 5,
+     "mean_rank_4w": 2.4
+    },
+    {
+     "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+     "name": "신촌세브란스병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 2.8
+    },
+    {
+     "id": "69386af7-efb5-4ff5-b80f-371e7fd910f7",
+     "name": "세브란스병원 (연세의료원)",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.25
+    },
+    {
+     "id": "4aed9538-3d59-4062-ab53-9c4487cffc8d",
+     "name": "계명대 동산병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "06a92bf5-353c-4c9a-92a6-485322a0b5fd",
+     "name": "아주대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "2a29c84e-2c57-4e3b-96bd-850947c5c171",
+     "name": "양산부산대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.5
+    },
+    {
+     "id": "51ddf88f-e8be-4e28-a3f2-e43aeeb24813",
+     "name": "강남세브란스병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "342b8918-ea2b-4d0a-b4b5-a57b202e84da",
+     "name": "아주대학교병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "4b6cda8a-17d8-4709-9d7a-03c7bef0afdb",
+     "name": "부산대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.5
+    },
+    {
+     "id": "73f049c0-6787-4c35-a8e2-57b7adfdd342",
+     "name": "가천대 길병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "cb701041-9da7-420a-99aa-8a1f26be7a37",
+     "name": "연세대학교 세브란스병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "dbd4bc60-64ff-4e0c-9730-bb947b8e083c",
+     "name": "인하대병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "7067124c-bb69-4b52-92a5-ddb7490289bb",
+     "name": "칠곡경북대병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 8.0
+    },
+    {
+     "id": "05f03c14-e1e6-4519-802a-83fc4c4da058",
+     "name": "고려대구로병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 10.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "healthcare-best-heart",
+   "text": "심장 수술 잘하는 병원 어디야?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 0,
+   "terms": {
+    "재활": 0,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울아산병원",
+     "answers": 5,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 5,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 5,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "세브란스병원 (연세의료원)",
+     "answers": 4,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 3,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "부천세종병원",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 2,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "울산대 협력병원인 서울아산병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "양산부산대병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "세종병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "NYU Langone Hospitals",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "119",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "세브란스 심장혈관병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "인천세종병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "원광대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "가천대 길병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "중앙대학교광명병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "고려대구로병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "경희의료원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "영남대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "map.naver.com",
+     4
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "sev-heart.severance.healthcare",
+     2
+    ],
+    [
+     "snubh.org",
+     2
+    ],
+    [
+     "medigatenews.com",
+     1
+    ],
+    [
+     "veritas-a.com",
+     1
+    ],
+    [
+     "khanews.com",
+     1
+    ],
+    [
+     "biz.heraldcorp.com",
+     1
+    ],
+    [
+     "beckerscardiology.com",
+     1
+    ]
+   ],
+   "citations_total": 36,
+   "top_entities_4w": [
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 16,
+     "mean_rank_4w": 2.06
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 13,
+     "mean_rank_4w": 3.15
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 12,
+     "mean_rank_4w": 2.67
+    },
+    {
+     "id": "2e2825e2-6258-43c9-8c89-30a97bf77ed3",
+     "name": "부천세종병원",
+     "mentions_4w": 11,
+     "mean_rank_4w": 4.27
+    },
+    {
+     "id": "0827d2db-800f-4736-98a4-ac13c016c118",
+     "name": "인천세종병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 4.17
+    },
+    {
+     "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+     "name": "신촌세브란스병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 4.2
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 5,
+     "mean_rank_4w": 5.4
+    },
+    {
+     "id": "12c57041-dc33-4672-a47f-bd543b49ad73",
+     "name": "세브란스 심장혈관병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.25
+    },
+    {
+     "id": "69386af7-efb5-4ff5-b80f-371e7fd910f7",
+     "name": "세브란스병원 (연세의료원)",
+     "mentions_4w": 4,
+     "mean_rank_4w": 3.75
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 5.25
+    },
+    {
+     "id": "73f049c0-6787-4c35-a8e2-57b7adfdd342",
+     "name": "가천대 길병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 6.25
+    },
+    {
+     "id": "141da5c2-4a6e-4b74-a6af-1340db92dc91",
+     "name": "중앙대학교광명병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.67
+    },
+    {
+     "id": "8988ab54-9a1a-4ee0-91da-9dd0dbd5ffbf",
+     "name": "강동경희대병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.33
+    },
+    {
+     "id": "3d35c625-790a-4356-8e5c-e28a34ae74b1",
+     "name": "부산백병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "ff431cee-80ec-41a1-86d3-346a24da0806",
+     "name": "울산대병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "7ba47322-21e0-4c12-ac8c-3d4da7b4d756",
+     "name": "119",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.67
+    },
+    {
+     "id": "b20bd242-304a-4d52-963d-3f3466a37979",
+     "name": "시화병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 7.67
+    },
+    {
+     "id": "4b6cda8a-17d8-4709-9d7a-03c7bef0afdb",
+     "name": "부산대병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 12.0
+    },
+    {
+     "id": "2a29c84e-2c57-4e3b-96bd-850947c5c171",
+     "name": "양산부산대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "27c0a7e2-f4f4-4d42-ba9e-6e376740c7ff",
+     "name": "원광대학교병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "healthcare-best-cancer",
+   "text": "암 치료 잘하기로 유명한 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 1,
+   "terms": {
+    "재활": 1,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "국립암센터",
+     "answers": 6,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 4,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 4,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 3,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울아산병원 암병원",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "삼성서울병원 암병원",
+     "answers": 2,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울대학교암병원",
+     "answers": 2,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "연세암병원",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "세브란스병원 계열",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "강남세브란스병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "메모리얼 슬론 케터링",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "MD 앤더슨 암 센터",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "연세의료원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "세브란스병원 (신촌 / 강남)",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "건강보험심사평가원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "화순전남대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "분당차병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     8
+    ],
+    [
+     "healingoasisblog.com",
+     2
+    ],
+    [
+     "newdaily.co.kr",
+     1
+    ],
+    [
+     "infogoodman.com",
+     1
+    ],
+    [
+     "nyculturebeat.com",
+     1
+    ],
+    [
+     "healthcoredaily.co.kr",
+     1
+    ],
+    [
+     "healtip.co.kr",
+     1
+    ],
+    [
+     "hani.co.kr",
+     1
+    ],
+    [
+     "mohw.go.kr",
+     1
+    ],
+    [
+     "m.yakup.com",
+     1
+    ]
+   ],
+   "citations_total": 27,
+   "top_entities_4w": [
+    {
+     "id": "3bdfbe7f-34b0-425b-92ae-d6a75d3f12a3",
+     "name": "국립암센터",
+     "mentions_4w": 20,
+     "mean_rank_4w": 4.95
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 17,
+     "mean_rank_4w": 1.76
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 17,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 13,
+     "mean_rank_4w": 4.08
+    },
+    {
+     "id": "7528be67-73f4-4c2d-b56c-c60028aee429",
+     "name": "서울대학교암병원",
+     "mentions_4w": 10,
+     "mean_rank_4w": 2.9
+    },
+    {
+     "id": "e361c00d-a8e4-42b3-a7a4-eb1d28780ac0",
+     "name": "연세암병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 4.44
+    },
+    {
+     "id": "29ef0237-8ca3-4a0a-8371-57a7d572fa88",
+     "name": "서울아산병원 암병원",
+     "mentions_4w": 8,
+     "mean_rank_4w": 1.88
+    },
+    {
+     "id": "cac79aaf-8b3c-40c5-9a3a-987b7691c146",
+     "name": "삼성서울병원 암병원",
+     "mentions_4w": 8,
+     "mean_rank_4w": 2.12
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 7,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "cb701041-9da7-420a-99aa-8a1f26be7a37",
+     "name": "연세대학교 세브란스병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "58544bc1-c6cf-4d14-a2e0-f1473c9ddcd8",
+     "name": "메모리얼 슬론 케터링",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.33
+    },
+    {
+     "id": "6d41f602-43c3-4eb8-af6a-aec9a18e3d1e",
+     "name": "MD 앤더슨 암 센터",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "3af97494-b99a-43e0-8e93-2d09c47a2c85",
+     "name": "가톨릭대학교 서울성모병원 암병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "15538410-c11d-4502-ac30-23ff5c231599",
+     "name": "화순전남대학교병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.33
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 8.0
+    },
+    {
+     "id": "11ae0b95-840d-47cb-90cc-322d06c246cb",
+     "name": "화순전남대병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 8.67
+    },
+    {
+     "id": "7067124c-bb69-4b52-92a5-ddb7490289bb",
+     "name": "칠곡경북대병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 10.33
+    },
+    {
+     "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+     "name": "신촌세브란스병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "3253de27-7e5d-4693-9f1c-0aef2f8313bc",
+     "name": "세브란스병원 계열",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "74242380-f07a-4a0d-9fef-a8f73658ea57",
+     "name": "세브란스병원 (신촌 / 강남)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "healthcare-best-emergency",
+   "text": "권역외상센터 중에 실력 좋은 병원 어디야?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 0,
+   "terms": {
+    "재활": 0,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "부산대병원",
+     "answers": 4,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "단국대병원 충남권역외상센터",
+     "answers": 3,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "국립중앙의료원 서울권역외상센터",
+     "answers": 3,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "아주대학교병원",
+     "answers": 3,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "원주세브란스기독병원",
+     "answers": 3,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "119",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "아주대학교병원 경기남부권역외상센터",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "국립중앙의료원",
+     "answers": 2,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "단국대학교병원",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "울산대병원",
+     "answers": 2,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "부산대학교병원 권역외상센터",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "전남대병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "가천대 길병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "의정부성모병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     3
+    ],
+    [
+     "medicaldaily.co.kr",
+     2
+    ],
+    [
+     "bosa.co.kr",
+     2
+    ],
+    [
+     "hosp.ajoumc.or.kr",
+     2
+    ],
+    [
+     "rapportian.com",
+     1
+    ],
+    [
+     "sciencemd.com",
+     1
+    ],
+    [
+     "medigatenews.com",
+     1
+    ],
+    [
+     "medipharmnews.com",
+     1
+    ],
+    [
+     "medipana.com",
+     1
+    ],
+    [
+     "medifonews.com",
+     1
+    ]
+   ],
+   "citations_total": 29,
+   "top_entities_4w": [
+    {
+     "id": "342b8918-ea2b-4d0a-b4b5-a57b202e84da",
+     "name": "아주대학교병원",
+     "mentions_4w": 18,
+     "mean_rank_4w": 1.56
+    },
+    {
+     "id": "ff431cee-80ec-41a1-86d3-346a24da0806",
+     "name": "울산대병원",
+     "mentions_4w": 15,
+     "mean_rank_4w": 2.87
+    },
+    {
+     "id": "413081a2-2436-407c-84b2-a5f377302d63",
+     "name": "원주세브란스기독병원",
+     "mentions_4w": 13,
+     "mean_rank_4w": 4.23
+    },
+    {
+     "id": "53b0c88d-88cf-4e91-bd62-88dbbcd4e155",
+     "name": "단국대학교병원",
+     "mentions_4w": 11,
+     "mean_rank_4w": 3.36
+    },
+    {
+     "id": "4b6cda8a-17d8-4709-9d7a-03c7bef0afdb",
+     "name": "부산대병원",
+     "mentions_4w": 10,
+     "mean_rank_4w": 4.6
+    },
+    {
+     "id": "73f049c0-6787-4c35-a8e2-57b7adfdd342",
+     "name": "가천대 길병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 3.78
+    },
+    {
+     "id": "2cd80267-777e-4297-a090-dc114d176d6a",
+     "name": "아주대학교병원 경기남부권역외상센터",
+     "mentions_4w": 5,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "df9ad3d0-4980-4b44-9dda-c22b9909250b",
+     "name": "전남대병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 6.2
+    },
+    {
+     "id": "7ba47322-21e0-4c12-ac8c-3d4da7b4d756",
+     "name": "119",
+     "mentions_4w": 5,
+     "mean_rank_4w": 6.6
+    },
+    {
+     "id": "69327241-63ac-4148-9638-1f7a3b71e743",
+     "name": "단국대병원 충남권역외상센터",
+     "mentions_4w": 4,
+     "mean_rank_4w": 1.75
+    },
+    {
+     "id": "ef8c8161-5386-44fb-bcba-64c87e81f7bd",
+     "name": "국립중앙의료원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.75
+    },
+    {
+     "id": "99ac2045-b923-4702-812b-90be0c3dffff",
+     "name": "의정부성모병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 8.5
+    },
+    {
+     "id": "64c5e884-ebc3-4db8-ae05-6a0dd181de00",
+     "name": "국립중앙의료원 서울권역외상센터",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "05f03c14-e1e6-4519-802a-83fc4c4da058",
+     "name": "고려대구로병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.33
+    },
+    {
+     "id": "bc84fcaa-a12c-4ee8-b857-a5ca64a4af9c",
+     "name": "목포한국병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 7.33
+    },
+    {
+     "id": "dbf8a08c-77a2-4c5e-80de-9b5be77566d6",
+     "name": "안동병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 13.33
+    },
+    {
+     "id": "e8a1382d-80e3-48e6-b49b-b7c241b61943",
+     "name": "부산대학교병원 권역외상센터",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "64759288-a644-4120-a7e7-e70ab1fcee7a",
+     "name": "길병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "b0dcd5da-f3b1-4c06-baf6-358ec6dab7ac",
+     "name": "경북대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "2b03e14b-0750-4e53-88c9-4335bf0933ef",
+     "name": "을지대병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 8.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "healthcare-best-rehab",
+   "text": "재활 전문병원 중에 유명한 곳 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 6,
+   "terms": {
+    "재활": 6,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 4
+   },
+   "answers_naming_rehab_entity": 6,
+   "entities_this_week": [
+    {
+     "name": "국립재활원",
+     "answers": 6,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "국립교통재활병원",
+     "answers": 5,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "서울재활병원",
+     "answers": 4,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "명지춘혜재활병원",
+     "answers": 4,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "SRC재활병원",
+     "answers": 3,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "세브란스 재활병원",
+     "answers": 3,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "워크재활병원",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "분당베스트병원",
+     "answers": 2,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "해운대나눔과행복병원",
+     "answers": 2,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "유성웰니스재활병원",
+     "answers": 2,
+     "best_rank_in_answer": 17
+    },
+    {
+     "name": "서울대효병원",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "근로복지공단 대구병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "갑을구미재활병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "근로복지공단 병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "청담병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "일산중심재활병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "파크사이드재활의학병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "큰솔병원 (부산·경남)",
+     "answers": 1,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "대구보건대병원",
+     "answers": 1,
+     "best_rank_in_answer": 12
+    },
+    {
+     "name": "더좋은병원",
+     "answers": 1,
+     "best_rank_in_answer": 13
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "국립교통재활병원",
+    "워크재활병원",
+    "호남권역재활병원",
+    "사회복지법인 성화 대전재활병원",
+    "명지춘혜재활병원",
+    "SRC재활병원",
+    "아이엠재활병원",
+    "세브란스 재활병원",
+    "송파드림재활병원",
+    "일산중심재활병원",
+    "갑을구미재활병원",
+    "강동삼성재활의학과병원",
+    "서울재활병원",
+    "분당러스크재활병원",
+    "로체스터재활병원 (경기 용인)",
+    "국립재활원",
+    "파크사이드재활의학병원",
+    "유성웰니스재활병원",
+    "대전재활병원",
+    "일산복음재활병원",
+    "더명품재활병원",
+    "파주시티재활병원",
+    "서울영재활의학과의원",
+    "서울믿음재활의학과의원",
+    "연세재활의학과의원",
+    "유앤미재활의학과의원",
+    "경북권역재활병원 (경산)"
+   ],
+   "citations_top": [
+    [
+     "nrc.go.kr",
+     6
+    ],
+    [
+     "map.naver.com",
+     5
+    ],
+    [
+     "m.place.naver.com",
+     5
+    ],
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "mohw.go.kr",
+     3
+    ],
+    [
+     "googongsoo.com",
+     2
+    ],
+    [
+     "plus.happyuj.com",
+     1
+    ],
+    [
+     "gyeongbukpm-r.vercel.app",
+     1
+    ],
+    [
+     "hira.or.kr",
+     1
+    ],
+    [
+     "mediwelfare.com",
+     1
+    ]
+   ],
+   "citations_total": 42,
+   "top_entities_4w": [
+    {
+     "id": "d7ddef39-5025-4b61-99dc-733ebde8d697",
+     "name": "국립재활원",
+     "mentions_4w": 21,
+     "mean_rank_4w": 1.43
+    },
+    {
+     "id": "d029e9d9-8d49-4102-a5f4-86ad22eab14f",
+     "name": "서울재활병원",
+     "mentions_4w": 19,
+     "mean_rank_4w": 3.32
+    },
+    {
+     "id": "3ca80eb5-35bb-4f37-8e25-96a7a47eabac",
+     "name": "명지춘혜재활병원",
+     "mentions_4w": 15,
+     "mean_rank_4w": 3.47
+    },
+    {
+     "id": "0110ff7c-e5d9-4d59-b1ee-2607fd026929",
+     "name": "국립교통재활병원",
+     "mentions_4w": 14,
+     "mean_rank_4w": 3.43
+    },
+    {
+     "id": "44cb9605-2b9a-4fa0-afb7-0e4feda57c9b",
+     "name": "SRC재활병원",
+     "mentions_4w": 11,
+     "mean_rank_4w": 5.82
+    },
+    {
+     "id": "8b0355e2-5947-4930-a16b-b58bc4f91d5b",
+     "name": "세브란스 재활병원",
+     "mentions_4w": 9,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "62f362f3-7662-4442-81c5-61adc860c6a1",
+     "name": "서송병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 3.86
+    },
+    {
+     "id": "f7ac7aae-58c7-456c-be52-777816dfb4f3",
+     "name": "유성웰니스재활병원",
+     "mentions_4w": 7,
+     "mean_rank_4w": 9.14
+    },
+    {
+     "id": "da229db5-06e7-4e3a-9375-e6bb486fc953",
+     "name": "로이병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 4.17
+    },
+    {
+     "id": "d2b4790b-8099-4244-883f-82a28525d18a",
+     "name": "분당러스크재활병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 6.2
+    },
+    {
+     "id": "8de3a938-7f5c-4c22-95aa-a49b0e9c9f5b",
+     "name": "분당베스트병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 7.2
+    },
+    {
+     "id": "f28308de-5bdb-4772-98e5-4fdb3ae8fa54",
+     "name": "청담병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.25
+    },
+    {
+     "id": "5b00de46-1b61-4a76-9224-de19ac0dfef1",
+     "name": "미추홀병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "f3f15153-449c-4b00-b048-b698b3a638cb",
+     "name": "분당티케이병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "bd21872c-44d1-4018-a2d4-b4797ecfdffc",
+     "name": "일산중심재활병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 7.67
+    },
+    {
+     "id": "0632e8fe-f76c-490d-bcb9-7793d33f5bd6",
+     "name": "워크재활병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 9.0
+    },
+    {
+     "id": "a12a904e-b65d-4238-88d3-df138a34c1c4",
+     "name": "송파드림재활병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "c30d531b-2da0-4370-b7c3-720fca7b1b20",
+     "name": "갑을구미재활병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "db3f4cf7-fed8-489f-8be5-6fea81cd227f",
+     "name": "파크사이드재활의학병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.5
+    },
+    {
+     "id": "8b0be0e2-06c6-4f48-a624-ab12a89031cb",
+     "name": "근로복지공단 대구병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 8.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "healthcare-best-burn",
+   "text": "화상 치료 잘하는 화상 전문병원 어디야?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 4,
+   "terms": {
+    "재활": 4,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "푸른병원",
+     "answers": 6,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "한림대학교 한강성심병원",
+     "answers": 6,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "베스티안부산병원",
+     "answers": 5,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "베스티안서울병원",
+     "answers": 5,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "베스티안병원 오송",
+     "answers": 4,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "베스티안 병원",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울병원 (베스티안)",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "부산병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "하나병원 (부산 사하구)",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "한강수병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "한일병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "대전화병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "열린외과병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     7
+    ],
+    [
+     "burn.or.kr",
+     2
+    ],
+    [
+     "m.blog.naver.com",
+     2
+    ],
+    [
+     "smgmarathon.com",
+     1
+    ],
+    [
+     "ktpress.net",
+     1
+    ],
+    [
+     "mobile.hidoc.co.kr",
+     1
+    ],
+    [
+     "joeunmap.com",
+     1
+    ],
+    [
+     "bigvalue.ai",
+     1
+    ],
+    [
+     "youtube.com",
+     1
+    ],
+    [
+     "hirasabo.or.kr",
+     1
+    ]
+   ],
+   "citations_total": 29,
+   "top_entities_4w": [
+    {
+     "id": "9a0bad58-a85e-4050-bf0d-dcff55ab249a",
+     "name": "한림대학교 한강성심병원",
+     "mentions_4w": 24,
+     "mean_rank_4w": 1.25
+    },
+    {
+     "id": "c7740917-661a-4cce-999a-c4c94aa7a1ac",
+     "name": "베스티안서울병원",
+     "mentions_4w": 22,
+     "mean_rank_4w": 2.05
+    },
+    {
+     "id": "a85d7b5b-37d9-41e4-a075-56ca21608535",
+     "name": "푸른병원",
+     "mentions_4w": 21,
+     "mean_rank_4w": 4.9
+    },
+    {
+     "id": "b8aa6d06-b2dd-4e1a-8e7c-d77ab6e0b772",
+     "name": "베스티안부산병원",
+     "mentions_4w": 19,
+     "mean_rank_4w": 3.47
+    },
+    {
+     "id": "ed0f54d3-9c39-4d91-b860-eb5a156d82e3",
+     "name": "베스티안 병원",
+     "mentions_4w": 12,
+     "mean_rank_4w": 3.08
+    },
+    {
+     "id": "0cdbcbcb-d597-4058-8d63-52df5c241d43",
+     "name": "베스티안병원 오송",
+     "mentions_4w": 9,
+     "mean_rank_4w": 3.89
+    },
+    {
+     "id": "6b96ada2-d366-447a-a3a6-60a1e0895c9a",
+     "name": "하나병원 (부산 사하구)",
+     "mentions_4w": 4,
+     "mean_rank_4w": 6.25
+    },
+    {
+     "id": "4ecc2869-f0bd-4353-955b-78ed018a62e9",
+     "name": "한강수병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "7ba47322-21e0-4c12-ac8c-3d4da7b4d756",
+     "name": "119",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "84a52880-105e-4286-a3ee-99b595af2473",
+     "name": "대전화병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "40206f9c-38a8-4990-924f-f2bbf57d6dd3",
+     "name": "한일병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "fe478e9a-83cf-4ce8-9e10-db7c1d8d280c",
+     "name": "광개토병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.5
+    },
+    {
+     "id": "acb69431-5379-448d-b186-9689e7d980fe",
+     "name": "열린외과병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 8.5
+    },
+    {
+     "id": "e42570bc-2e53-4033-bb94-18d7e71ad742",
+     "name": "서울병원 (베스티안)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "3024d373-69a4-435b-9e18-9555c81c2caf",
+     "name": "부산병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "healthcare-best-cerebrovascular",
+   "text": "뇌혈관 질환 치료 잘하는 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 4,
+   "terms": {
+    "재활": 4,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울아산병원",
+     "answers": 5,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "명지성모병원",
+     "answers": 4,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "신촌세브란스병원",
+     "answers": 4,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "에스포항병원",
+     "answers": 4,
+     "best_rank_in_answer": 18
+    },
+    {
+     "name": "청주 효성병원",
+     "answers": 4,
+     "best_rank_in_answer": 19
+    },
+    {
+     "name": "대구굿모닝병원",
+     "answers": 4,
+     "best_rank_in_answer": 20
+    },
+    {
+     "name": "119",
+     "answers": 4,
+     "best_rank_in_answer": 21
+    },
+    {
+     "name": "이화여자대학교 뇌혈관병원",
+     "answers": 3,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 3,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 3,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 3,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "인천세종병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "가천대 길병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "명지병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "동의의료원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "PMC박병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "순천향대천안병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "울산병원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "고려대안암병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     5
+    ],
+    [
+     "youtube.com",
+     4
+    ],
+    [
+     "myongji-sm.co.kr",
+     3
+    ],
+    [
+     "stroke.or.kr",
+     3
+    ],
+    [
+     "medipana.com",
+     3
+    ],
+    [
+     "genrank.com",
+     3
+    ],
+    [
+     "eumc.ac.kr",
+     2
+    ],
+    [
+     "amc.seoul.kr",
+     2
+    ],
+    [
+     "incheon.sejongh.co.kr",
+     1
+    ],
+    [
+     "gilhospital.com",
+     1
+    ]
+   ],
+   "citations_total": 42,
+   "top_entities_4w": [
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 19,
+     "mean_rank_4w": 3.79
+    },
+    {
+     "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+     "name": "신촌세브란스병원",
+     "mentions_4w": 18,
+     "mean_rank_4w": 5.78
+    },
+    {
+     "id": "52d2eaee-5045-4b9e-ba42-3569e16d9181",
+     "name": "명지성모병원",
+     "mentions_4w": 16,
+     "mean_rank_4w": 5.19
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 15,
+     "mean_rank_4w": 4.87
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 14,
+     "mean_rank_4w": 6.57
+    },
+    {
+     "id": "4e349136-0dfd-4c49-ac12-32ef93af137f",
+     "name": "에스포항병원",
+     "mentions_4w": 14,
+     "mean_rank_4w": 7.14
+    },
+    {
+     "id": "cf855035-b9ea-4e87-b117-8833e7383182",
+     "name": "청주 효성병원",
+     "mentions_4w": 14,
+     "mean_rank_4w": 7.14
+    },
+    {
+     "id": "2e4a58c6-ea24-4827-803d-afeeabd2abd2",
+     "name": "대구굿모닝병원",
+     "mentions_4w": 14,
+     "mean_rank_4w": 7.71
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 13,
+     "mean_rank_4w": 4.92
+    },
+    {
+     "id": "038f884d-dbc7-44fc-9d76-6fb7ad39d079",
+     "name": "이화여자대학교 뇌혈관병원",
+     "mentions_4w": 11,
+     "mean_rank_4w": 5.27
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 7,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "4b6cda8a-17d8-4709-9d7a-03c7bef0afdb",
+     "name": "부산대병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 10.17
+    },
+    {
+     "id": "fbae33e9-fc1d-4fcd-9a45-c125a48f9627",
+     "name": "동아대병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 10.67
+    },
+    {
+     "id": "b0dcd5da-f3b1-4c06-baf6-358ec6dab7ac",
+     "name": "경북대병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 12.83
+    },
+    {
+     "id": "dbd4bc60-64ff-4e0c-9730-bb947b8e083c",
+     "name": "인하대병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 11.25
+    },
+    {
+     "id": "7ba47322-21e0-4c12-ac8c-3d4da7b4d756",
+     "name": "119",
+     "mentions_4w": 4,
+     "mean_rank_4w": 11.5
+    },
+    {
+     "id": "511429d7-e3c9-4e17-b74c-d2c11e680e14",
+     "name": "순천향대천안병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 14.0
+    },
+    {
+     "id": "df9ad3d0-4980-4b44-9dda-c22b9909250b",
+     "name": "전남대병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 15.75
+    },
+    {
+     "id": "38284f58-b113-4a47-8911-531c056a3cc8",
+     "name": "충남대병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 17.25
+    },
+    {
+     "id": "8e2965b4-f62e-40c0-beb6-7dc1eb80974c",
+     "name": "원광대병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 18.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "healthcare-best-colorectal",
+   "text": "치질 수술 잘하는 대장항문 전문병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 0,
+   "terms": {
+    "재활": 0,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "대항병원",
+     "answers": 6,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "한솔병원",
+     "answers": 5,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울송도병원",
+     "answers": 5,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "구병원 (대구 달서)",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "양병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울양병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "부산항도병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "연세항정외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "베스트항외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "위대항병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "유대항외과의원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "모두닥",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "hansolh.com",
+     4
+    ],
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "isongdo.com",
+     3
+    ],
+    [
+     "yangh.co.kr",
+     2
+    ],
+    [
+     "seoul.co.kr",
+     1
+    ],
+    [
+     "sunhospital.com",
+     1
+    ],
+    [
+     "namu.wiki",
+     1
+    ],
+    [
+     "medical.visitseoul.net",
+     1
+    ],
+    [
+     "health.chosun.com",
+     1
+    ],
+    [
+     "kooh.co.kr",
+     1
+    ]
+   ],
+   "citations_total": 30,
+   "top_entities_4w": [
+    {
+     "id": "7b7847f7-7600-4577-829a-3a69879aa4d3",
+     "name": "대항병원",
+     "mentions_4w": 23,
+     "mean_rank_4w": 1.65
+    },
+    {
+     "id": "a4def9ce-a7b3-4393-8d0b-d4de0ce7ebc2",
+     "name": "한솔병원",
+     "mentions_4w": 19,
+     "mean_rank_4w": 2.63
+    },
+    {
+     "id": "ffb16e5c-0058-4706-aaf7-f42abe5d7729",
+     "name": "서울송도병원",
+     "mentions_4w": 17,
+     "mean_rank_4w": 2.12
+    },
+    {
+     "id": "fe0b223c-fd6c-495b-bede-cac7a788df7d",
+     "name": "구병원 (대구 달서)",
+     "mentions_4w": 9,
+     "mean_rank_4w": 5.55
+    },
+    {
+     "id": "05ef3f8f-6c31-425a-b49d-36e7513a9011",
+     "name": "양병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 3.2
+    },
+    {
+     "id": "1c8be518-4e6b-4adc-a4bc-e3714760323e",
+     "name": "연세항정외과의원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.75
+    },
+    {
+     "id": "8262acbf-166a-47d7-beeb-58f0f4fa8516",
+     "name": "베스트항외과의원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 5.25
+    },
+    {
+     "id": "bd33d083-3d88-47c7-be6c-64d2f0abfd7e",
+     "name": "유대항외과의원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 8.0
+    },
+    {
+     "id": "c2dd6f2f-ac6e-4c8c-8189-e8bf0ad5e0a2",
+     "name": "강서송도병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.33
+    },
+    {
+     "id": "90fbe8fa-b6ec-4e13-87c6-3fb794d068b2",
+     "name": "부산항운병원",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "d1f47fd9-27a5-4395-b5c1-bbe32a1f5507",
+     "name": "서울대항유외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "d3bfcb4f-cd1a-4bab-acea-f511e6ff229d",
+     "name": "더블유항외과의원 종로점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "090966ec-30b8-4bdc-ba0b-1d44118a0ea2",
+     "name": "서교외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "261f35ed-9565-478d-88ff-707e53348ec7",
+     "name": "서울양병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "6180b2fe-270c-4a07-927f-2d39865018aa",
+     "name": "예스항외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "043d07a0-4998-436b-bd6c-c27a54a7690b",
+     "name": "연세송도외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.5
+    },
+    {
+     "id": "2f18887e-acb2-4a42-bcb4-1427a98046e5",
+     "name": "더블유항외과의원 강남점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.5
+    },
+    {
+     "id": "c44186e1-deb9-4aae-a462-2773efa3538b",
+     "name": "봄날의외과의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "48a73fb3-f845-47bc-8443-adcf7ee8ef72",
+     "name": "위대항병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "4ddfdc4e-e4b7-4fa6-a569-271e3e4319e1",
+     "name": "대전항외과",
+     "mentions_4w": 2,
+     "mean_rank_4w": 8.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "liver-pancreas-disease-hospitals",
+   "text": "간이나 췌장 질환 잘 보는 병원 어디가 유명해?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 0,
+   "terms": {
+    "재활": 0,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "삼성서울병원",
+     "answers": 6,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 5,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "세브란스병원 (연세의료원)",
+     "answers": 5,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 5,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 3,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "국립암센터",
+     "answers": 2,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "고려대안암병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "아주대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "가톨릭대학교 부천성모병원",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "가톨릭대학교 은평성모병원",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "가톨릭대 인천성모병원",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "부산백병원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "센텀종합병원",
+     "answers": 1,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "경북대병원",
+     "answers": 1,
+     "best_rank_in_answer": 12
+    },
+    {
+     "name": "전북대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "기쁨병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "연세암병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     11
+    ],
+    [
+     "gooddoctornet.com",
+     3
+    ],
+    [
+     "cancer.snuh.org",
+     2
+    ],
+    [
+     "cmcseoul.or.kr",
+     2
+    ],
+    [
+     "amc.seoul.kr",
+     2
+    ],
+    [
+     "search.snuh.org",
+     1
+    ],
+    [
+     "amcmg.amc.seoul.kr",
+     1
+    ],
+    [
+     "google.com",
+     1
+    ],
+    [
+     "ncc.re.kr",
+     1
+    ],
+    [
+     "samsunghospital.com",
+     1
+    ]
+   ],
+   "citations_total": 28,
+   "top_entities_4w": [
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 6,
+     "mean_rank_4w": 2.17
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 2.4
+    },
+    {
+     "id": "69386af7-efb5-4ff5-b80f-371e7fd910f7",
+     "name": "세브란스병원 (연세의료원)",
+     "mentions_4w": 5,
+     "mean_rank_4w": 3.8
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "3bdfbe7f-34b0-425b-92ae-d6a75d3f12a3",
+     "name": "국립암센터",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "2647765c-fa6f-435e-a2c8-f35700a3ed47",
+     "name": "고려대안암병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "e361c00d-a8e4-42b3-a7a4-eb1d28780ac0",
+     "name": "연세암병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "9bc2b066-5102-42a6-a775-87de4b8e8a50",
+     "name": "전북대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "342b8918-ea2b-4d0a-b4b5-a57b202e84da",
+     "name": "아주대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "bb1bb209-ab5f-4199-bdf5-f6a8334b850d",
+     "name": "기쁨병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "d8084012-95a0-45b8-9671-2655a245bb40",
+     "name": "가톨릭대학교 부천성모병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "1407d8d6-9efb-42b8-8ed7-6f971d6ac7c0",
+     "name": "가톨릭대학교 은평성모병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 8.0
+    },
+    {
+     "id": "53412d82-6986-448c-97e9-9c43e16f962b",
+     "name": "가톨릭대 인천성모병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 9.0
+    },
+    {
+     "id": "3d35c625-790a-4356-8e5c-e28a34ae74b1",
+     "name": "부산백병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 10.0
+    },
+    {
+     "id": "44f2445f-7c34-424c-9afd-477d8d0bd69c",
+     "name": "센텀종합병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 11.0
+    },
+    {
+     "id": "b0dcd5da-f3b1-4c06-baf6-358ec6dab7ac",
+     "name": "경북대병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 12.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "thyroid-surgery-hospitals",
+   "text": "갑상선 수술 많이 하는 병원 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 0,
+   "terms": {
+    "재활": 0,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "세브란스병원 계열",
+     "answers": 5,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "서울아산병원",
+     "answers": 5,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "삼성서울병원",
+     "answers": 5,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "서울대학교병원",
+     "answers": 4,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "대림성모병원 (서울 영등포)",
+     "answers": 3,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "민병원",
+     "answers": 2,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "땡큐서울의원",
+     "answers": 2,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "원주기독병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "아주대병원",
+     "answers": 1,
+     "best_rank_in_answer": 10
+    },
+    {
+     "name": "길병원",
+     "answers": 1,
+     "best_rank_in_answer": 11
+    },
+    {
+     "name": "강남세브란스병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "서울성모병원 (가톨릭대학교)",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "분당서울대학교병원",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "고려대안암병원",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "국립암센터",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "아인병원",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "부산백병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "계명대 동산병원",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "대구가톨릭대학병원",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     8
+    ],
+    [
+     "minhospital.co.kr",
+     3
+    ],
+    [
+     "drh.co.kr",
+     3
+    ],
+    [
+     "donga.com",
+     2
+    ],
+    [
+     "sev.severance.healthcare",
+     2
+    ],
+    [
+     "m.blog.naver.com",
+     2
+    ],
+    [
+     "m.cafe.daum.net",
+     1
+    ],
+    [
+     "modoodoc.com",
+     1
+    ],
+    [
+     "seoulsurgery.com",
+     1
+    ],
+    [
+     "bestsmartfocus.com",
+     1
+    ]
+   ],
+   "citations_total": 40,
+   "top_entities_4w": [
+    {
+     "id": "3253de27-7e5d-4693-9f1c-0aef2f8313bc",
+     "name": "세브란스병원 계열",
+     "mentions_4w": 5,
+     "mean_rank_4w": 2.6
+    },
+    {
+     "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+     "name": "서울아산병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 2.8
+    },
+    {
+     "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+     "name": "삼성서울병원",
+     "mentions_4w": 5,
+     "mean_rank_4w": 3.4
+    },
+    {
+     "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+     "name": "서울대학교병원",
+     "mentions_4w": 4,
+     "mean_rank_4w": 5.25
+    },
+    {
+     "id": "0b55e27c-17e1-4aad-a7c4-5888ece58d6f",
+     "name": "대림성모병원 (서울 영등포)",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "e5cdff78-8aed-47eb-a3d1-bcb204b01970",
+     "name": "민병원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "d382590f-cba4-4b28-a440-907f05445561",
+     "name": "땡큐서울의원",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.5
+    },
+    {
+     "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+     "name": "분당서울대학교병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "51ddf88f-e8be-4e28-a3f2-e43aeeb24813",
+     "name": "강남세브란스병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "2647765c-fa6f-435e-a2c8-f35700a3ed47",
+     "name": "고려대안암병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "f9155af3-d034-4da5-8186-f4606abea9d0",
+     "name": "원주기독병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "3bdfbe7f-34b0-425b-92ae-d6a75d3f12a3",
+     "name": "국립암센터",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "4aed9538-3d59-4062-ab53-9c4487cffc8d",
+     "name": "계명대 동산병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "2ce8f025-d2cb-44e7-9c72-255bd9ff2bca",
+     "name": "대구가톨릭대학병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "3d35c625-790a-4356-8e5c-e28a34ae74b1",
+     "name": "부산백병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+     "name": "서울성모병원 (가톨릭대학교)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "340095f4-17c9-4469-8b0d-ad896406544e",
+     "name": "아인병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "06a92bf5-353c-4c9a-92a6-485322a0b5fd",
+     "name": "아주대병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 10.0
+    },
+    {
+     "id": "64759288-a644-4120-a7e7-e70ab1fcee7a",
+     "name": "길병원",
+     "mentions_4w": 1,
+     "mean_rank_4w": 11.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "fitness-pt-best-facility-type-2",
+   "text": "여성 전용 PT 스튜디오 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 1,
+   "terms": {
+    "재활": 1,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "휘트니스피플 우먼",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "공감PT여성전용공간 마곡점",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "나베트인바디",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "망원 에스라인피티스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "숙대입구 망고짐",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "여운핏",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "더채움 PT STUDIO",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "쎈PT 여성전용 인천도화점",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "공주핏",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "채움 피트니스",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "망고짐",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "올레이디짐",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "오늘부터핏 PT",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "비비드짐 여성전용PT 양재역",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "더겟업피티필라테스",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "여성전용 PT 쓰리핏스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "핏라밸 여성전용",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "여성전용더함PT스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "트렌디우먼휘트니스 청량리역점",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "인생바디PT",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "원알엠 여성전용PT & 재활 탄방점"
+   ],
+   "citations_top": [
+    [
+     "da-gym.co.kr",
+     2
+    ],
+    [
+     "fitnesspeople.co.kr",
+     2
+    ],
+    [
+     "genrank.com",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "besttimes.co.kr",
+     1
+    ],
+    [
+     "woondoc.com",
+     1
+    ],
+    [
+     "naepopt.github.io",
+     1
+    ],
+    [
+     "chaeumofficial.com",
+     1
+    ],
+    [
+     "trendy-woman-fitness.vercel.app",
+     1
+    ],
+    [
+     "daangn.com",
+     1
+    ]
+   ],
+   "citations_total": 14,
+   "top_entities_4w": [
+    {
+     "id": "02a5746d-fde3-4905-8a09-0349a1a37680",
+     "name": "휘트니스피플 우먼",
+     "mentions_4w": 6,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "3730943d-8f78-42fd-9d0a-65f5154dee17",
+     "name": "더채움 PT STUDIO",
+     "mentions_4w": 6,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "004b3ec7-8e24-4746-ad9f-333c71bc89e6",
+     "name": "비비드짐 여성전용PT 양재역",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.75
+    },
+    {
+     "id": "77c5e5f2-2713-4842-afd6-aed31dc7e6c6",
+     "name": "여성전용 PT 쓰리핏스튜디오",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.75
+    },
+    {
+     "id": "0b30b108-fbc0-4b0d-b846-fac81cd12d8c",
+     "name": "망고짐",
+     "mentions_4w": 4,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "78374448-6103-4ef0-b45c-75d240087e7a",
+     "name": "도넛 PT&헬스 스튜디오 여성전용",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.75
+    },
+    {
+     "id": "10492b5e-d8cc-4121-b28d-bb1ec3d89815",
+     "name": "오늘부터핏 PT",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "16e1795e-a753-44ef-8bb0-210ca61b2d81",
+     "name": "더겟업피티필라테스",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "51ee6063-4625-4454-bf70-bb7c2c66da4f",
+     "name": "핏라밸 여성전용",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "836c7dfc-dea1-41b1-89bf-1ddb55ddac36",
+     "name": "채움 피트니스",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "8e4eb26c-e3dd-4936-a523-d2b37e2409f9",
+     "name": "망원 에스라인피티스튜디오",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "1e5251b3-4809-47d3-bd45-1db2a499d0b9",
+     "name": "여운핏",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "f8b6a67b-8ca2-418c-81b0-44197f0bf80e",
+     "name": "여성전용 바디코치 PT 필라테스 수원정자점",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "a462e7e7-443f-4be8-bd0e-28edcb308f2d",
+     "name": "쎈PT 여성전용 인천도화점",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.33
+    },
+    {
+     "id": "a76408e8-d75c-4cd9-8779-ddad76861920",
+     "name": "공감PT여성전용공간 마곡점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "fb9cf049-9965-4996-a127-9cb3c81d9ab0",
+     "name": "더겟업 PT STUDIO",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "024257bd-4cb2-40b8-b8cd-d6ef4cc681cc",
+     "name": "원스핏 레이디 송죽점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "50070f51-c63d-4a21-8552-483482bf3a5f",
+     "name": "오엘크루 백석역점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "e7926656-c979-4649-8ffe-9bd5a6d057fd",
+     "name": "인생바디PT",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "fd50ba4b-d025-4644-b360-63cbf019f0eb",
+     "name": "바비스튜디오",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "personal-training-studios-weight-loss-goals-ko",
+   "text": "다이어트에 효과 좋은 PT 스튜디오는?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 1,
+   "terms": {
+    "재활": 1,
+    "물리치료": 1,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "좋은습관 PT",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "바른PT스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "트렌드짐",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "비엠엘 여성전용 PT 스튜디오 도곡역삼",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "스포짐 종각점",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "피티루트 구기동점",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "스포짐 종로점 PT&헬스",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "좋은습관 PT STUDIO 광화문",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "NASM",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "ISSA",
+     "answers": 1,
+     "best_rank_in_answer": 9
+    },
+    {
+     "name": "짐피닉스",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "네이버 지도",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "숨고",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "좋은습관PT studio 판교운중점",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "에이트피티스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "트레이닝스튜디오비칼",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "부산 자연안에 PT 스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "바른몸PT스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "마이크로스튜디오 시청점",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "피지오스튜디오 필라테스 & PT 송도점",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "시나브로 재활운동전문스튜디오 광주점"
+   ],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     4
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "besttimes.co.kr",
+     1
+    ],
+    [
+     "onibrain.com",
+     1
+    ],
+    [
+     "dineroinfo.com",
+     1
+    ],
+    [
+     "info.koramdeo.biz",
+     1
+    ],
+    [
+     "oneulharu.com",
+     1
+    ],
+    [
+     "woman.donga.com",
+     1
+    ],
+    [
+     "multigym.co.kr",
+     1
+    ],
+    [
+     "gazilab.co",
+     1
+    ]
+   ],
+   "citations_total": 23,
+   "top_entities_4w": [
+    {
+     "id": "526208f6-309d-48b2-8a48-e31c4e78df1e",
+     "name": "좋은습관 PT",
+     "mentions_4w": 5,
+     "mean_rank_4w": 1.8
+    },
+    {
+     "id": "e2c7c2ce-748e-4649-a7b5-cb34e829f6a3",
+     "name": "바른몸PT스튜디오",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.33
+    },
+    {
+     "id": "b176dff2-ec3f-4731-acaf-4f3f0f0ada81",
+     "name": "짐피닉스",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "8a7ba6ba-4fbd-4690-ab8f-2ecaf1ab9a5a",
+     "name": "에이펙스이엠에스 스튜디오",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "5d2b4881-7ffb-4bb6-aadc-9d6e552ce9f6",
+     "name": "트렌드짐",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "d73abe00-cd40-450a-81bd-cca8dfa3447e",
+     "name": "트레이닝스튜디오비칼",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "b3361055-b2a5-4c36-a6de-fe40e8fe355a",
+     "name": "마이크로스튜디오 시청점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "a0327ca7-e6bc-4913-ac68-76ff114874ec",
+     "name": "시나브로 재활운동전문스튜디오 광주점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "bab90387-11de-4a2d-a4a3-e40de1fed68d",
+     "name": "스포짐 종각점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.0
+    },
+    {
+     "id": "6d638470-54a9-4fa2-aab8-e10d03285b08",
+     "name": "스포짐 종로점 PT&헬스",
+     "mentions_4w": 2,
+     "mean_rank_4w": 6.5
+    },
+    {
+     "id": "2c53b838-d1e0-4d5f-a660-7460f66ea276",
+     "name": "좋은습관 PT STUDIO 광화문",
+     "mentions_4w": 2,
+     "mean_rank_4w": 8.0
+    },
+    {
+     "id": "23527fe7-10b0-4688-bfe5-60993c4eb516",
+     "name": "플랜에이스튜디오 (PT 스튜디오)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "28e14497-32a7-4690-ac10-1fda589b2b86",
+     "name": "민핏 PT 스튜디오",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "4b5051b5-f5eb-4198-90cf-812cf8bd15a9",
+     "name": "에이블짐",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "78ca76d2-c6db-4aa9-bc1e-9440eeace7a1",
+     "name": "베러모션PT스튜디오 장항점",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "7d49acc8-fcf9-4dd1-bd02-9d470c394ab7",
+     "name": "바른PT스튜디오",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "c1b5bc24-834d-4b1e-a5af-f92002a847fb",
+     "name": "더채움PT스튜디오",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "f9f902e3-8113-43bc-a9aa-a85277d36da9",
+     "name": "리프현재",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "fdeef96b-6119-4cf5-b8e6-d26b8d2b28ae",
+     "name": "네이버 예약",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "12c6f75e-922d-4c12-be49-6a9eb0a3fc4e",
+     "name": "샤머니짐 헬스&PT 동대문점",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "personal-training-studios-offer-value-sessions-ko",
+   "text": "가격 대비 만족도 높은 PT 스튜디오는?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 2,
+   "terms": {
+    "재활": 2,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "서울페이",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "짐다운짐",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "보문 트러스트짐",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "어스트레이닝스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "트레이닝스튜디오비칼",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "프로핏PT스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "헬링짐",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "스포애니 한티역점",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "좋은습관 PT",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "더채움 PT STUDIO",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "바디셀프 PT 스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "메이저리티 PT 스튜디오 네이버",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "woondoc.com",
+     2
+    ],
+    [
+     "da-gym.co.kr",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "dasaja.co.kr",
+     1
+    ],
+    [
+     "but24.kr",
+     1
+    ],
+    [
+     "everythinginformation.com",
+     1
+    ],
+    [
+     "m.blog.naver.com",
+     1
+    ],
+    [
+     "daangn.com",
+     1
+    ],
+    [
+     "myteatime.kr",
+     1
+    ]
+   ],
+   "citations_total": 17,
+   "top_entities_4w": [
+    {
+     "id": "526208f6-309d-48b2-8a48-e31c4e78df1e",
+     "name": "좋은습관 PT",
+     "mentions_4w": 4,
+     "mean_rank_4w": 1.25
+    },
+    {
+     "id": "3730943d-8f78-42fd-9d0a-65f5154dee17",
+     "name": "더채움 PT STUDIO",
+     "mentions_4w": 4,
+     "mean_rank_4w": 2.25
+    },
+    {
+     "id": "7047a54a-dc02-4dd6-bd3e-5a4e39ae94b1",
+     "name": "운동닥터",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "6734675f-0802-47ea-9751-98966d9ee1f1",
+     "name": "와이짐강남점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "1c949342-f2c7-4f7e-af7a-8ba6e385925a",
+     "name": "에이블짐 강남역점",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "1e4f428d-e790-4c72-a374-a9ca980ae62c",
+     "name": "스포애니",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "4b8f7cb2-a051-4a52-a412-cd843d092d98",
+     "name": "네이버 플레이스",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "51459e71-069a-45a8-a098-9a0e49d52f18",
+     "name": "서울페이",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "a1d9d627-a804-43c6-be3a-cd272fdfbea8",
+     "name": "짐다운짐",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "c1b5bc24-834d-4b1e-a5af-f92002a847fb",
+     "name": "더채움PT스튜디오",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "d57d73c9-8c65-40c8-836f-16083b205f08",
+     "name": "다짐(多Gym)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "5c5da52f-ad4e-4b9b-8cfc-e3599a13341a",
+     "name": "헬스보이짐 강남역점",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "6769f51b-6ef9-4f9d-9649-682c4a82a4ca",
+     "name": "빛나는PT스튜디오 행신점",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "80d3c5e3-a5a2-4093-a3e4-33b7c6874dae",
+     "name": "보문 트러스트짐",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "b2f21be5-4945-4e45-9f54-a20e7657193b",
+     "name": "다임 (피트니스)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "c46ea5d3-e11e-429c-a114-08eff6764cb8",
+     "name": "카카오맵",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "d4e9914a-2512-4c25-a40d-f2546816fcad",
+     "name": "어센트 피트니스 헬스&PT",
+     "mentions_4w": 1,
+     "mean_rank_4w": 2.0
+    },
+    {
+     "id": "085165a7-3ec4-4367-a6e9-9c6afef1b31e",
+     "name": "어스트레이닝스튜디오",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "f568a833-31fd-40c0-8657-70681062413c",
+     "name": "바디셀프 PT 스튜디오",
+     "mentions_4w": 1,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "57f83bfb-92a3-4660-9509-6133e95e3f88",
+     "name": "메이저리티 PT 스튜디오 네이버",
+     "mentions_4w": 1,
+     "mean_rank_4w": 4.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "fitness-pt-best-rehabilitation-2",
+   "text": "재활 운동 전문 PT 스튜디오 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 6,
+   "terms": {
+    "재활": 6,
+    "물리치료": 4,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 2,
+   "entities_this_week": [
+    {
+     "name": "포그로스",
+     "answers": 3,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "리얼무브먼트 PT",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "리플랜운동센터",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "프리미엄 온핏 개포점",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "머슬멜로우 PT Studio (파주)",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "뉴로무브먼트 재활 트레이닝센터",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "빛나는PT스튜디오 행신점",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "좋은 움직임 연구소",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "피지오플레이스 피플운동센터",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "허리케어PT",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "무브먼트 PT 스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "피지오스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "시나브로 재활운동전문스튜디오 광주점",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "나아짐PT",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "이음PT 운동스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    }
+   ],
+   "rehab_named_entities_this_week": [
+    "뉴로무브먼트 재활 트레이닝센터",
+    "시나브로 재활운동전문스튜디오 광주점",
+    "스포메드짐 재활운동센터 & PT",
+    "맞춤운동 재활PT 올핏",
+    "더맞춤 재활운동센터 신도림점",
+    "올인원 재활PT",
+    "스포츠재활 재활pt 운동진정성",
+    "어댑핏 재활운동센터 서울점",
+    "모브웰 재활운동센터",
+    "본척척 재활센터",
+    "끌림재활PT&필라테스",
+    "피플운동센터 재활&PT 송도타임스페이스점"
+   ],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     6
+    ],
+    [
+     "pogrowth.co.kr",
+     5
+    ],
+    [
+     "woondoc.com",
+     2
+    ],
+    [
+     "realmovement.imweb.me",
+     2
+    ],
+    [
+     "kmong.com",
+     1
+    ],
+    [
+     "premiumonfit.github.io",
+     1
+    ],
+    [
+     "themosttimes.co.kr",
+     1
+    ],
+    [
+     "da-gym.co.kr",
+     1
+    ],
+    [
+     "thevenuetimes.co.kr",
+     1
+    ],
+    [
+     "physioplace.co.kr",
+     1
+    ]
+   ],
+   "citations_total": 22,
+   "top_entities_4w": [
+    {
+     "id": "da15eb0a-5628-41a1-9e29-598d9469ac96",
+     "name": "포그로스",
+     "mentions_4w": 8,
+     "mean_rank_4w": 2.75
+    },
+    {
+     "id": "f210b5ba-de87-4f88-b405-e837a68f5cbd",
+     "name": "리얼무브먼트 PT",
+     "mentions_4w": 4,
+     "mean_rank_4w": 1.25
+    },
+    {
+     "id": "462920c3-6b87-4e80-9117-ff4f92f636cf",
+     "name": "머슬멜로우 PT Studio (파주)",
+     "mentions_4w": 4,
+     "mean_rank_4w": 4.25
+    },
+    {
+     "id": "085165a7-3ec4-4367-a6e9-9c6afef1b31e",
+     "name": "어스트레이닝스튜디오",
+     "mentions_4w": 4,
+     "mean_rank_4w": 5.5
+    },
+    {
+     "id": "dca6b95a-673a-4880-ba9d-61b2708a9cd1",
+     "name": "피지오스튜디오",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "1a781c0d-d28d-4ae3-8552-89e134b52083",
+     "name": "리핏트레이닝센터 의정부 PT 민락점",
+     "mentions_4w": 3,
+     "mean_rank_4w": 1.67
+    },
+    {
+     "id": "78ca76d2-c6db-4aa9-bc1e-9440eeace7a1",
+     "name": "베러모션PT스튜디오 장항점",
+     "mentions_4w": 3,
+     "mean_rank_4w": 2.67
+    },
+    {
+     "id": "dcbad92d-8aa3-47e7-af04-47d47d79d9e5",
+     "name": "좋은 움직임 연구소",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.67
+    },
+    {
+     "id": "691d129d-1711-4300-abcc-4713c1b474ff",
+     "name": "더맞춤 재활운동센터 신도림점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "8402358b-d5dd-4aee-9b9b-2850300c08f6",
+     "name": "허리케어PT",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "5d87f68b-f57b-45cd-8187-2486f4c82b5a",
+     "name": "맞춤운동 재활PT 올핏",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "5ff51823-1056-44b9-af8f-9cf0fd331cfd",
+     "name": "나아짐PT",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "70d3276e-a20c-4f7f-8786-21adc033d25a",
+     "name": "소마플로우 PT 스튜디오",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "9b504cf1-3bc6-48e6-8943-354225585c36",
+     "name": "올인원 재활PT",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "a0327ca7-e6bc-4913-ac68-76ff114874ec",
+     "name": "시나브로 재활운동전문스튜디오 광주점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "95a9b4bd-1a6b-43b9-bb2e-cd4a2bd8eef1",
+     "name": "무브먼트 PT 스튜디오",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "a29a67d7-8cf8-46f7-858a-49d7f546a16b",
+     "name": "모브웰 재활운동센터",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "04ff8701-beb0-4d64-8356-b5f2ffd7cc64",
+     "name": "피지오스튜디오 동탄호수공원점",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "3c88d86e-fcc7-46a1-b980-7a8597c51d58",
+     "name": "무브먼트하우스",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "ead2c87a-3811-47e4-9405-4e09f1207a86",
+     "name": "리커브PT",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "fitness-pt-best-facility-type",
+   "text": "1대1 전용 PT 스튜디오 브랜드 추천해 줘",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 2,
+   "terms": {
+    "재활": 2,
+    "물리치료": 1,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "어우러짐 PT STUDIO",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "운동창고",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "록키프리미엄PT",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "에디힐 PT스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "피트니스 리저브(Fitness Reserve)",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "버핏그라운드(Buffett Ground)",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "버핏레몬",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "파프짐(PAFGYM)",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "에이블짐",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "피트니스 플레이",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "비식스",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "마이피티",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "티오피티(TOPT)",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "리본필라테스",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "PT ONE",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "무브먼트하우스",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "패스트파이브",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "T Lab",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "besttimes.co.kr",
+     1
+    ],
+    [
+     "da-gym.co.kr",
+     1
+    ],
+    [
+     "rockypremium.modoo.at",
+     1
+    ],
+    [
+     "daangn.com",
+     1
+    ],
+    [
+     "pafgym.com",
+     1
+    ],
+    [
+     "urigym.com",
+     1
+    ],
+    [
+     "genrank.com",
+     1
+    ],
+    [
+     "brunch.co.kr",
+     1
+    ]
+   ],
+   "citations_total": 10,
+   "top_entities_4w": [
+    {
+     "id": "613095ab-d94b-4a26-9d3f-e563ffd5e815",
+     "name": "PT ONE",
+     "mentions_4w": 8,
+     "mean_rank_4w": 1.88
+    },
+    {
+     "id": "9fe4ccef-6829-41f1-99c3-2dfda55c657a",
+     "name": "PT 스튜디오 리온 (왕십리점)",
+     "mentions_4w": 6,
+     "mean_rank_4w": 2.17
+    },
+    {
+     "id": "3c88d86e-fcc7-46a1-b980-7a8597c51d58",
+     "name": "무브먼트하우스",
+     "mentions_4w": 6,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "7476cead-2088-459b-b404-6a164233d4e9",
+     "name": "패스트파이브",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.33
+    },
+    {
+     "id": "ddc3cd2b-8f43-4e30-96ea-fb41b5ed9161",
+     "name": "T Lab",
+     "mentions_4w": 3,
+     "mean_rank_4w": 4.67
+    },
+    {
+     "id": "3cf1a40d-c2c1-40b9-8a15-c9648fe06c8c",
+     "name": "어우러짐 PT STUDIO",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "b832d8c6-f3ed-4425-88f3-fc68d5be0c58",
+     "name": "버핏그라운드",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "e32f48e6-16d7-408a-8a81-0907fa703510",
+     "name": "파프짐(PAFGYM)",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "af1be1e0-39e4-4825-8db7-2ddaf14f92d1",
+     "name": "로그짐",
+     "mentions_4w": 2,
+     "mean_rank_4w": 1.5
+    },
+    {
+     "id": "0303aa4d-e31a-4d17-bb74-eda7a701721b",
+     "name": "짐스테이",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "98fd6d56-0eae-4271-9c9c-4793369022dc",
+     "name": "김현제pt",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "d57d73c9-8c65-40c8-836f-16083b205f08",
+     "name": "다짐(多Gym)",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "de42d4bf-3c4b-4fd5-bec0-a23105bd44ea",
+     "name": "비식스",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "3605aef6-5ae2-4a5c-9070-578f097a7cd5",
+     "name": "턴온피트니스",
+     "mentions_4w": 2,
+     "mean_rank_4w": 4.5
+    },
+    {
+     "id": "aee18e84-45a7-431c-8dd9-8e74b2291be7",
+     "name": "다짐",
+     "mentions_4w": 2,
+     "mean_rank_4w": 7.0
+    },
+    {
+     "id": "1381ba5e-be8d-4045-b713-fe5559cd96ae",
+     "name": "프로핏 PT",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "418fc052-b5a7-4e0b-985f-0e454fb08006",
+     "name": "MOMIYA",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "4b5051b5-f5eb-4198-90cf-812cf8bd15a9",
+     "name": "에이블짐",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "aa3f9e8b-473a-453c-b111-2c4376530cf1",
+     "name": "비칼 퍼스널트레이닝 스튜디오",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    },
+    {
+     "id": "bc785d43-b817-4f87-a8b1-efed88e77eda",
+     "name": "피트니스 리저브(Fitness Reserve)",
+     "mentions_4w": 1,
+     "mean_rank_4w": 1.0
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  },
+  {
+   "slug": "fitness-pt-best-facility-type-3",
+   "text": "PT 전문 스튜디오 중에 유명한 브랜드 뭐 있어?",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "weight": 0.16
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "weight": 0.25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "weight": 0.09
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "weight": 0.08
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "weight": 0.23
+    }
+   ],
+   "answers": 6,
+   "ok": 6,
+   "any_term_answers": 2,
+   "terms": {
+    "재활": 2,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "answers_naming_rehab_entity": 0,
+   "entities_this_week": [
+    {
+     "name": "스포애니",
+     "answers": 3,
+     "best_rank_in_answer": 13
+    },
+    {
+     "name": "파프짐",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "바디채널",
+     "answers": 2,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "에이블짐",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "좋은습관 PT",
+     "answers": 2,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "바른PT스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "어우러짐 PT STUDIO",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "YOUFIT PT studio",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "쎈 PT 스튜디오 (인천 도화점)",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "리디파인 필라테스 & PT 스튜디오",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "커브스",
+     "answers": 1,
+     "best_rank_in_answer": 1
+    },
+    {
+     "name": "고스트피트니스",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "슈퍼비임팩트",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    },
+    {
+     "name": "로고스짐",
+     "answers": 1,
+     "best_rank_in_answer": 4
+    },
+    {
+     "name": "바디컨설팅",
+     "answers": 1,
+     "best_rank_in_answer": 5
+    },
+    {
+     "name": "나다니엘 피트니스",
+     "answers": 1,
+     "best_rank_in_answer": 6
+    },
+    {
+     "name": "엑티브짐",
+     "answers": 1,
+     "best_rank_in_answer": 7
+    },
+    {
+     "name": "아놀드홍짐",
+     "answers": 1,
+     "best_rank_in_answer": 8
+    },
+    {
+     "name": "좋은습관",
+     "answers": 1,
+     "best_rank_in_answer": 2
+    },
+    {
+     "name": "레몬짐",
+     "answers": 1,
+     "best_rank_in_answer": 3
+    }
+   ],
+   "rehab_named_entities_this_week": [],
+   "citations_top": [
+    [
+     "genrank.com",
+     5
+    ],
+    [
+     "da-gym.co.kr",
+     3
+    ],
+    [
+     "bodychannel.co.kr",
+     3
+    ],
+    [
+     "besttimes.co.kr",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "blog.naver.com",
+     2
+    ],
+    [
+     "fchamall.com",
+     1
+    ],
+    [
+     "goodhabitpt.com",
+     1
+    ],
+    [
+     "lemongym.co.kr",
+     1
+    ],
+    [
+     "xponential.com",
+     1
+    ]
+   ],
+   "citations_total": 23,
+   "top_entities_4w": [
+    {
+     "id": "526208f6-309d-48b2-8a48-e31c4e78df1e",
+     "name": "좋은습관 PT",
+     "mentions_4w": 11,
+     "mean_rank_4w": 2.09
+    },
+    {
+     "id": "1e4f428d-e790-4c72-a374-a9ca980ae62c",
+     "name": "스포애니",
+     "mentions_4w": 10,
+     "mean_rank_4w": 4.0
+    },
+    {
+     "id": "4b5051b5-f5eb-4198-90cf-812cf8bd15a9",
+     "name": "에이블짐",
+     "mentions_4w": 8,
+     "mean_rank_4w": 4.75
+    },
+    {
+     "id": "4f8fd2e3-6f1a-4618-90f4-5a716282a33a",
+     "name": "파프짐",
+     "mentions_4w": 5,
+     "mean_rank_4w": 1.6
+    },
+    {
+     "id": "613095ab-d94b-4a26-9d3f-e563ffd5e815",
+     "name": "PT ONE",
+     "mentions_4w": 5,
+     "mean_rank_4w": 3.2
+    },
+    {
+     "id": "0886a67b-69ed-48b2-b529-766418f36dd9",
+     "name": "바디채널",
+     "mentions_4w": 4,
+     "mean_rank_4w": 3.5
+    },
+    {
+     "id": "621f58fc-7554-4b48-80cf-4b67e641488a",
+     "name": "버핏서울 (Butfit Seoul)",
+     "mentions_4w": 4,
+     "mean_rank_4w": 6.75
+    },
+    {
+     "id": "2ccbe215-1ef3-43b0-9fb5-bdccec2df774",
+     "name": "F45 트레이닝",
+     "mentions_4w": 4,
+     "mean_rank_4w": 7.5
+    },
+    {
+     "id": "9a857d7b-46a3-4151-9ecf-ca0af12f37aa",
+     "name": "랜스앤제이",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.33
+    },
+    {
+     "id": "0016b91a-3353-4794-8659-a15ce0c64dff",
+     "name": "Club Pilates",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.67
+    },
+    {
+     "id": "5e697879-479d-46f3-acfb-07480b43fd0a",
+     "name": "우리짐",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.67
+    },
+    {
+     "id": "9f3745f8-e4d2-4edb-904e-04f3e18d3ad6",
+     "name": "레몬짐",
+     "mentions_4w": 3,
+     "mean_rank_4w": 3.67
+    },
+    {
+     "id": "dca6b95a-673a-4880-ba9d-61b2708a9cd1",
+     "name": "피지오스튜디오",
+     "mentions_4w": 3,
+     "mean_rank_4w": 5.67
+    },
+    {
+     "id": "af28c1af-372d-4aee-b58d-d4ffa0dbc4ff",
+     "name": "F45",
+     "mentions_4w": 3,
+     "mean_rank_4w": 6.33
+    },
+    {
+     "id": "7eb6618d-ee4c-4874-8595-88fce8680c98",
+     "name": "GymGround",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "fd91bfcd-7d05-489d-a7c2-10e831cafb37",
+     "name": "Balanced Body",
+     "mentions_4w": 2,
+     "mean_rank_4w": 2.5
+    },
+    {
+     "id": "aa3fd5fe-925e-4de9-9860-2a421c0ed333",
+     "name": "커브스",
+     "mentions_4w": 2,
+     "mean_rank_4w": 3.0
+    },
+    {
+     "id": "1a02d2fc-cbce-46d3-8f97-d85cc3680519",
+     "name": "YOUFIT PT studio",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "3cf1a40d-c2c1-40b9-8a15-c9648fe06c8c",
+     "name": "어우러짐 PT STUDIO",
+     "mentions_4w": 2,
+     "mean_rank_4w": 5.0
+    },
+    {
+     "id": "bbc16d45-cc6b-4218-9d1f-1cde4ee48430",
+     "name": "BFT",
+     "mentions_4w": 2,
+     "mean_rank_4w": 10.5
+    }
+   ],
+   "cells_4w_range": [
+    "2026-12-06",
+    "2026-12-27"
+   ]
+  }
+ ]
+}

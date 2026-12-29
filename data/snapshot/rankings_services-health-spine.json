@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "d1b2e5b3-1bd5-4ddd-9d65-c4d3ead408a8",
+  "slug": "서울척병원",
+  "name": "서울척병원",
+  "rank": 1,
+  "score": 201.1328,
+  "previous_rank": 1
+ },
+ {
+  "id": "97b295eb-db2f-4622-9d34-f2e2a175313d",
+  "slug": "서울아산병원",
+  "name": "서울아산병원",
+  "rank": 2,
+  "score": 186.2899,
+  "previous_rank": 3
+ },
+ {
+  "id": "a2678986-c7eb-4961-b68b-d18d68d7613c",
+  "slug": "우리들병원",
+  "name": "우리들병원",
+  "rank": 3,
+  "score": 155.6606,
+  "previous_rank": 2
+ },
+ {
+  "id": "ac85ca45-0e92-41f2-90ec-a35efb9884ce",
+  "slug": "서울대학교병원",
+  "name": "서울대학교병원",
+  "rank": 4,
+  "score": 129.5418,
+  "previous_rank": 6
+ },
+ {
+  "id": "838258fd-27cb-4a80-a55e-67a1a4153cd7",
+  "slug": "삼성서울병원",
+  "name": "삼성서울병원",
+  "rank": 5,
+  "score": 110.5565,
+  "previous_rank": 7
+ },
+ {
+  "id": "1a3cc3b3-d354-49ee-8ce5-60ab9e01afe1",
+  "slug": "나누리병원",
+  "name": "나누리병원",
+  "rank": 6,
+  "score": 95.9326,
+  "previous_rank": 5
+ },
+ {
+  "id": "6b0c4fa2-05b0-4f9a-a97d-65d366148b28",
+  "slug": "고도일병원",
+  "name": "고도일병원",
+  "rank": 7,
+  "score": 93.9954,
+  "previous_rank": 4
+ },
+ {
+  "id": "0309cfd2-1053-4871-9963-44224d9117fa",
+  "slug": "청담우리들병원",
+  "name": "청담우리들병원",
+  "rank": 8,
+  "score": 79.9805,
+  "previous_rank": 8
+ },
+ {
+  "id": "1b4dfe3e-0211-41d5-be76-7cb3d426658b",
+  "slug": "신촌세브란스병원",
+  "name": "신촌세브란스병원",
+  "rank": 9,
+  "score": 66.7185,
+  "previous_rank": 12
+ },
+ {
+  "id": "51ddf88f-e8be-4e28-a3f2-e43aeeb24813",
+  "slug": "강남세브란스병원",
+  "name": "강남세브란스병원",
+  "rank": 10,
+  "score": 65.7185,
+  "previous_rank": 13
+ },
+ {
+  "id": "48174ff3-2580-40fe-b20b-abd76c0306f2",
+  "slug": "연세사랑병원",
+  "name": "연세사랑병원",
+  "rank": 11,
+  "score": 55.6288,
+  "previous_rank": 9
+ },
+ {
+  "id": "3f6f8180-7f31-4a80-987c-b96be0769471",
+  "slug": "제일정형외과병원",
+  "name": "제일정형외과병원",
+  "rank": 12,
+  "score": 49.9812,
+  "previous_rank": 10
+ },
+ {
+  "id": "b9030ca5-8a54-4140-a4d8-9c20136d6c08",
+  "slug": "강남-모커리한방병원",
+  "name": "강남 모커리한방병원",
+  "rank": 13,
+  "score": 40.7547,
+  "previous_rank": 19
+ },
+ {
+  "id": "0339ef3c-b40b-4214-be60-b70d62bec49e",
+  "slug": "윌스기념병원",
+  "name": "윌스기념병원",
+  "rank": 14,
+  "score": 38.4372,
+  "previous_rank": 14
+ },
+ {
+  "id": "4604d3fa-d9ac-4c2f-a0c2-79d9bc2db3d5",
+  "slug": "세브란스",
+  "name": "세브란스",
+  "rank": 15,
+  "score": 37.2255,
+  "previous_rank": 31
+ },
+ {
+  "id": "1a15bab4-7745-42f9-987d-1535afa5678f",
+  "slug": "분당서울대학교병원",
+  "name": "분당서울대학교병원",
+  "rank": 16,
+  "score": 32.6455,
+  "previous_rank": 28
+ },
+ {
+  "id": "20900a11-6621-44f3-96cb-49bbdb6fc1b5",
+  "slug": "자생한방병원",
+  "name": "자생한방병원",
+  "rank": 17,
+  "score": 31.091,
+  "previous_rank": 11
+ },
+ {
+  "id": "defa0447-44a5-4b35-959b-3ef36cc9985d",
+  "slug": "강남세란의원",
+  "name": "강남세란의원",
+  "rank": 18,
+  "score": 30.1606,
+  "previous_rank": 15
+ },
+ {
+  "id": "309cc2bd-5dfb-49b0-a923-cd964fd2bffd",
+  "slug": "서울성모병원-가톨릭대학교",
+  "name": "서울성모병원 (가톨릭대학교)",
+  "rank": 19,
+  "score": 28.0209,
+  "previous_rank": 33
+ },
+ {
+  "id": "6bf2ee7b-89d6-450e-87d7-eb49f9b31407",
+  "slug": "월곡튼튼정형외과",
+  "name": "월곡튼튼정형외과",
+  "rank": 20,
+  "score": 27.6353,
+  "previous_rank": 16
+ },
+ {
+  "id": "3a8de356-c5c9-44c8-a49b-ee24a0b3c338",
+  "slug": "바른세상병원",
+  "name": "바른세상병원",
+  "rank": 21,
+  "score": 27.2305,
+  "previous_rank": 21
+ },
+ {
+  "id": "d112c412-e346-4779-8878-b5eafbd24c49",
+  "slug": "참포도나무병원",
+  "name": "참포도나무병원",
+  "rank": 22,
+  "score": 26.1671,
+  "previous_rank": 20
+ },
+ {
+  "id": "5d88dedc-add5-44b7-907f-c1a2f41d614e",
+  "slug": "힘찬병원",
+  "name": "힘찬병원",
+  "rank": 23,
+  "score": 26.1085,
+  "previous_rank": 17
+ },
+ {
+  "id": "85aa8775-8e23-475f-ba00-6a9f0029c680",
+  "slug": "부산고려병원",
+  "name": "부산고려병원",
+  "rank": 24,
+  "score": 22.2629,
+  "previous_rank": 25
+ },
+ {
+  "id": "21c1bb13-32e2-4be2-b8d4-8c0125af5041",
+  "slug": "강남나누리병원",
+  "name": "강남나누리병원",
+  "rank": 25,
+  "score": 21.7954,
+  "previous_rank": 32
+ },
+ {
+  "id": "a0ff3b63-af6a-4b79-8461-cbe2dcf29379",
+  "slug": "연세척병원-부산",
+  "name": "연세척병원 (부산)",
+  "rank": 26,
+  "score": 19.6384,
+  "previous_rank": 27
+ },
+ {
+  "id": "7befea74-f8b2-43a3-b869-3d847f37e764",
+  "slug": "서울부민병원",
+  "name": "서울부민병원",
+  "rank": 27,
+  "score": 19.3036,
+  "previous_rank": 26
+ },
+ {
+  "id": "154cda19-3b5a-488c-8a60-d7cd179ef5c9",
+  "slug": "이춘택병원",
+  "name": "이춘택병원",
+  "rank": 28,
+  "score": 18.6248,
+  "previous_rank": 24
+ },
+ {
+  "id": "0164dabd-1b55-4e41-8def-d55a677d54ab",
+  "slug": "인천나누리병원",
+  "name": "인천나누리병원",
+  "rank": 29,
+  "score": 17.7281,
+  "previous_rank": 43
+ },
+ {
+  "id": "ee6f2359-54f2-41dc-aab9-1249ff858d6e",
+  "slug": "대찬병원",
+  "name": "대찬병원",
+  "rank": 30,
+  "score": 16.4993,
+  "previous_rank": 34
+ },
+ {
+  "id": "21cfa766-a8ce-4014-b7ba-2eed7719591e",
+  "slug": "대전우리병원",
+  "name": "대전우리병원",
+  "rank": 31,
+  "score": 15.6977,
+  "previous_rank": 23
+ },
+ {
+  "id": "a24eea03-8d3e-4fd0-aa2c-7bdc34f8580f",
+  "slug": "건국대병원",
+  "name": "건국대병원",
+  "rank": 32,
+  "score": 15.036,
+  "previous_rank": 93
+ },
+ {
+  "id": "234030e2-01fc-43d2-9124-54725de6bf17",
+  "slug": "마디손병원",
+  "name": "마디손병원",
+  "rank": 33,
+  "score": 14.8616,
+  "previous_rank": 29
+ },
+ {
+  "id": "8f3ff606-a33b-4727-8425-6d1b3e9f1ae6",
+  "slug": "광주우리들병원",
+  "name": "광주우리들병원",
+  "rank": 34,
+  "score": 14.6038,
+  "previous_rank": null
+ },
+ {
+  "id": "2763a337-8bde-4309-9e57-14ecb082760c",
+  "slug": "국제바로병원",
+  "name": "국제바로병원",
+  "rank": 35,
+  "score": 12.9429,
+  "previous_rank": 37
+ },
+ {
+  "id": "69386af7-efb5-4ff5-b80f-371e7fd910f7",
+  "slug": "세브란스병원-연세의료원",
+  "name": "세브란스병원 (연세의료원)",
+  "rank": 36,
+  "score": 12.3845,
+  "previous_rank": 22
+ },
+ {
+  "id": "c4f0c649-30ae-4473-b214-cd2c38b518d5",
+  "slug": "모커리한방병원",
+  "name": "모커리한방병원",
+  "rank": 37,
+  "score": 12.3146,
+  "previous_rank": 47
+ },
+ {
+  "id": "d3962c1d-d640-4106-ab3f-5eeb92061ab3",
+  "slug": "이대목동병원",
+  "name": "이대목동병원",
+  "rank": 38,
+  "score": 12.2093,
+  "previous_rank": 45
+ },
+ {
+  "id": "62526bbc-56d0-474e-b36b-fbdb4e062f92",
+  "slug": "고려대-안산병원",
+  "name": "고려대 안산병원",
+  "rank": 39,
+  "score": 11.934,
+  "previous_rank": 105
+ },
+ {
+  "id": "70f71304-4b39-46d1-8dfc-d8755146900b",
+  "slug": "달려라병원",
+  "name": "달려라병원",
+  "rank": 40,
+  "score": 11.8032,
+  "previous_rank": 18
+ },
+ {
+  "id": "61a127c5-b344-48be-b4e5-2237a699de88",
+  "slug": "cm병원",
+  "name": "CM병원",
+  "rank": 41,
+  "score": 11.4573,
+  "previous_rank": 35
+ },
+ {
+  "id": "f570458c-0f0e-4e8f-b8b4-ed4a3b70e2a6",
+  "slug": "양재본정형외과의원",
+  "name": "양재본정형외과의원",
+  "rank": 42,
+  "score": 11.3494,
+  "previous_rank": 39
+ },
+ {
+  "id": "05f03c14-e1e6-4519-802a-83fc4c4da058",
+  "slug": "고려대구로병원",
+  "name": "고려대구로병원",
+  "rank": 43,
+  "score": 10.8243,
+  "previous_rank": 143
+ },
+ {
+  "id": "a43753ee-b77b-49df-8c9d-b85d446828c0",
+  "slug": "이대서울병원",
+  "name": "이대서울병원",
+  "rank": 44,
+  "score": 9.9791,
+  "previous_rank": 68
+ },
+ {
+  "id": "a86a8fcd-d76c-43d6-a578-87b66e220a48",
+  "slug": "연세정형외과",
+  "name": "연세정형외과",
+  "rank": 45,
+  "score": 9.9115,
+  "previous_rank": 41
+ },
+ {
+  "id": "3bba4813-3f7f-463d-94bb-eb372e63ce1f",
+  "slug": "강남초이스병원",
+  "name": "강남초이스병원",
+  "rank": 46,
+  "score": 9.5125,
+  "previous_rank": 40
+ },
+ {
+  "id": "48b01022-931e-480e-afed-968c5a88c032",
+  "slug": "경희대병원",
+  "name": "경희대병원",
+  "rank": 47,
+  "score": 9.4898,
+  "previous_rank": 66
+ },
+ {
+  "id": "431cd731-7f1a-4970-bbbc-d3e9d185b280",
+  "slug": "우리들병원-서울-청담-등",
+  "name": "우리들병원 (서울 청담 등)",
+  "rank": 48,
+  "score": 9.4175,
+  "previous_rank": null
+ },
+ {
+  "id": "41c7d5da-c56a-49ea-a486-77e016569e65",
+  "slug": "양재성모정형외과",
+  "name": "양재성모정형외과",
+  "rank": 49,
+  "score": 9.291,
+  "previous_rank": 42
+ },
+ {
+  "id": "24612e50-b04b-4829-b397-a1cb9d21ad62",
+  "slug": "강남제이에스병원",
+  "name": "강남제이에스병원",
+  "rank": 50,
+  "score": 9.2491,
+  "previous_rank": null
+ },
+ {
+  "id": "12169e86-af43-4c80-a343-eb0db8629475",
+  "slug": "늘찬병원",
+  "name": "늘찬병원",
+  "rank": 51,
+  "score": 9.101,
+  "previous_rank": 30
+ },
+ {
+  "id": "9dbe366f-fe33-43df-99af-0614d2fccd84",
+  "slug": "허리나은병원-강동구",
+  "name": "허리나은병원 (강동구)",
+  "rank": 52,
+  "score": 8.7256,
+  "previous_rank": 44
+ },
+ {
+  "id": "c9d9786c-ab93-4771-bcb5-be950fd450e5",
+  "slug": "바로선병원",
+  "name": "바로선병원",
+  "rank": 53,
+  "score": 8.7197,
+  "previous_rank": 38
+ },
+ {
+  "id": "787d07ec-2726-43c5-b58b-bfabf74e62a0",
+  "slug": "s서울병원",
+  "name": "S서울병원",
+  "rank": 54,
+  "score": 8.6828,
+  "previous_rank": null
+ },
+ {
+  "id": "19dcf204-6f53-4bc1-a2b3-1d1e35da4ea5",
+  "slug": "마포바로본정형외과의원",
+  "name": "마포바로본정형외과의원",
+  "rank": 55,
+  "score": 8.5408,
+  "previous_rank": 36
+ },
+ {
+  "id": "06a92bf5-353c-4c9a-92a6-485322a0b5fd",
+  "slug": "아주대병원",
+  "name": "아주대병원",
+  "rank": 56,
+  "score": 8.4258,
+  "previous_rank": 63
+ },
+ {
+  "id": "ac570617-6339-4989-bada-26a1fa17ad02",
+  "slug": "수원-윌스기념병원",
+  "name": "수원 윌스기념병원",
+  "rank": 57,
+  "score": 8.4074,
+  "previous_rank": null
+ },
+ {
+  "id": "32c8516d-6b22-4c88-bcc5-5415e641999b",
+  "slug": "안양-윌스기념병원",
+  "name": "안양 윌스기념병원",
+  "rank": 58,
+  "score": 8.1873,
+  "previous_rank": 60
+ },
+ {
+  "id": "8e7c333f-ef3b-4927-9ef8-7cb906865d8c",
+  "slug": "동탄시티병원",
+  "name": "동탄시티병원",
+  "rank": 59,
+  "score": 8.166,
+  "previous_rank": 65
+ },
+ {
+  "id": "3de7a76b-905a-405d-aa20-b52aa26c694c",
+  "slug": "명지병원",
+  "name": "명지병원",
+  "rank": 60,
+  "score": 7.7149,
+  "previous_rank": 51
+ },
+ {
+  "id": "c95b1aa6-4a46-4ccc-a733-189610cbcdd8",
+  "slug": "신세계서울병원",
+  "name": "신세계서울병원",
+  "rank": 61,
+  "score": 7.3476,
+  "previous_rank": 46
+ },
+ {
+  "id": "cb3572ea-4133-4939-bb10-6da0609f3009",
+  "slug": "마포공덕튼튼본정형외과의원",
+  "name": "마포공덕튼튼본정형외과의원",
+  "rank": 62,
+  "score": 7.328,
+  "previous_rank": 49
+ },
+ {
+  "id": "ef88ad22-39ae-4f50-ab79-467cfd9b2a21",
+  "slug": "세란병원",
+  "name": "세란병원",
+  "rank": 63,
+  "score": 7.3007,
+  "previous_rank": 53
+ },
+ {
+  "id": "2151eeaf-3333-4426-aaef-6ef1b18f154d",
+  "slug": "부민병원그룹",
+  "name": "부민병원그룹",
+  "rank": 64,
+  "score": 7.0745,
+  "previous_rank": 55
+ },
+ {
+  "id": "5305ac2c-7e44-4b88-ab99-122ce026b888",
+  "slug": "현대척신경외과의원",
+  "name": "현대척신경외과의원",
+  "rank": 65,
+  "score": 6.1802,
+  "previous_rank": 58
+ },
+ {
+  "id": "622bba85-92d0-49ea-8425-21c7945a8fba",
+  "slug": "릴리프정형외과의원-을지로입구역",
+  "name": "릴리프정형외과의원 을지로입구역",
+  "rank": 66,
+  "score": 6,
+  "previous_rank": 54
+ },
+ {
+  "id": "8988ab54-9a1a-4ee0-91da-9dd0dbd5ffbf",
+  "slug": "강동경희대병원",
+  "name": "강동경희대병원",
+  "rank": 67,
+  "score": 5.8294,
+  "previous_rank": 62
+ },
+ {
+  "id": "100c48be-4ab5-4e9a-8f65-692fe4195915",
+  "slug": "박진영병원",
+  "name": "박진영병원",
+  "rank": 68,
+  "score": 5.6636,
+  "previous_rank": 71
+ },
+ {
+  "id": "0aca7656-6552-4ecf-8539-1929e87e2a58",
+  "slug": "조인트힐병원",
+  "name": "조인트힐병원",
+  "rank": 69,
+  "score": 5.4159,
+  "previous_rank": null
+ },
+ {
+  "id": "1fa1c1e9-6f49-485c-9af5-75f06e16b12c",
+  "slug": "씨엠병원",
+  "name": "씨엠병원",
+  "rank": 70,
+  "score": 5.2424,
+  "previous_rank": 127
+ },
+ {
+  "id": "c5ecb0e3-fa42-47ee-b763-116cb45d594b",
+  "slug": "분당척병원",
+  "name": "분당척병원",
+  "rank": 71,
+  "score": 5.2146,
+  "previous_rank": 113
+ },
+ {
+  "id": "df19bf16-9385-46ed-b3de-7296c120945f",
+  "slug": "부산우리들병원",
+  "name": "부산우리들병원",
+  "rank": 72,
+  "score": 5.0614,
+  "previous_rank": 192
+ },
+ {
+  "id": "ff3aeff4-8475-487a-b71c-371f1f0a9fdf",
+  "slug": "서울본원병원",
+  "name": "서울본원병원",
+  "rank": 73,
+  "score": 4.9936,
+  "previous_rank": null
+ },
+ {
+  "id": "27030396-f4ab-42b6-a798-4b0f65403795",
+  "slug": "대한척추외과학회",
+  "name": "대한척추외과학회",
+  "rank": 74,
+  "score": 4.8981,
+  "previous_rank": 84
+ },
+ {
+  "id": "da02ad66-8aa8-4bb1-b48f-d1ef4f274774",
+  "slug": "박원욱병원",
+  "name": "박원욱병원",
+  "rank": 75,
+  "score": 4.8778,
+  "previous_rank": null
+ },
+ {
+  "id": "de03ef0d-d7fc-402d-9617-68e8942e5aff",
+  "slug": "서울나누리병원",
+  "name": "서울나누리병원",
+  "rank": 76,
+  "score": 4.8039,
+  "previous_rank": 69
+ },
+ {
+  "id": "dd8b0cb5-9d23-4a79-b43d-640a59825ca1",
+  "slug": "홍제탑정형외과의원",
+  "name": "홍제탑정형외과의원",
+  "rank": 77,
+  "score": 4.75,
+  "previous_rank": null
+ },
+ {
+  "id": "98e9acf2-2323-4672-8eb0-dd26615d2178",
+  "slug": "웰튼병원",
+  "name": "웰튼병원",
+  "rank": 78,
+  "score": 4.7463,
+  "previous_rank": 70
+ },
+ {
+  "id": "d9a9a65a-4b88-4eac-b0dd-3afbe2e3784a",
+  "slug": "의정부서울척병원",
+  "name": "의정부서울척병원",
+  "rank": 79,
+  "score": 4.7292,
+  "previous_rank": 187
+ },
+ {
+  "id": "c547573a-41af-4cd1-8358-6814024736dc",
+  "slug": "광혜병원-서울-강남",
+  "name": "광혜병원 (서울 강남)",
+  "rank": 80,
+  "score": 4.7087,
+  "previous_rank": null
+ },
+ {
+  "id": "3ffe79d6-0e35-43d2-b95a-b79cde6c397f",
+  "slug": "강남베드로병원",
+  "name": "강남베드로병원",
+  "rank": 81,
+  "score": 4.6527,
+  "previous_rank": 92
+ },
+ {
+  "id": "b731aa54-ace7-4102-9b44-ffa52e82f6b8",
+  "slug": "청담해리슨병원",
+  "name": "청담해리슨병원",
+  "rank": 82,
+  "score": 4.5436,
+  "previous_rank": 116
+ },
+ {
+  "id": "1fc0045e-21a8-478e-85a5-1881404920cc",
+  "slug": "안산-21세기-병원",
+  "name": "안산 21세기 병원",
+  "rank": 83,
+  "score": 4.2892,
+  "previous_rank": 50
+ },
+ {
+  "id": "e2bbde43-c472-45ed-8628-f8e04e835946",
+  "slug": "부민병원",
+  "name": "부민병원",
+  "rank": 84,
+  "score": 4.2312,
+  "previous_rank": 67
+ },
+ {
+  "id": "e673d12b-c5b6-453d-992b-a472da75ccd0",
+  "slug": "부산본병원",
+  "name": "부산본병원",
+  "rank": 85,
+  "score": 4.2211,
+  "previous_rank": 75
+ },
+ {
+  "id": "9c3813f5-9416-40ec-a47d-a3ab00b391a6",
+  "slug": "시청역에이엠재활의학과의원",
+  "name": "시청역에이엠재활의학과의원",
+  "rank": 86,
+  "score": 4.1396,
+  "previous_rank": 59
+ },
+ {
+  "id": "b75cd647-f513-458d-922a-7350ad970c6f",
+  "slug": "연세우리병원",
+  "name": "연세우리병원",
+  "rank": 87,
+  "score": 4.0898,
+  "previous_rank": 76
+ },
+ {
+  "id": "fe58e6ef-df01-4095-b88b-603295b0a901",
+  "slug": "우리정형외과의원-서울",
+  "name": "우리정형외과의원 (서울)",
+  "rank": 88,
+  "score": 4,
+  "previous_rank": 77
+ },
+ {
+  "id": "c8da4a84-a9c9-4ef9-aa0e-3f0ca5c71fa5",
+  "slug": "수원-버팀병원",
+  "name": "수원 버팀병원",
+  "rank": 89,
+  "score": 3.9854,
+  "previous_rank": 79
+ },
+ {
+  "id": "1f9d4ef5-b89f-46f3-9493-04bf163b42c2",
+  "slug": "snu-서울병원",
+  "name": "SNU 서울병원",
+  "rank": 90,
+  "score": 3.9206,
+  "previous_rank": 80
+ },
+ {
+  "id": "db500973-415d-43db-bd40-27ddf6c9301e",
+  "slug": "서교정형외과의원",
+  "name": "서교정형외과의원",
+  "rank": 91,
+  "score": 3.8927,
+  "previous_rank": 52
+ },
+ {
+  "id": "36a499e1-d395-4fa2-a5fb-0f3853a91ae0",
+  "slug": "강서척정형외과",
+  "name": "강서척정형외과",
+  "rank": 92,
+  "score": 3.8246,
+  "previous_rank": 82
+ },
+ {
+  "id": "cb79a1fd-9abc-40dc-8775-7225656ba976",
+  "slug": "평촌서울나우병원",
+  "name": "평촌서울나우병원",
+  "rank": 93,
+  "score": 3.7613,
+  "previous_rank": 48
+ },
+ {
+  "id": "6fb29352-b576-4300-8487-8396b12a2fc8",
+  "slug": "청주국대정형외과의원",
+  "name": "청주국대정형외과의원",
+  "rank": 94,
+  "score": 3.7601,
+  "previous_rank": 83
+ },
+ {
+  "id": "b7a120b1-1368-4642-a4d4-e1d5a94970c9",
+  "slug": "목동힘찬병원",
+  "name": "목동힘찬병원",
+  "rank": 95,
+  "score": 3.7443,
+  "previous_rank": 153
+ },
+ {
+  "id": "bda7cd28-e17e-4b45-aaa2-a209910ffff3",
+  "slug": "강북연세병원-노원",
+  "name": "강북연세병원(노원)",
+  "rank": 96,
+  "score": 3.6787,
+  "previous_rank": 85
+ },
+ {
+  "id": "008350a1-de79-4465-8887-666c322c8cfc",
+  "slug": "서울정형외과의원",
+  "name": "서울정형외과의원",
+  "rank": 97,
+  "score": 3.651,
+  "previous_rank": null
+ },
+ {
+  "id": "93b2e1f2-dbde-43c7-94e2-ca15dd173b7d",
+  "slug": "가톨릭병원-대전",
+  "name": "가톨릭병원 (대전)",
+  "rank": 98,
+  "score": 3.651,
+  "previous_rank": 87
+ },
+ {
+  "id": "00b1ba16-7d8d-4312-b131-3c0744ec133a",
+  "slug": "광주새우리병원",
+  "name": "광주새우리병원",
+  "rank": 99,
+  "score": 3.599,
+  "previous_rank": 122
+ },
+ {
+  "id": "78cc04a6-f8c6-4977-9024-91bc62c7ee86",
+  "slug": "한림대학교성심병원",
+  "name": "한림대학교성심병원",
+  "rank": 100,
+  "score": 3.5891,
+  "previous_rank": 89
+ },
+ {
+  "id": "2fd1144a-faae-4cc2-a508-e412d3328036",
+  "slug": "한미병원-대구",
+  "name": "한미병원 (대구)",
+  "rank": 101,
+  "score": 3.5149,
+  "previous_rank": 90
+ },
+ {
+  "id": "fdeef96b-6119-4cf5-b8e6-d26b8d2b28ae",
+  "slug": "네이버-예약",
+  "name": "네이버 예약",
+  "rank": 102,
+  "score": 3.4053,
+  "previous_rank": 91
+ },
+ {
+  "id": "e8354258-5fda-4012-9774-7ede8ed28054",
+  "slug": "국민건강보험-일산병원",
+  "name": "국민건강보험 일산병원",
+  "rank": 103,
+  "score": 3.284,
+  "previous_rank": 64
+ },
+ {
+  "id": "1407d8d6-9efb-42b8-8ed7-6f971d6ac7c0",
+  "slug": "가톨릭대학교-은평성모병원",
+  "name": "가톨릭대학교 은평성모병원",
+  "rank": 104,
+  "score": 3.2484,
+  "previous_rank": 149
+ },
+ {
+  "id": "f0ec50fe-a0f3-44e8-bdc1-7f0face332d7",
+  "slug": "이준걸통증의원",
+  "name": "이준걸통증의원",
+  "rank": 105,
+  "score": 3.2484,
+  "previous_rank": 126
+ },
+ {
+  "id": "29f3f251-5c95-459b-b50b-3cc524feae51",
+  "slug": "창원제일종합병원",
+  "name": "창원제일종합병원",
+  "rank": 106,
+  "score": 3.2157,
+  "previous_rank": 57
+ },
+ {
+  "id": "8e8dea74-d78a-410a-9ae7-51f37484462e",
+  "slug": "고영도",
+  "name": "고영도",
+  "rank": 107,
+  "score": 3.2157,
+  "previous_rank": null
+ },
+ {
+  "id": "24e99fcc-13e7-40dd-8026-e8456104f716",
+  "slug": "화이팅마취통증의학과의원-광화문",
+  "name": "화이팅마취통증의학과의원 광화문",
+  "rank": 108,
+  "score": 3.0745,
+  "previous_rank": 74
+ },
+ {
+  "id": "cac51988-7d87-4848-a48e-bad44d1ea9de",
+  "slug": "서울슬기병원",
+  "name": "서울슬기병원",
+  "rank": 109,
+  "score": 3.0745,
+  "previous_rank": 97
+ },
+ {
+  "id": "cfcb576f-f561-419c-bdf9-1dba56abe229",
+  "slug": "한림대성심병원-춘천",
+  "name": "한림대성심병원 (춘천)",
+  "rank": 110,
+  "score": 2.9649,
+  "previous_rank": 99
+ },
+ {
+  "id": "da0b1d18-a8cc-44ce-aa96-995a28a5d773",
+  "slug": "좋은아침병원-경기-구리시",
+  "name": "좋은아침병원 (경기 구리시)",
+  "rank": 111,
+  "score": 2.9649,
+  "previous_rank": 100
+ },
+ {
+  "id": "dbd4bc60-64ff-4e0c-9730-bb947b8e083c",
+  "slug": "인하대병원",
+  "name": "인하대병원",
+  "rank": 112,
+  "score": 2.9649,
+  "previous_rank": 61
+ },
+ {
+  "id": "f653df53-8073-4e2b-9352-9a094121ac42",
+  "slug": "더자인병원",
+  "name": "더자인병원",
+  "rank": 113,
+  "score": 2.9649,
+  "previous_rank": 108
+ },
+ {
+  "id": "fb812731-c5de-4190-a6db-5200c5559380",
+  "slug": "연세y재활의학과의원",
+  "name": "연세Y재활의학과의원",
+  "rank": 114,
+  "score": 2.9423,
+  "previous_rank": null
+ },
+ {
+  "id": "21cb85bb-bd16-4112-896f-3dd28a84d20c",
+  "slug": "하이탑정형외과의원",
+  "name": "하이탑정형외과의원",
+  "rank": 115,
+  "score": 2.875,
+  "previous_rank": null
+ },
+ {
+  "id": "191d544d-7b02-4a84-9470-3ae579d904fd",
+  "slug": "일산21세기병원",
+  "name": "일산21세기병원",
+  "rank": 116,
+  "score": 2.7958,
+  "previous_rank": 103
+ },
+ {
+  "id": "4a898506-a61f-4d1f-8cb9-f2c890f08e2c",
+  "slug": "건강보험심사평가원-병원-정보-서비스",
+  "name": "건강보험심사평가원 병원 정보 서비스",
+  "rank": 117,
+  "score": 2.7958,
+  "previous_rank": 104
+ },
+ {
+  "id": "5366d083-1a79-4839-8caf-eb67cedfee23",
+  "slug": "조이척추신경과",
+  "name": "조이척추신경과",
+  "rank": 118,
+  "score": 2.7958,
+  "previous_rank": null
+ },
+ {
+  "id": "74155d46-6d8a-4368-af30-f3cfab3757b2",
+  "slug": "휴병원",
+  "name": "휴병원",
+  "rank": 119,
+  "score": 2.7958,
+  "previous_rank": 106
+ },
+ {
+  "id": "e68cdfdf-3e1b-4f72-8b8c-4e9457c4ddd6",
+  "slug": "마디온정형외과",
+  "name": "마디온정형외과",
+  "rank": 120,
+  "score": 2.7958,
+  "previous_rank": 107
+ },
+ {
+  "id": "f90fb7f0-bf39-4254-9546-9cb0cf37c01c",
+  "slug": "서울바른병원",
+  "name": "서울바른병원",
+  "rank": 121,
+  "score": 2.708,
+  "previous_rank": 111
+ },
+ {
+  "id": "02f4bb36-15c2-4f88-8fa2-e74bd4c0eb35",
+  "slug": "강남더드림병원",
+  "name": "강남더드림병원",
+  "rank": 122,
+  "score": 2.6713,
+  "previous_rank": null
+ },
+ {
+  "id": "3179e4ca-0225-4610-a32e-8c21bce4ade8",
+  "slug": "참조은병원-경기-광주",
+  "name": "참조은병원 (경기 광주)",
+  "rank": 123,
+  "score": 2.6713,
+  "previous_rank": null
+ },
+ {
+  "id": "772cc6bb-6188-4d55-8fa9-ac76f19a8800",
+  "slug": "대한신경외과학회",
+  "name": "대한신경외과학회",
+  "rank": 124,
+  "score": 2.6713,
+  "previous_rank": null
+ },
+ {
+  "id": "07810f6b-3600-4137-b482-257bbbf4da1a",
+  "slug": "강서힘찬병원",
+  "name": "강서힘찬병원",
+  "rank": 125,
+  "score": 2.5744,
+  "previous_rank": null
+ },
+ {
+  "id": "927e535f-a9d9-445c-921c-b07bae8c6fb4",
+  "slug": "대한정형외과학회",
+  "name": "대한정형외과학회",
+  "rank": 126,
+  "score": 2.5744,
+  "previous_rank": null
+ },
+ {
+  "id": "a899b0b0-9e44-4ccb-a262-2310a30e9c43",
+  "slug": "건강보험심사평가원",
+  "name": "건강보험심사평가원",
+  "rank": 127,
+  "score": 2.4959,
+  "previous_rank": null
+ },
+ {
+  "id": "b66b6535-1834-46dc-b713-e2c6b4d2a7e3",
+  "slug": "연세위너스재활의학과의원",
+  "name": "연세위너스재활의학과의원",
+  "rank": 128,
+  "score": 2.4959,
+  "previous_rank": 117
+ },
+ {
+  "id": "553133ef-4c81-460b-a245-ac3e7fac456c",
+  "slug": "화인마취통증의학과의원-강남",
+  "name": "화인마취통증의학과의원 강남",
+  "rank": 129,
+  "score": 2.4787,
+  "previous_rank": 167
+ },
+ {
+  "id": "999b9569-2274-4dcd-9b17-9b3eb1d141de",
+  "slug": "부산힘찬병원",
+  "name": "부산힘찬병원",
+  "rank": 130,
+  "score": 2.4787,
+  "previous_rank": 120
+ },
+ {
+  "id": "bc61bc2e-c71a-4353-b410-02352911474f",
+  "slug": "더열린병원",
+  "name": "더열린병원",
+  "rank": 131,
+  "score": 2.4757,
+  "previous_rank": 78
+ },
+ {
+  "id": "3bd147bf-83a7-4469-8bf8-c8088bed2751",
+  "slug": "부산센트럴병원",
+  "name": "부산센트럴병원",
+  "rank": 132,
+  "score": 2.4476,
+  "previous_rank": 56
+ },
+ {
+  "id": "f9d5f87b-2df0-40fc-929f-7a4db7e1d475",
+  "slug": "전주병원",
+  "name": "전주병원",
+  "rank": 133,
+  "score": 2.4389,
+  "previous_rank": 86
+ },
+ {
+  "id": "a1b8eed1-50c0-4308-aa1d-2d9349da54c7",
+  "slug": "부평세림병원",
+  "name": "부평세림병원",
+  "rank": 134,
+  "score": 2.4306,
+  "previous_rank": null
+ },
+ {
+  "id": "4d1abb63-c53f-4a71-85a9-cd5e8c8973e2",
+  "slug": "연세본사랑병원-부천",
+  "name": "연세본사랑병원 부천",
+  "rank": 135,
+  "score": 2.3966,
+  "previous_rank": 121
+ },
+ {
+  "id": "33807dc5-0bd6-49af-80d9-23b54724eaae",
+  "slug": "서울나우병원-분당본원",
+  "name": "서울나우병원 분당본원",
+  "rank": 136,
+  "score": 2.375,
+  "previous_rank": null
+ },
+ {
+  "id": "e02ccffd-1ae8-43df-a3b9-248479718719",
+  "slug": "서울제일마취통증의학과의원",
+  "name": "서울제일마취통증의학과의원",
+  "rank": 137,
+  "score": 2.3019,
+  "previous_rank": 94
+ },
+ {
+  "id": "73230f80-51f1-40bc-948f-e728e3b22d99",
+  "slug": "굿본정형외과-재활의학과의원-을지로",
+  "name": "굿본정형외과 재활의학과의원 을지로",
+  "rank": 138,
+  "score": 2.2993,
+  "previous_rank": 177
+ },
+ {
+  "id": "018be578-4f14-4598-adf9-8aab02f80cb9",
+  "slug": "인천사랑병원",
+  "name": "인천사랑병원",
+  "rank": 139,
+  "score": 2.2862,
+  "previous_rank": 144
+ },
+ {
+  "id": "e9269772-494f-4489-8b26-aefb1f3808d8",
+  "slug": "강남척병원",
+  "name": "강남척병원",
+  "rank": 140,
+  "score": 2.1679,
+  "previous_rank": null
+ },
+ {
+  "id": "71554c07-4192-406d-9f12-c8b6af0b98fd",
+  "slug": "신세계신경외과의원",
+  "name": "신세계신경외과의원",
+  "rank": 141,
+  "score": 2.1074,
+  "previous_rank": 88
+ },
+ {
+  "id": "896cbd33-598b-43ae-ab4b-3910620490ba",
+  "slug": "대구-보강병원",
+  "name": "대구 보강병원",
+  "rank": 142,
+  "score": 2.1018,
+  "previous_rank": 72
+ },
+ {
+  "id": "2f585c0e-9769-480b-a26f-c7f6b1f80a09",
+  "slug": "보광병원",
+  "name": "보광병원",
+  "rank": 143,
+  "score": 2.0468,
+  "previous_rank": 73
+ },
+ {
+  "id": "30155815-89c3-415b-ad27-b23e76725d4b",
+  "slug": "9988병원",
+  "name": "9988병원",
+  "rank": 144,
+  "score": 2,
+  "previous_rank": 130
+ },
+ {
+  "id": "6755b027-7bfa-4b7a-9d8e-65350fae98ce",
+  "slug": "조선대학교병원",
+  "name": "조선대학교병원",
+  "rank": 145,
+  "score": 2,
+  "previous_rank": 132
+ },
+ {
+  "id": "6f36c919-47d0-4744-924a-712b79062b3d",
+  "slug": "여의도기통찬의원",
+  "name": "여의도기통찬의원",
+  "rank": 146,
+  "score": 2,
+  "previous_rank": 133
+ },
+ {
+  "id": "bda871a5-9682-4cb2-bb48-cb7feff93065",
+  "slug": "서울그린정형외과",
+  "name": "서울그린정형외과",
+  "rank": 147,
+  "score": 2,
+  "previous_rank": null
+ },
+ {
+  "id": "fcfeffba-9084-4e5b-b421-ec83666107e2",
+  "slug": "반포스탠다-정형외과의원",
+  "name": "반포스탠다 정형외과의원",
+  "rank": 148,
+  "score": 2,
+  "previous_rank": 134
+ },
+ {
+  "id": "3ce697b9-a86c-4a9e-96d3-d29b6011d872",
+  "slug": "한림대-강남성심병원",
+  "name": "한림대 강남성심병원",
+  "rank": 149,
+  "score": 1.7294,
+  "previous_rank": 135
+ },
+ {
+  "id": "a21bab83-8379-43aa-9956-f559822759d6",
+  "slug": "강북연세병원",
+  "name": "강북연세병원",
+  "rank": 150,
+  "score": 1.7294,
+  "previous_rank": null
+ },
+ {
+  "id": "1e1af63e-616b-4ab3-92ae-62cdbfa011d8",
+  "slug": "한림대동탄병원",
+  "name": "한림대동탄병원",
+  "rank": 151,
+  "score": 1.5372,
+  "previous_rank": null
+ },
+ {
+  "id": "75faa512-c346-40b8-a269-93d29628bba9",
+  "slug": "연세dmc재활의학과의원",
+  "name": "연세DMC재활의학과의원",
+  "rank": 152,
+  "score": 1.5372,
+  "previous_rank": 109
+ },
+ {
+  "id": "aae7ce1d-08c8-453a-a90c-d872958d6b5b",
+  "slug": "강동가톨릭정형외과의원",
+  "name": "강동가톨릭정형외과의원",
+  "rank": 153,
+  "score": 1.5372,
+  "previous_rank": null
+ },
+ {
+  "id": "5dc5d5f7-616d-4a6c-ada5-8388cf84c96c",
+  "slug": "현명신경외과의원",
+  "name": "현명신경외과의원",
+  "rank": 154,
+  "score": 1.5232,
+  "previous_rank": 138
+ },
+ {
+  "id": "0e95a49c-3f55-48b7-bbfd-2105dd6a2707",
+  "slug": "검단탑병원",
+  "name": "검단탑병원",
+  "rank": 155,
+  "score": 1.4044,
+  "previous_rank": null
+ },
+ {
+  "id": "342b8918-ea2b-4d0a-b4b5-a57b202e84da",
+  "slug": "아주대학교병원",
+  "name": "아주대학교병원",
+  "rank": 156,
+  "score": 1.4044,
+  "previous_rank": 139
+ },
+ {
+  "id": "7619533d-1622-41a2-b17b-5826f2027236",
+  "slug": "연세바로척병원",
+  "name": "연세바로척병원",
+  "rank": 157,
+  "score": 1.4044,
+  "previous_rank": 110
+ },
+ {
+  "id": "bade5adb-c8eb-4846-8207-fa3832905134",
+  "slug": "첨단우리병원",
+  "name": "첨단우리병원",
+  "rank": 158,
+  "score": 1.4044,
+  "previous_rank": 140
+ },
+ {
+  "id": "83e08e7a-65ea-4d8d-8636-28b270034e8e",
+  "slug": "동아병원",
+  "name": "동아병원",
+  "rank": 159,
+  "score": 1.354,
+  "previous_rank": 102
+ },
+ {
+  "id": "97f36614-b798-4f47-b137-aacd214c6b7a",
+  "slug": "경희궁삼성마취통증의학과의원",
+  "name": "경희궁삼성마취통증의학과의원",
+  "rank": 160,
+  "score": 1.354,
+  "previous_rank": 119
+ },
+ {
+  "id": "a409b818-a7f0-4001-aeb8-35949bcd03b5",
+  "slug": "부산-좋은삼선병원",
+  "name": "부산 좋은삼선병원",
+  "rank": 161,
+  "score": 1.354,
+  "previous_rank": 142
+ },
+ {
+  "id": "9638ff05-91bd-41e7-b677-86be1bae3ed3",
+  "slug": "척탑병원",
+  "name": "척탑병원",
+  "rank": 162,
+  "score": 1.3243,
+  "previous_rank": 81
+ },
+ {
+  "id": "44cb9605-2b9a-4fa0-afb7-0e4feda57c9b",
+  "slug": "src재활병원",
+  "name": "SRC재활병원",
+  "rank": 163,
+  "score": 1.2654,
+  "previous_rank": 145
+ },
+ {
+  "id": "601fef6c-d743-416b-b756-faa4cd4fad2b",
+  "slug": "더프라우병원",
+  "name": "더프라우병원",
+  "rank": 164,
+  "score": 1.2654,
+  "previous_rank": 147
+ },
+ {
+  "id": "670be1b2-a6f0-4142-8afd-894098e54aae",
+  "slug": "나누리수원병원",
+  "name": "나누리수원병원",
+  "rank": 165,
+  "score": 1.2654,
+  "previous_rank": 148
+ },
+ {
+  "id": "24347d6c-0189-4bfe-b4fa-ea27283ce67f",
+  "slug": "한가람-마취통증의학과-의원",
+  "name": "한가람 마취통증의학과 의원",
+  "rank": 166,
+  "score": 1.2484,
+  "previous_rank": 115
+ },
+ {
+  "id": "4cd7bc5a-2344-4ba9-b246-8c1f956dc6d7",
+  "slug": "기분좋은한방병원-서울-동작구",
+  "name": "기분좋은한방병원 (서울 동작구)",
+  "rank": 167,
+  "score": 1.2484,
+  "previous_rank": 150
+ },
+ {
+  "id": "b4ac07dd-93fd-46db-9f46-1b9b5a81b50b",
+  "slug": "올센병원",
+  "name": "올센병원",
+  "rank": 168,
+  "score": 1.2484,
+  "previous_rank": 152
+ },
+ {
+  "id": "c9d75ed4-3af3-402c-8a86-4a83d6abf766",
+  "slug": "서울삼성정형외과의원-고양시",
+  "name": "서울삼성정형외과의원 (고양시)",
+  "rank": 169,
+  "score": 1.2484,
+  "previous_rank": 154
+ },
+ {
+  "id": "cd407199-8b3e-4e40-94c9-c8dd34e4c727",
+  "slug": "압구정노트정형외과",
+  "name": "압구정노트정형외과",
+  "rank": 170,
+  "score": 1.2484,
+  "previous_rank": 155
+ },
+ {
+  "id": "a55e7751-9358-4b65-aeb7-f866cb1d13ab",
+  "slug": "서울본재활의학과의원",
+  "name": "서울본재활의학과의원",
+  "rank": 171,
+  "score": 1.2194,
+  "previous_rank": 156
+ },
+ {
+  "id": "74dcdc88-47a4-4c18-bd63-4b7e226ee7f4",
+  "slug": "하와유재활의학과의원",
+  "name": "하와유재활의학과의원",
+  "rank": 172,
+  "score": 1.1823,
+  "previous_rank": 158
+ },
+ {
+  "id": "33b94229-f0cc-4f39-8ee1-4c9444dbddad",
+  "slug": "공덕마디탄탄의원-마포공덕본점",
+  "name": "공덕마디탄탄의원 마포공덕본점",
+  "rank": 173,
+  "score": 1.1772,
+  "previous_rank": 160
+ },
+ {
+  "id": "4515006d-9ff1-4caf-923b-0ec1ceb50a90",
+  "slug": "인천힘찬종합병원",
+  "name": "인천힘찬종합병원",
+  "rank": 174,
+  "score": 1.1772,
+  "previous_rank": 161
+ },
+ {
+  "id": "48a69258-ec25-4ec4-9d61-afe7a29dcc1b",
+  "slug": "강남수재활의학과의원",
+  "name": "강남수재활의학과의원",
+  "rank": 175,
+  "score": 1.1772,
+  "previous_rank": 162
+ },
+ {
+  "id": "a2181020-76f9-4393-a5d1-77e608a50229",
+  "slug": "장일성정형외과의원",
+  "name": "장일성정형외과의원",
+  "rank": 176,
+  "score": 1.1772,
+  "previous_rank": 165
+ },
+ {
+  "id": "01c142d1-8f85-4d05-b8e7-0de13e7b9545",
+  "slug": "부평힘찬병원",
+  "name": "부평힘찬병원",
+  "rank": 177,
+  "score": 1.125,
+  "previous_rank": null
+ },
+ {
+  "id": "8a6a9bc9-e5ab-4da5-a95e-157bcd38c0d8",
+  "slug": "더웰스의원",
+  "name": "더웰스의원",
+  "rank": 178,
+  "score": 1.125,
+  "previous_rank": 166
+ },
+ {
+  "id": "c80fe8db-46d2-49c0-9203-4c32afec529d",
+  "slug": "반듯한정형외과의원-수원점",
+  "name": "반듯한정형외과의원 수원점",
+  "rank": 179,
+  "score": 1.1248,
+  "previous_rank": 169
+ },
+ {
+  "id": "07175a33-d831-4095-9f53-8c8835af73c2",
+  "slug": "연세힐재활의학과-잠실본점",
+  "name": "연세힐재활의학과 잠실본점",
+  "rank": 180,
+  "score": 1.1022,
+  "previous_rank": 170
+ },
+ {
+  "id": "0882288e-bd7d-47ab-ba2a-597e93f4cce4",
+  "slug": "화인마취통증의학과의원-신길동",
+  "name": "화인마취통증의학과의원 신길동",
+  "rank": 181,
+  "score": 1.084,
+  "previous_rank": 171
+ },
+ {
+  "id": "4b6cda8a-17d8-4709-9d7a-03c7bef0afdb",
+  "slug": "부산대병원",
+  "name": "부산대병원",
+  "rank": 182,
+  "score": 1.084,
+  "previous_rank": null
+ },
+ {
+  "id": "cd909623-0c1a-4492-8b26-0b0b73c62390",
+  "slug": "연세센트럴재활의학과의원-을지로",
+  "name": "연세센트럴재활의학과의원 을지로",
+  "rank": 183,
+  "score": 1.084,
+  "previous_rank": 173
+ },
+ {
+  "id": "fdb2dce8-99bf-464f-a2ca-0a89230e1eed",
+  "slug": "자인신경외과",
+  "name": "자인신경외과",
+  "rank": 184,
+  "score": 1.084,
+  "previous_rank": 128
+ },
+ {
+  "id": "27ebe43a-be93-4053-9e59-a8213e22a2ba",
+  "slug": "서울올림정형외과의원",
+  "name": "서울올림정형외과의원",
+  "rank": 185,
+  "score": 1.0822,
+  "previous_rank": 174
+ },
+ {
+  "id": "1e2dfc57-7f07-4ecc-abb4-76d7315fb782",
+  "slug": "마디마디신경외과의원",
+  "name": "마디마디신경외과의원",
+  "rank": 186,
+  "score": 1.0644,
+  "previous_rank": 175
+ },
+ {
+  "id": "0380a21c-287e-49c3-a0f4-9d20a2d364b0",
+  "slug": "연세공감마취통증의학과의원-구로디지털점",
+  "name": "연세공감마취통증의학과의원 구로디지털점",
+  "rank": 187,
+  "score": 1.0509,
+  "previous_rank": 176
+ },
+ {
+  "id": "0c55a744-a840-4064-b3a2-6f66d9a7e0d9",
+  "slug": "하늘병원",
+  "name": "하늘병원",
+  "rank": 188,
+  "score": 1.0509,
+  "previous_rank": 123
+ },
+ {
+  "id": "df9ad3d0-4980-4b44-9dda-c22b9909250b",
+  "slug": "전남대병원",
+  "name": "전남대병원",
+  "rank": 189,
+  "score": 1.0509,
+  "previous_rank": null
+ },
+ {
+  "id": "f5c0595b-bf4d-4b5a-8f5e-9e13c02e6ddd",
+  "slug": "튼튼병원",
+  "name": "튼튼병원",
+  "rank": 190,
+  "score": 1.0509,
+  "previous_rank": 180
+ },
+ {
+  "id": "b9804445-fe0e-40e5-9a2f-12d152d67b35",
+  "slug": "양산마디척마취통증의학과의원",
+  "name": "양산마디척마취통증의학과의원",
+  "rank": 191,
+  "score": 1.0484,
+  "previous_rank": 181
+ },
+ {
+  "id": "3b16d5bf-3927-4214-abf2-5ad18b9fa2d8",
+  "slug": "배곧정형외과의원",
+  "name": "배곧정형외과의원",
+  "rank": 192,
+  "score": 1.0234,
+  "previous_rank": 95
+ },
+ {
+  "id": "3fe73c8b-f840-4431-8a36-6a9121b1c1ae",
+  "slug": "서울본재활의학과의원-서대문점",
+  "name": "서울본재활의학과의원 서대문점",
+  "rank": 193,
+  "score": 1.0234,
+  "previous_rank": 182
+ },
+ {
+  "id": "5474162c-be6f-4cb9-a905-1e643608ea3f",
+  "slug": "서울퍼펙트정형외과",
+  "name": "서울퍼펙트정형외과",
+  "rank": 194,
+  "score": 1.0234,
+  "previous_rank": 183
+ },
+ {
+  "id": "a4379384-bd42-45bb-a36c-6e42c11f2be1",
+  "slug": "우리본정형외과의원",
+  "name": "우리본정형외과의원",
+  "rank": 195,
+  "score": 1.0234,
+  "previous_rank": 186
+ },
+ {
+  "id": "04b0e080-e447-4dd5-abc5-f622a1d7a8e0",
+  "slug": "스마일마취통증의학과의원",
+  "name": "스마일마취통증의학과의원",
+  "rank": 196,
+  "score": 1,
+  "previous_rank": 188
+ },
+ {
+  "id": "07e91d2b-5d20-4a6d-b75e-9b8a464103e3",
+  "slug": "공덕척정형외과재활의학과의원",
+  "name": "공덕척정형외과재활의학과의원",
+  "rank": 197,
+  "score": 1,
+  "previous_rank": 189
+ },
+ {
+  "id": "5d064898-c358-49e8-8e33-ed7af19322e6",
+  "slug": "서울세계로병원",
+  "name": "서울세계로병원",
+  "rank": 198,
+  "score": 1,
+  "previous_rank": 190
+ },
+ {
+  "id": "6c27d977-5fd9-4c2a-8bd8-d494748d279a",
+  "slug": "부산-거인병원",
+  "name": "부산 거인병원",
+  "rank": 199,
+  "score": 0.9191,
+  "previous_rank": 195
+ },
+ {
+  "id": "26cf6688-659e-4cf5-ac06-077eef1da29e",
+  "slug": "부산-큰힘병원",
+  "name": "부산 큰힘병원",
+  "rank": 200,
+  "score": 0.8967,
+  "previous_rank": 196
+ }
+]

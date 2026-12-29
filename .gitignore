@@ -1,0 +1,25 @@
+# dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# local env & secrets — NEVER commit an API key
+.env
+.env.*
+.env*
+*.local
+
+# raw API response dumps — local only (sensitive / not needed for the static site)
+raw/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# logs & scratch
+*.log
+scratch/

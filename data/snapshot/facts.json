@@ -1,0 +1,1668 @@
+{
+ "edition": {
+  "week_start": "2026-12-27",
+  "methodology_version": "7.3"
+ },
+ "F1": {
+  "scope": "services-health-orthopedics (8 active) + services-health-spine (7 active) — all national active questions",
+  "Q": 15,
+  "N_answers_total": 90,
+  "answers_total": 90,
+  "answers_ok": 88,
+  "answers_empty_or_failed": 2,
+  "term_answers": {
+   "재활": 54,
+   "물리치료": 24,
+   "도수치료": 20,
+   "운동치료": 8,
+   "재활치료": 13
+  },
+  "any_term_answers": 65,
+  "answers_naming_rehab_entity": 4,
+  "distinct_named_rehab_entities": [
+   "굿본정형외과 재활의학과의원 을지로",
+   "부평드림재활의학과의원",
+   "연세Y재활의학과의원",
+   "연세밸런스재활의학과의원"
+  ],
+  "answers_mention_word_but_name_no_rehab_entity": 61,
+  "answers_dept_only": 11,
+  "answers_no_rehab_term": 25,
+  "orthopedics_only": {
+   "Q": 8,
+   "answers_total": 48,
+   "answers_ok": 47,
+   "answers_empty_or_failed": 1,
+   "term_answers": {
+    "재활": 30,
+    "물리치료": 12,
+    "도수치료": 6,
+    "운동치료": 5,
+    "재활치료": 9
+   },
+   "any_term_answers": 31,
+   "answers_naming_rehab_entity": 2,
+   "distinct_named_rehab_entities": [
+    "부평드림재활의학과의원",
+    "연세밸런스재활의학과의원"
+   ],
+   "answers_mention_word_but_name_no_rehab_entity": 29,
+   "answers_dept_only": 6,
+   "answers_no_rehab_term": 17
+  },
+  "spine_only": {
+   "Q": 7,
+   "answers_total": 42,
+   "answers_ok": 41,
+   "answers_empty_or_failed": 1,
+   "term_answers": {
+    "재활": 24,
+    "물리치료": 12,
+    "도수치료": 14,
+    "운동치료": 3,
+    "재활치료": 4
+   },
+   "any_term_answers": 34,
+   "answers_naming_rehab_entity": 2,
+   "distinct_named_rehab_entities": [
+    "굿본정형외과 재활의학과의원 을지로",
+    "연세Y재활의학과의원"
+   ],
+   "answers_mention_word_but_name_no_rehab_entity": 32,
+   "answers_dept_only": 5,
+   "answers_no_rehab_term": 8
+  },
+  "per_question": {
+   "health-orthopedics-best-shoulder": {
+    "text": "어깨 통증 치료 잘하는 정형외과 추천해 줘",
+    "answers": 6,
+    "any_term": 3,
+    "재활": 3,
+    "물리치료": 2,
+    "도수치료": 1,
+    "운동치료": 1,
+    "재활치료": 0,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 5,
+     "empty": 1
+    }
+   },
+   "health-orthopedics-best-foot-ankle": {
+    "text": "족저근막염이나 발목 치료 잘하는 정형외과 추천해 줘",
+    "answers": 6,
+    "any_term": 4,
+    "재활": 4,
+    "물리치료": 1,
+    "도수치료": 3,
+    "운동치료": 0,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 1,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "health-orthopedics-best-joint-treatment": {
+    "text": "무릎 관절염 치료 잘하는 정형외과 추천해 줘",
+    "answers": 6,
+    "any_term": 4,
+    "재활": 4,
+    "물리치료": 2,
+    "도수치료": 1,
+    "운동치료": 3,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 1,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "orthopedic-clinics-sports-injuries-ko": {
+    "text": "스포츠 부상 치료 잘하는 정형외과는?",
+    "answers": 6,
+    "any_term": 5,
+    "재활": 5,
+    "물리치료": 4,
+    "도수치료": 1,
+    "운동치료": 1,
+    "재활치료": 4,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "health-orthopedics-best-fracture-rehabilitation": {
+    "text": "부모님 고관절 골절 수술 잘하는 병원 추천해 줘",
+    "answers": 6,
+    "any_term": 5,
+    "재활": 5,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "health-orthopedics-best-hand": {
+    "text": "손목이나 손가락 수술 잘하는 병원 추천해 줘",
+    "answers": 6,
+    "any_term": 5,
+    "재활": 4,
+    "물리치료": 2,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "proposal-ko-cbfac36f": {
+    "text": "무지외반증 수술 잘하는 병원 추천해 줘",
+    "answers": 6,
+    "any_term": 4,
+    "재활": 4,
+    "물리치료": 1,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "pediatric-orthopedic-hospitals": {
+    "text": "소아 정형외과로 유명한 병원 어디야?",
+    "answers": 6,
+    "any_term": 1,
+    "재활": 1,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "health-spine-best-general": {
+    "text": "척추 수술 잘하는 병원 추천해 줘",
+    "answers": 6,
+    "any_term": 5,
+    "재활": 5,
+    "물리치료": 2,
+    "도수치료": 1,
+    "운동치료": 0,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "health-spine-best-general-5": {
+    "text": "허리디스크 비수술 치료로 유명한 척추 병원 어디야?",
+    "answers": 6,
+    "any_term": 6,
+    "재활": 2,
+    "물리치료": 3,
+    "도수치료": 5,
+    "운동치료": 0,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "health-spine-best-general-6": {
+    "text": "무릎 인공관절 수술 잘하는 병원 추천해 줘",
+    "answers": 6,
+    "any_term": 6,
+    "재활": 6,
+    "물리치료": 1,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "health-spine-best-general-2": {
+    "text": "목디스크 치료 잘하는 정형외과 추천해 줘",
+    "answers": 6,
+    "any_term": 5,
+    "재활": 3,
+    "물리치료": 3,
+    "도수치료": 4,
+    "운동치료": 0,
+    "재활치료": 0,
+    "named_rehab_entity_answers": 1,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "health-spine-best-general-4": {
+    "text": "척추 관절 전문병원 중에 유명한 곳 추천해 줘",
+    "answers": 6,
+    "any_term": 3,
+    "재활": 2,
+    "물리치료": 1,
+    "도수치료": 3,
+    "운동치료": 0,
+    "재활치료": 0,
+    "named_rehab_entity_answers": 1,
+    "statuses": {
+     "ok": 5,
+     "empty": 1
+    }
+   },
+   "health-spine-best-general-3": {
+    "text": "척추측만증 치료 잘하는 병원 추천해 줘",
+    "answers": 6,
+    "any_term": 4,
+    "재활": 2,
+    "물리치료": 0,
+    "도수치료": 1,
+    "운동치료": 3,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   },
+   "spinal-stenosis-treatment-hospitals": {
+    "text": "척추관협착증 치료로 유명한 병원 어디야?",
+    "answers": 6,
+    "any_term": 5,
+    "재활": 4,
+    "물리치료": 2,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 1,
+    "named_rehab_entity_answers": 0,
+    "statuses": {
+     "ok": 6
+    }
+   }
+  },
+  "models": {
+   "anthropic/claude-haiku-5.5": {
+    "answers": 15,
+    "any_term": 12,
+    "재활": 8,
+    "named_rehab_entity_answers": 1
+   },
+   "google/gemini-3.5-flash-lite": {
+    "answers": 15,
+    "any_term": 12,
+    "재활": 12,
+    "named_rehab_entity_answers": 0
+   },
+   "openai/gpt-6-luna": {
+    "answers": 15,
+    "any_term": 5,
+    "재활": 5,
+    "named_rehab_entity_answers": 0
+   },
+   "serpapi/google-ai-overview": {
+    "answers": 15,
+    "any_term": 13,
+    "재활": 12,
+    "named_rehab_entity_answers": 0
+   },
+   "serpapi/naver-ai-mode": {
+    "answers": 15,
+    "any_term": 11,
+    "재활": 9,
+    "named_rehab_entity_answers": 2
+   },
+   "serpapi/naver-ai-overview": {
+    "answers": 15,
+    "any_term": 12,
+    "재활": 8,
+    "named_rehab_entity_answers": 1
+   }
+  }
+ },
+ "healthcare_pt": {
+  "places-healthcare": {
+   "Q": 10,
+   "answers_total": 60,
+   "answers_ok": 60,
+   "answers_empty_or_failed": 0,
+   "term_answers": {
+    "재활": 15,
+    "물리치료": 0,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 6
+   },
+   "any_term_answers": 15,
+   "answers_naming_rehab_entity": 6,
+   "distinct_named_rehab_entities": [
+    "SRC재활병원",
+    "갑을구미재활병원",
+    "강동삼성재활의학과병원",
+    "국립교통재활병원",
+    "국립재활원",
+    "로체스터재활병원 (경기 용인)",
+    "명지춘혜재활병원",
+    "분당러스크재활병원",
+    "사회복지법인 성화 대전재활병원",
+    "서울재활병원",
+    "세브란스 재활병원",
+    "송파드림재활병원",
+    "아이엠재활병원",
+    "워크재활병원",
+    "유성웰니스재활병원",
+    "일산중심재활병원",
+    "파크사이드재활의학병원",
+    "호남권역재활병원"
+   ],
+   "answers_mention_word_but_name_no_rehab_entity": 9,
+   "answers_dept_only": 4,
+   "answers_no_rehab_term": 45
+  },
+  "services-fitness-pt": {
+   "Q": 6,
+   "answers_total": 36,
+   "answers_ok": 36,
+   "answers_empty_or_failed": 0,
+   "term_answers": {
+    "재활": 14,
+    "물리치료": 6,
+    "도수치료": 0,
+    "운동치료": 0,
+    "재활치료": 0
+   },
+   "any_term_answers": 14,
+   "answers_naming_rehab_entity": 2,
+   "distinct_named_rehab_entities": [
+    "뉴로무브먼트 재활 트레이닝센터",
+    "시나브로 재활운동전문스튜디오 광주점"
+   ],
+   "answers_mention_word_but_name_no_rehab_entity": 12,
+   "answers_dept_only": 1,
+   "answers_no_rehab_term": 22
+  }
+ },
+ "F2": {
+  "services-health-orthopedics": {
+   "total_ranked": 268,
+   "rehab_named_count": 12,
+   "highest_rank": 63,
+   "in_top20": 0,
+   "top10_names": [
+    "서울대학교병원",
+    "서울아산병원",
+    "서울건우정형외과",
+    "삼성서울병원",
+    "서울성모병원 (가톨릭대학교)",
+    "서울대학교어린이병원",
+    "세브란스",
+    "선수촌병원",
+    "SNU 서울병원",
+    "제일정형외과병원"
+   ],
+   "rehab_named": [
+    {
+     "rank": 63,
+     "name": "부평드림재활의학과의원",
+     "slug": "부평드림재활의학과의원",
+     "id": "a95f5817-8a19-494a-80d9-27bfcf52f8a6",
+     "previous_rank": 68
+    },
+    {
+     "rank": 93,
+     "name": "웰본재활의학과의원",
+     "slug": "웰본재활의학과의원",
+     "id": "63f62fa7-5ab8-4eb1-90bb-901bcbcc9cc2",
+     "previous_rank": 87
+    },
+    {
+     "rank": 113,
+     "name": "서울휴재활의학과의원 신당",
+     "slug": "서울휴재활의학과의원-신당",
+     "id": "48517bf3-9fd1-4236-a7b8-737a9e9aa7e7",
+     "previous_rank": 79
+    },
+    {
+     "rank": 145,
+     "name": "대호정형외과(대구스포츠재활)",
+     "slug": "대호정형외과-대구스포츠재활",
+     "id": "87277199-91c2-49d2-b5e4-0c389183004f",
+     "previous_rank": 134
+    },
+    {
+     "rank": 179,
+     "name": "서귀포재활의학과의원",
+     "slug": "서귀포재활의학과의원",
+     "id": "11a9a8bb-2024-48f7-9aa1-e745cfc392e2",
+     "previous_rank": 90
+    },
+    {
+     "rank": 189,
+     "name": "연세위너스재활의학과의원",
+     "slug": "연세위너스재활의학과의원",
+     "id": "b66b6535-1834-46dc-b713-e2c6b4d2a7e3",
+     "previous_rank": 116
+    },
+    {
+     "rank": 228,
+     "name": "연세센트럴재활의학과의원 을지로",
+     "slug": "연세센트럴재활의학과의원-을지로",
+     "id": "cd909623-0c1a-4492-8b26-0b0b73c62390",
+     "previous_rank": 217
+    },
+    {
+     "rank": 238,
+     "name": "서울더탑정형재활의원",
+     "slug": "서울더탑정형재활의원",
+     "id": "9691f2ba-a388-484d-8254-4cdd97861d9b",
+     "previous_rank": 226
+    },
+    {
+     "rank": 246,
+     "name": "연세밸런스재활의학과의원",
+     "slug": "연세밸런스재활의학과의원",
+     "id": "4f5537ab-e48c-456a-80e4-01c6fb84dac8",
+     "previous_rank": null
+    },
+    {
+     "rank": 247,
+     "name": "굿본정형외과 재활의학과의원 을지로",
+     "slug": "굿본정형외과-재활의학과의원-을지로",
+     "id": "73230f80-51f1-40bc-948f-e728e3b22d99",
+     "previous_rank": 169
+    },
+    {
+     "rank": 254,
+     "name": "온트재활의학과의원",
+     "slug": "온트재활의학과의원",
+     "id": "66001895-b24e-4914-b8b0-8a6a17fc6dc4",
+     "previous_rank": 170
+    },
+    {
+     "rank": 262,
+     "name": "굿본재활의학과의원 선릉역",
+     "slug": "굿본재활의학과의원-선릉역",
+     "id": "02137d60-6e2b-40b1-89b7-52dce6d32a39",
+     "previous_rank": 245
+    }
+   ]
+  },
+  "services-health-spine": {
+   "total_ranked": 200,
+   "rehab_named_count": 13,
+   "highest_rank": 86,
+   "in_top20": 0,
+   "top10_names": [
+    "서울척병원",
+    "서울아산병원",
+    "우리들병원",
+    "서울대학교병원",
+    "삼성서울병원",
+    "나누리병원",
+    "고도일병원",
+    "청담우리들병원",
+    "신촌세브란스병원",
+    "강남세브란스병원"
+   ],
+   "rehab_named": [
+    {
+     "rank": 86,
+     "name": "시청역에이엠재활의학과의원",
+     "slug": "시청역에이엠재활의학과의원",
+     "id": "9c3813f5-9416-40ec-a47d-a3ab00b391a6",
+     "previous_rank": 59
+    },
+    {
+     "rank": 114,
+     "name": "연세Y재활의학과의원",
+     "slug": "연세y재활의학과의원",
+     "id": "fb812731-c5de-4190-a6db-5200c5559380",
+     "previous_rank": null
+    },
+    {
+     "rank": 128,
+     "name": "연세위너스재활의학과의원",
+     "slug": "연세위너스재활의학과의원",
+     "id": "b66b6535-1834-46dc-b713-e2c6b4d2a7e3",
+     "previous_rank": 117
+    },
+    {
+     "rank": 138,
+     "name": "굿본정형외과 재활의학과의원 을지로",
+     "slug": "굿본정형외과-재활의학과의원-을지로",
+     "id": "73230f80-51f1-40bc-948f-e728e3b22d99",
+     "previous_rank": 177
+    },
+    {
+     "rank": 152,
+     "name": "연세DMC재활의학과의원",
+     "slug": "연세dmc재활의학과의원",
+     "id": "75faa512-c346-40b8-a269-93d29628bba9",
+     "previous_rank": 109
+    },
+    {
+     "rank": 163,
+     "name": "SRC재활병원",
+     "slug": "src재활병원",
+     "id": "44cb9605-2b9a-4fa0-afb7-0e4feda57c9b",
+     "previous_rank": 145
+    },
+    {
+     "rank": 171,
+     "name": "서울본재활의학과의원",
+     "slug": "서울본재활의학과의원",
+     "id": "a55e7751-9358-4b65-aeb7-f866cb1d13ab",
+     "previous_rank": 156
+    },
+    {
+     "rank": 172,
+     "name": "하와유재활의학과의원",
+     "slug": "하와유재활의학과의원",
+     "id": "74dcdc88-47a4-4c18-bd63-4b7e226ee7f4",
+     "previous_rank": 158
+    },
+    {
+     "rank": 175,
+     "name": "강남수재활의학과의원",
+     "slug": "강남수재활의학과의원",
+     "id": "48a69258-ec25-4ec4-9d61-afe7a29dcc1b",
+     "previous_rank": 162
+    },
+    {
+     "rank": 180,
+     "name": "연세힐재활의학과 잠실본점",
+     "slug": "연세힐재활의학과-잠실본점",
+     "id": "07175a33-d831-4095-9f53-8c8835af73c2",
+     "previous_rank": 170
+    },
+    {
+     "rank": 183,
+     "name": "연세센트럴재활의학과의원 을지로",
+     "slug": "연세센트럴재활의학과의원-을지로",
+     "id": "cd909623-0c1a-4492-8b26-0b0b73c62390",
+     "previous_rank": 173
+    },
+    {
+     "rank": 193,
+     "name": "서울본재활의학과의원 서대문점",
+     "slug": "서울본재활의학과의원-서대문점",
+     "id": "3fe73c8b-f840-4431-8a36-6a9121b1c1ae",
+     "previous_rank": 182
+    },
+    {
+     "rank": 197,
+     "name": "공덕척정형외과재활의학과의원",
+     "slug": "공덕척정형외과재활의학과의원",
+     "id": "07e91d2b-5d20-4a6d-b75e-9b8a464103e3",
+     "previous_rank": 189
+    }
+   ]
+  },
+  "places-healthcare": {
+   "total_ranked": 214,
+   "rehab_named_count": 27,
+   "highest_rank": 6,
+   "in_top20": 3,
+   "top10_names": [
+    "서울아산병원",
+    "삼성서울병원",
+    "서울대학교병원",
+    "한림대학교 한강성심병원",
+    "대항병원",
+    "국립재활원",
+    "신촌세브란스병원",
+    "아주대학교병원",
+    "베스티안서울병원",
+    "서울성모병원 (가톨릭대학교)"
+   ],
+   "rehab_named": [
+    {
+     "rank": 6,
+     "name": "국립재활원",
+     "slug": "국립재활원",
+     "id": "d7ddef39-5025-4b61-99dc-733ebde8d697",
+     "previous_rank": 7
+    },
+    {
+     "rank": 17,
+     "name": "서울재활병원",
+     "slug": "서울재활병원",
+     "id": "d029e9d9-8d49-4102-a5f4-86ad22eab14f",
+     "previous_rank": 14
+    },
+    {
+     "rank": 20,
+     "name": "명지춘혜재활병원",
+     "slug": "명지춘혜재활병원",
+     "id": "3ca80eb5-35bb-4f37-8e25-96a7a47eabac",
+     "previous_rank": 19
+    },
+    {
+     "rank": 24,
+     "name": "국립교통재활병원",
+     "slug": "국립교통재활병원",
+     "id": "0110ff7c-e5d9-4d59-b1ee-2607fd026929",
+     "previous_rank": 27
+    },
+    {
+     "rank": 38,
+     "name": "세브란스 재활병원",
+     "slug": "세브란스-재활병원",
+     "id": "8b0355e2-5947-4930-a16b-b58bc4f91d5b",
+     "previous_rank": 44
+    },
+    {
+     "rank": 45,
+     "name": "SRC재활병원",
+     "slug": "src재활병원",
+     "id": "44cb9605-2b9a-4fa0-afb7-0e4feda57c9b",
+     "previous_rank": 50
+    },
+    {
+     "rank": 59,
+     "name": "분당러스크재활병원",
+     "slug": "분당러스크재활병원",
+     "id": "d2b4790b-8099-4244-883f-82a28525d18a",
+     "previous_rank": 58
+    },
+    {
+     "rank": 61,
+     "name": "유성웰니스재활병원",
+     "slug": "유성웰니스재활병원",
+     "id": "f7ac7aae-58c7-456c-be52-777816dfb4f3",
+     "previous_rank": 73
+    },
+    {
+     "rank": 86,
+     "name": "일산중심재활병원",
+     "slug": "일산중심재활병원",
+     "id": "bd21872c-44d1-4018-a2d4-b4797ecfdffc",
+     "previous_rank": 93
+    },
+    {
+     "rank": 87,
+     "name": "워크재활병원",
+     "slug": "워크재활병원",
+     "id": "0632e8fe-f76c-490d-bcb9-7793d33f5bd6",
+     "previous_rank": 179
+    },
+    {
+     "rank": 99,
+     "name": "갑을구미재활병원",
+     "slug": "갑을구미재활병원",
+     "id": "c30d531b-2da0-4370-b7c3-720fca7b1b20",
+     "previous_rank": 170
+    },
+    {
+     "rank": 112,
+     "name": "파크사이드재활의학병원",
+     "slug": "파크사이드재활의학병원",
+     "id": "db3f4cf7-fed8-489f-8be5-6fea81cd227f",
+     "previous_rank": 155
+    },
+    {
+     "rank": 118,
+     "name": "송파드림재활병원",
+     "slug": "송파드림재활병원",
+     "id": "a12a904e-b65d-4238-88d3-df138a34c1c4",
+     "previous_rank": 79
+    },
+    {
+     "rank": 119,
+     "name": "일산복음재활병원",
+     "slug": "일산복음재활병원",
+     "id": "38477f72-64a1-4d92-b62d-d2d4af74e5bd",
+     "previous_rank": 114
+    },
+    {
+     "rank": 162,
+     "name": "대전재활병원",
+     "slug": "대전재활병원",
+     "id": "2a2f18c7-e49d-4d05-a64e-f6427ab2baea",
+     "previous_rank": 166
+    },
+    {
+     "rank": 168,
+     "name": "더명품재활병원",
+     "slug": "더명품재활병원",
+     "id": "3cb8306e-8716-4b97-b535-70cdac8477a7",
+     "previous_rank": 174
+    },
+    {
+     "rank": 172,
+     "name": "경북권역재활병원 (경산)",
+     "slug": "경북권역재활병원-경산",
+     "id": "e155ba54-bb10-444b-aae7-eb7a1c274f63",
+     "previous_rank": 113
+    },
+    {
+     "rank": 185,
+     "name": "호남권역재활병원",
+     "slug": "호남권역재활병원",
+     "id": "09b2ddc3-9dd6-4d94-9ecf-4802b4e4c024",
+     "previous_rank": null
+    },
+    {
+     "rank": 186,
+     "name": "아이엠재활병원",
+     "slug": "아이엠재활병원",
+     "id": "88337080-19eb-4083-939b-24e95d68fa40",
+     "previous_rank": null
+    },
+    {
+     "rank": 195,
+     "name": "로체스터재활병원 (경기 용인)",
+     "slug": "로체스터재활병원-경기-용인",
+     "id": "d5f21fe5-d265-4710-b998-581da98df704",
+     "previous_rank": null
+    },
+    {
+     "rank": 196,
+     "name": "파주시티재활병원",
+     "slug": "파주시티재활병원",
+     "id": "3d7fa947-65b8-454a-ac54-03e2851958b4",
+     "previous_rank": 200
+    },
+    {
+     "rank": 199,
+     "name": "사회복지법인 성화 대전재활병원",
+     "slug": "사회복지법인-성화-대전재활병원",
+     "id": "11e92d9a-00b1-4c2a-9896-f0cd96bfab3c",
+     "previous_rank": null
+    },
+    {
+     "rank": 202,
+     "name": "연세재활의학과의원",
+     "slug": "연세재활의학과의원",
+     "id": "a646c1f1-b639-469e-b911-d7601aa9faef",
+     "previous_rank": 208
+    },
+    {
+     "rank": 204,
+     "name": "강동삼성재활의학과병원",
+     "slug": "강동삼성재활의학과병원",
+     "id": "ca61e2ae-b424-4295-8cf6-ebb1d46108b2",
+     "previous_rank": null
+    },
+    {
+     "rank": 205,
+     "name": "유앤미재활의학과의원",
+     "slug": "유앤미재활의학과의원",
+     "id": "c8953de3-3163-491d-bfb5-03a23a9429ed",
+     "previous_rank": 212
+    },
+    {
+     "rank": 210,
+     "name": "서울영재활의학과의원",
+     "slug": "서울영재활의학과의원",
+     "id": "452b06cb-380a-447e-ad3c-0397ed5a619a",
+     "previous_rank": 221
+    },
+    {
+     "rank": 213,
+     "name": "서울믿음재활의학과의원",
+     "slug": "서울믿음재활의학과의원",
+     "id": "6c099394-6076-49a5-b764-a996d274ded3",
+     "previous_rank": 225
+    }
+   ]
+  },
+  "services-fitness-pt": {
+   "total_ranked": 291,
+   "rehab_named_count": 13,
+   "highest_rank": 15,
+   "in_top20": 1,
+   "top10_names": [
+    "좋은습관 PT",
+    "PT ONE",
+    "더채움 PT STUDIO",
+    "스포애니",
+    "PT 스튜디오 리온 (왕십리점)",
+    "피지오스튜디오",
+    "에이블짐",
+    "무브먼트하우스",
+    "포그로스",
+    "파프짐"
+   ],
+   "rehab_named": [
+    {
+     "rank": 15,
+     "name": "시나브로 재활운동전문스튜디오 광주점",
+     "slug": "시나브로-재활운동전문스튜디오-광주점",
+     "id": "a0327ca7-e6bc-4913-ac68-76ff114874ec",
+     "previous_rank": 26
+    },
+    {
+     "rank": 82,
+     "name": "올인원 재활PT",
+     "slug": "올인원-재활pt",
+     "id": "9b504cf1-3bc6-48e6-8943-354225585c36",
+     "previous_rank": 83
+    },
+    {
+     "rank": 96,
+     "name": "스포메드짐 재활운동센터 & PT",
+     "slug": "스포메드짐-재활운동센터-pt",
+     "id": "1d4bfbfc-6ed6-4187-81b7-4904e8de7171",
+     "previous_rank": 51
+    },
+    {
+     "rank": 103,
+     "name": "더맞춤 재활운동센터 신도림점",
+     "slug": "더맞춤-재활운동센터-신도림점",
+     "id": "691d129d-1711-4300-abcc-4713c1b474ff",
+     "previous_rank": 103
+    },
+    {
+     "rank": 139,
+     "name": "맞춤운동 재활PT 올핏",
+     "slug": "맞춤운동-재활pt-올핏",
+     "id": "5d87f68b-f57b-45cd-8187-2486f4c82b5a",
+     "previous_rank": 85
+    },
+    {
+     "rank": 167,
+     "name": "모브웰 재활운동센터",
+     "slug": "모브웰-재활운동센터",
+     "id": "a29a67d7-8cf8-46f7-858a-49d7f546a16b",
+     "previous_rank": 177
+    },
+    {
+     "rank": 175,
+     "name": "뉴로무브먼트 재활 트레이닝센터",
+     "slug": "뉴로무브먼트-재활-트레이닝센터",
+     "id": "9aca17c2-af33-4282-a853-85c113ca15a4",
+     "previous_rank": null
+    },
+    {
+     "rank": 204,
+     "name": "스포츠재활 재활pt 운동진정성",
+     "slug": "스포츠재활-재활pt-운동진정성",
+     "id": "9f068b08-1b3f-452d-bb6d-60ac7e622d10",
+     "previous_rank": 214
+    },
+    {
+     "rank": 214,
+     "name": "원알엠 여성전용PT & 재활 탄방점",
+     "slug": "원알엠-여성전용pt-재활-탄방점",
+     "id": "5cc574fc-63b3-4c56-87bf-54430782f418",
+     "previous_rank": 226
+    },
+    {
+     "rank": 225,
+     "name": "끌림재활PT&필라테스",
+     "slug": "끌림재활pt-필라테스",
+     "id": "e3871ab9-96a6-4320-a30e-d4f5d731fe8c",
+     "previous_rank": 236
+    },
+    {
+     "rank": 232,
+     "name": "본척척 재활센터",
+     "slug": "본척척-재활센터",
+     "id": "bb75fe14-ba0f-4b74-ad0d-c26cdc39d46c",
+     "previous_rank": 110
+    },
+    {
+     "rank": 238,
+     "name": "어댑핏 재활운동센터 서울점",
+     "slug": "어댑핏-재활운동센터-서울점",
+     "id": "9faeb695-db3d-44d8-a34b-8f4a63edf4e3",
+     "previous_rank": 152
+    },
+    {
+     "rank": 250,
+     "name": "피플운동센터 재활&PT 송도타임스페이스점",
+     "slug": "피플운동센터-재활-pt-송도타임스페이스점",
+     "id": "eae82ef4-0e55-444d-871e-cf5575658cd6",
+     "previous_rank": 180
+    }
+   ]
+  },
+  "orth_plus_spine": {
+   "entries_total": 468,
+   "distinct_entities": 408,
+   "rehab_named_entries": 25,
+   "rehab_named_distinct": 22,
+   "highest_rank": 63,
+   "in_top20": 0,
+   "in_top50": 0
+  }
+ },
+ "F3": {
+  "window_week": "2026-12-27",
+  "questions_scope": "orthopedics 8 + spine 7 (15 questions, 90 answers)",
+  "citations_total": 522,
+  "distinct_domains": 215,
+  "answers_total": 90,
+  "answers_with_citations": 85,
+  "buckets": {
+   "hospital_official_or_other": {
+    "citations": 268,
+    "share": 0.5134,
+    "distinct_domains": 145,
+    "top": [
+     [
+      "seoulchuk.com",
+      11
+     ],
+     [
+      "wooridul.co.kr",
+      8
+     ],
+     [
+      "cheilos.com",
+      7
+     ],
+     [
+      "sunsoochon.com",
+      7
+     ],
+     [
+      "godoil.com",
+      7
+     ],
+     [
+      "yonserang.com",
+      6
+     ]
+    ]
+   },
+   "naver": {
+    "citations": 127,
+    "share": 0.2433,
+    "distinct_domains": 7,
+    "top": [
+     [
+      "blog.naver.com",
+      45
+     ],
+     [
+      "map.naver.com",
+      38
+     ],
+     [
+      "m.place.naver.com",
+      25
+     ],
+     [
+      "cafe.naver.com",
+      12
+     ],
+     [
+      "m.blog.naver.com",
+      4
+     ],
+     [
+      "n.news.naver.com",
+      2
+     ]
+    ]
+   },
+   "media": {
+    "citations": 18,
+    "share": 0.0345,
+    "distinct_domains": 16,
+    "top": [
+     [
+      "docdocdoc.co.kr",
+      2
+     ],
+     [
+      "koreadaily.com",
+      2
+     ],
+     [
+      "kjob.news",
+      1
+     ],
+     [
+      "koreayouthdaily.com",
+      1
+     ],
+     [
+      "trendpost.co.kr",
+      1
+     ],
+     [
+      "sportsworldi.com",
+      1
+     ]
+    ]
+   },
+   "review_broker_etc": {
+    "citations": 32,
+    "share": 0.0613,
+    "distinct_domains": 13,
+    "top": [
+     [
+      "genrank.com",
+      13
+     ],
+     [
+      "bigvalue.ai",
+      3
+     ],
+     [
+      "expathealthseoul.com",
+      3
+     ],
+     [
+      "infopath.kr",
+      2
+     ],
+     [
+      "smartbaro.com",
+      2
+     ],
+     [
+      "wilmingtondoggrooming.com",
+      2
+     ]
+    ]
+   },
+   "academic": {
+    "citations": 18,
+    "share": 0.0345,
+    "distinct_domains": 10,
+    "top": [
+     [
+      "en.wikipedia.org",
+      5
+     ],
+     [
+      "image-ppubs.uspto.gov",
+      3
+     ],
+     [
+      "jamanetwork.com",
+      2
+     ],
+     [
+      "koreascience.kr",
+      2
+     ],
+     [
+      "aafp.org",
+      1
+     ],
+     [
+      "anesth-pain-med.org",
+      1
+     ]
+    ]
+   },
+   "other_platform": {
+    "citations": 11,
+    "share": 0.0211,
+    "distinct_domains": 9,
+    "top": [
+     [
+      "a-ha.io",
+      3
+     ],
+     [
+      "gall.dcinside.com",
+      1
+     ],
+     [
+      "v.daum.net",
+      1
+     ],
+     [
+      "news.nate.com",
+      1
+     ],
+     [
+      "plusinfo0918.tistory.com",
+      1
+     ],
+     [
+      "bookdrifter.tistory.com",
+      1
+     ]
+    ]
+   },
+   "youtube": {
+    "citations": 28,
+    "share": 0.0536,
+    "distinct_domains": 1,
+    "top": [
+     [
+      "youtube.com",
+      28
+     ]
+    ]
+   },
+   "public": {
+    "citations": 20,
+    "share": 0.0383,
+    "distinct_domains": 14,
+    "top": [
+     [
+      "mohw.go.kr",
+      4
+     ],
+     [
+      "kpos.or.kr",
+      3
+     ],
+     [
+      "nhs.uk",
+      2
+     ],
+     [
+      "sportsmed.or.kr",
+      1
+     ],
+     [
+      "clinicaltrials.gov",
+      1
+     ],
+     [
+      "cmcvincent.or.kr",
+      1
+     ]
+    ]
+   }
+  },
+  "top_domains": [
+   [
+    "blog.naver.com",
+    45
+   ],
+   [
+    "map.naver.com",
+    38
+   ],
+   [
+    "youtube.com",
+    28
+   ],
+   [
+    "m.place.naver.com",
+    25
+   ],
+   [
+    "genrank.com",
+    13
+   ],
+   [
+    "cafe.naver.com",
+    12
+   ],
+   [
+    "seoulchuk.com",
+    11
+   ],
+   [
+    "wooridul.co.kr",
+    8
+   ],
+   [
+    "cheilos.com",
+    7
+   ],
+   [
+    "sunsoochon.com",
+    7
+   ],
+   [
+    "godoil.com",
+    7
+   ],
+   [
+    "yonserang.com",
+    6
+   ],
+   [
+    "snubh.org",
+    6
+   ],
+   [
+    "amc.seoul.kr",
+    6
+   ],
+   [
+    "en.wikipedia.org",
+    5
+   ],
+   [
+    "gocounseling.co.kr",
+    5
+   ],
+   [
+    "cmcseoul.or.kr",
+    5
+   ],
+   [
+    "samsunghospital.com",
+    5
+   ],
+   [
+    "thejulia.co.kr",
+    4
+   ],
+   [
+    "m.snuseoul.kr",
+    4
+   ]
+  ],
+  "category_citation_types": {
+   "services-health-orthopedics": {
+    "answers": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "asked": 8,
+      "answers": 8,
+      "cited_answers": 5
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "asked": 8,
+      "answers": 8,
+      "cited_answers": 8
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "asked": 8,
+      "answers": 8,
+      "cited_answers": 8
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "asked": 8,
+      "answers": 8,
+      "cited_answers": 8
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "asked": 8,
+      "answers": 7,
+      "cited_answers": 7
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "asked": 8,
+      "answers": 8,
+      "cited_answers": 8
+     }
+    ],
+    "types": [
+     {
+      "type": "portal",
+      "responses": 12
+     },
+     {
+      "type": "social",
+      "responses": 8
+     },
+     {
+      "type": "community",
+      "responses": 5
+     },
+     {
+      "type": "directory",
+      "responses": 11
+     },
+     {
+      "type": "shopping",
+      "responses": 0
+     },
+     {
+      "type": "media",
+      "responses": 1
+     },
+     {
+      "type": "reference",
+      "responses": 2
+     },
+     {
+      "type": "public",
+      "responses": 13
+     },
+     {
+      "type": "other",
+      "responses": 38
+     }
+    ],
+    "top_domains": [
+     [
+      "blog.naver.com",
+      "portal",
+      11
+     ],
+     [
+      "map.naver.com",
+      "directory",
+      8
+     ],
+     [
+      "youtube.com",
+      "social",
+      8
+     ],
+     [
+      "sunsoochon.com",
+      "other",
+      6
+     ],
+     [
+      "place.naver.com",
+      "directory",
+      5
+     ],
+     [
+      "gocounseling.co.kr",
+      "other",
+      4
+     ],
+     [
+      "snuseoul.kr",
+      "other",
+      4
+     ],
+     [
+      "amc.seoul.kr",
+      "other",
+      4
+     ],
+     [
+      "sunhospital.com",
+      "other",
+      4
+     ],
+     [
+      "cafe.naver.com",
+      "community",
+      3
+     ]
+    ]
+   },
+   "services-health-spine": {
+    "answers": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "asked": 7,
+      "answers": 7,
+      "cited_answers": 7
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "asked": 7,
+      "answers": 7,
+      "cited_answers": 7
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "asked": 7,
+      "answers": 7,
+      "cited_answers": 7
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "asked": 7,
+      "answers": 7,
+      "cited_answers": 7
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "asked": 7,
+      "answers": 6,
+      "cited_answers": 6
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "asked": 7,
+      "answers": 7,
+      "cited_answers": 7
+     }
+    ],
+    "types": [
+     {
+      "type": "portal",
+      "responses": 15
+     },
+     {
+      "type": "social",
+      "responses": 7
+     },
+     {
+      "type": "community",
+      "responses": 6
+     },
+     {
+      "type": "directory",
+      "responses": 3
+     },
+     {
+      "type": "shopping",
+      "responses": 0
+     },
+     {
+      "type": "media",
+      "responses": 8
+     },
+     {
+      "type": "reference",
+      "responses": 4
+     },
+     {
+      "type": "public",
+      "responses": 11
+     },
+     {
+      "type": "other",
+      "responses": 36
+     }
+    ],
+    "top_domains": [
+     [
+      "blog.naver.com",
+      "portal",
+      14
+     ],
+     [
+      "seoulchuk.com",
+      "other",
+      11
+     ],
+     [
+      "wooridul.co.kr",
+      "other",
+      8
+     ],
+     [
+      "youtube.com",
+      "social",
+      7
+     ],
+     [
+      "godoil.com",
+      "other",
+      7
+     ],
+     [
+      "genrank.com",
+      "other",
+      6
+     ],
+     [
+      "mohw.go.kr",
+      "public",
+      4
+     ],
+     [
+      "snubh.org",
+      "other",
+      4
+     ],
+     [
+      "a-ha.io",
+      "community",
+      3
+     ],
+     [
+      "bigvalue.ai",
+      "other",
+      3
+     ]
+    ]
+   },
+   "places-healthcare": {
+    "answers": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "asked": 10,
+      "answers": 10,
+      "cited_answers": 10
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "asked": 10,
+      "answers": 10,
+      "cited_answers": 10
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "asked": 10,
+      "answers": 10,
+      "cited_answers": 10
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "asked": 10,
+      "answers": 10,
+      "cited_answers": 10
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "asked": 10,
+      "answers": 10,
+      "cited_answers": 10
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "asked": 10,
+      "answers": 10,
+      "cited_answers": 10
+     }
+    ],
+    "types": [
+     {
+      "type": "portal",
+      "responses": 27
+     },
+     {
+      "type": "social",
+      "responses": 9
+     },
+     {
+      "type": "community",
+      "responses": 2
+     },
+     {
+      "type": "directory",
+      "responses": 9
+     },
+     {
+      "type": "shopping",
+      "responses": 0
+     },
+     {
+      "type": "media",
+      "responses": 23
+     },
+     {
+      "type": "reference",
+      "responses": 2
+     },
+     {
+      "type": "public",
+      "responses": 25
+     },
+     {
+      "type": "other",
+      "responses": 49
+     }
+    ],
+    "top_domains": [
+     [
+      "blog.naver.com",
+      "portal",
+      26
+     ],
+     [
+      "youtube.com",
+      "social",
+      9
+     ],
+     [
+      "mohw.go.kr",
+      "public",
+      9
+     ],
+     [
+      "genrank.com",
+      "other",
+      8
+     ],
+     [
+      "amc.seoul.kr",
+      "other",
+      7
+     ],
+     [
+      "medigatenews.com",
+      "media",
+      5
+     ],
+     [
+      "docdocdoc.co.kr",
+      "media",
+      5
+     ],
+     [
+      "samsunghospital.com",
+      "other",
+      4
+     ],
+     [
+      "sev.severance.healthcare",
+      "other",
+      4
+     ],
+     [
+      "snubh.org",
+      "other",
+      4
+     ]
+    ]
+   }
+  }
+ },
+ "F1_surgery5": {
+  "questions": [
+   "health-orthopedics-best-fracture-rehabilitation",
+   "health-orthopedics-best-hand",
+   "proposal-ko-cbfac36f",
+   "health-spine-best-general",
+   "health-spine-best-general-6"
+  ],
+  "Q": 5,
+  "N_answers": 30,
+  "answers_ok": 30,
+  "any_term_answers": 25,
+  "재활": 24,
+  "물리치료": 6,
+  "도수치료": 1,
+  "answers_naming_rehab_entity": 0,
+  "entity_mentions": 164,
+  "distinct_entities": 69,
+  "rehab_named_distinct": 0
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "week_start": "2026-12-27",
+ "previous_week": "2026-12-20",
+ "methodology_version": "7.3",
+ "api_version": "v2",
+ "language": "ko",
+ "fetched_at_kst": "2026-12-29",
+ "source": "GenRank.com API v2 (https://www.genrank.com/api/v2) · 출처: GenRank.com",
+ "runs_latest_completed_week": "2026-12-27",
+ "runs": [
+  {
+   "week_start": "2026-12-27",
+   "scope": "national",
+   "status": "failed",
+   "questions_total": 3,
+   "questions_completed": 0
+  },
+  {
+   "week_start": "2026-12-27",
+   "scope": "national",
+   "status": "completed",
+   "questions_total": 500,
+   "questions_completed": 500
+  },
+  {
+   "week_start": "2026-12-27",
+   "scope": "national",
+   "status": "completed",
+   "questions_total": 2939,
+   "questions_completed": 2939
+  },
+  {
+   "week_start": "2026-12-20",
+   "scope": "national",
+   "status": "completed",
+   "questions_total": 2938,
+   "questions_completed": 2938
+  },
+  {
+   "week_start": "2026-12-13",
+   "scope": "national",
+   "status": "completed",
+   "questions_total": 2929,
+   "questions_completed": 2929
+  },
+  {
+   "week_start": "2026-12-06",
+   "scope": "national",
+   "status": "completed",
+   "questions_total": 2929,
+   "questions_completed": 2929
+  }
+ ],
+ "categories": {
+  "services-health-orthopedics": {
+   "key": "services-health-orthopedics",
+   "name_ko": "정형외과",
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "7.3",
+   "total_ranked": 268,
+   "questions_active": 8,
+   "questions_retired": 6,
+   "leaders": [
+    {
+     "rank": 1,
+     "name": "서울대학교병원",
+     "slug": "서울대학교병원",
+     "score": 139.082
+    },
+    {
+     "rank": 2,
+     "name": "서울아산병원",
+     "slug": "서울아산병원",
+     "score": 134.7932
+    },
+    {
+     "rank": 3,
+     "name": "서울건우정형외과",
+     "slug": "서울건우정형외과",
+     "score": 120.9787
+    },
+    {
+     "rank": 4,
+     "name": "삼성서울병원",
+     "slug": "삼성서울병원",
+     "score": 117.8681
+    },
+    {
+     "rank": 5,
+     "name": "서울성모병원 (가톨릭대학교)",
+     "slug": "서울성모병원-가톨릭대학교",
+     "score": 71.8703
+    }
+   ]
+  },
+  "services-health-spine": {
+   "key": "services-health-spine",
+   "name_ko": "척추관절 병원",
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "7.3",
+   "total_ranked": 200,
+   "questions_active": 7,
+   "questions_retired": 0,
+   "leaders": [
+    {
+     "rank": 1,
+     "name": "서울척병원",
+     "slug": "서울척병원",
+     "score": 201.1328
+    },
+    {
+     "rank": 2,
+     "name": "서울아산병원",
+     "slug": "서울아산병원",
+     "score": 186.2899
+    },
+    {
+     "rank": 3,
+     "name": "우리들병원",
+     "slug": "우리들병원",
+     "score": 155.6606
+    },
+    {
+     "rank": 4,
+     "name": "서울대학교병원",
+     "slug": "서울대학교병원",
+     "score": 129.5418
+    },
+    {
+     "rank": 5,
+     "name": "삼성서울병원",
+     "slug": "삼성서울병원",
+     "score": 110.5565
+    }
+   ]
+  },
+  "places-healthcare": {
+   "key": "places-healthcare",
+   "name_ko": "병원 및 클리닉",
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "7.3",
+   "total_ranked": 214,
+   "questions_active": 10,
+   "questions_retired": 5,
+   "leaders": [
+    {
+     "rank": 1,
+     "name": "서울아산병원",
+     "slug": "서울아산병원",
+     "score": 262.4473
+    },
+    {
+     "rank": 2,
+     "name": "삼성서울병원",
+     "slug": "삼성서울병원",
+     "score": 230.5638
+    },
+    {
+     "rank": 3,
+     "name": "서울대학교병원",
+     "slug": "서울대학교병원",
+     "score": 179.9398
+    },
+    {
+     "rank": 4,
+     "name": "한림대학교 한강성심병원",
+     "slug": "한림대학교-한강성심병원",
+     "score": 97.1203
+    },
+    {
+     "rank": 5,
+     "name": "대항병원",
+     "slug": "대항병원",
+     "score": 91.8123
+    }
+   ]
+  },
+  "services-fitness-pt": {
+   "key": "services-fitness-pt",
+   "name_ko": "PT 스튜디오",
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "7.3",
+   "total_ranked": 291,
+   "questions_active": 6,
+   "questions_retired": 5,
+   "leaders": [
+    {
+     "rank": 1,
+     "name": "좋은습관 PT",
+     "slug": "좋은습관-pt",
+     "score": 75.0513
+    },
+    {
+     "rank": 2,
+     "name": "PT ONE",
+     "slug": "pt-one",
+     "score": 50.1714
+    },
+    {
+     "rank": 3,
+     "name": "더채움 PT STUDIO",
+     "slug": "더채움-pt-studio",
+     "score": 45.1428
+    },
+    {
+     "rank": 4,
+     "name": "스포애니",
+     "slug": "스포애니",
+     "score": 36.1219
+    },
+    {
+     "rank": 5,
+     "name": "PT 스튜디오 리온 (왕십리점)",
+     "slug": "pt-스튜디오-리온-왕십리점",
+     "score": 31.6188
+    }
+   ]
+  }
+ }
+}

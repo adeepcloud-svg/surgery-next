@@ -1,0 +1,31 @@
+MIT License
+
+Copyright (c) 2026 김영훈 (surgery-next)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+DATA NOTICE
+The data shown by this app is aggregated from GenRank.com API v2 responses
+(edition 2026-12-27, methodology 7.3) and is attributed as "출처: GenRank.com".
+It is not a quality or sales ranking and does not endorse any hospital.
+Re-distributing the GenRank.com index in whole or substantial part requires a
+written license from GenRank.com. See https://www.genrank.com/terms#data-license
+Fonts: Gowun Batang, Noto Sans KR, IBM Plex Mono (SIL Open Font License 1.1),
+subset to the characters this site uses.

@@ -1,0 +1,299 @@
+{
+ "week_start": "2026-12-27",
+ "parts": {
+  "목": {
+   "label": "목",
+   "questions": [
+    {
+     "slug": "health-spine-best-general-2",
+     "text": "목디스크 치료 잘하는 정형외과 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 5,
+     "재활": 3,
+     "물리치료": 3,
+     "도수치료": 4,
+     "answers_naming_rehab_entity": 1,
+     "top_entities_4w": [
+      "고도일병원",
+      "월곡튼튼정형외과",
+      "연세척병원 (부산)",
+      "부산고려병원",
+      "서울대학교병원"
+     ]
+    }
+   ],
+   "answers": 6,
+   "any_term_answers": 5,
+   "answers_naming_rehab_entity": 1
+  },
+  "어깨": {
+   "label": "어깨",
+   "questions": [
+    {
+     "slug": "health-orthopedics-best-shoulder",
+     "text": "어깨 통증 치료 잘하는 정형외과 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 3,
+     "재활": 3,
+     "물리치료": 2,
+     "도수치료": 1,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "프로정형외과의원",
+      "날아라정형외과",
+      "대한어깨팔꿈치관절학회",
+      "성모마디튼튼의원",
+      "이준걸통증의원"
+     ]
+    },
+    {
+     "slug": "orthopedic-clinics-sports-injuries-ko",
+     "text": "스포츠 부상 치료 잘하는 정형외과는?",
+     "answers": 6,
+     "any_term_answers": 5,
+     "재활": 5,
+     "물리치료": 4,
+     "도수치료": 1,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "세종스포츠정형외과",
+      "선수촌병원",
+      "청담리온정형외과",
+      "서울대학교병원",
+      "SNU 서울병원"
+     ]
+    }
+   ],
+   "answers": 12,
+   "any_term_answers": 8,
+   "answers_naming_rehab_entity": 0
+  },
+  "허리": {
+   "label": "허리",
+   "questions": [
+    {
+     "slug": "health-spine-best-general",
+     "text": "척추 수술 잘하는 병원 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 5,
+     "재활": 5,
+     "물리치료": 2,
+     "도수치료": 1,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "우리들병원",
+      "서울아산병원",
+      "서울대학교병원",
+      "나누리병원",
+      "강남세브란스병원"
+     ]
+    },
+    {
+     "slug": "health-spine-best-general-5",
+     "text": "허리디스크 비수술 치료로 유명한 척추 병원 어디야?",
+     "answers": 6,
+     "any_term_answers": 6,
+     "재활": 2,
+     "물리치료": 3,
+     "도수치료": 5,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "서울척병원",
+      "고도일병원",
+      "우리들병원",
+      "참포도나무병원",
+      "강남 모커리한방병원"
+     ]
+    },
+    {
+     "slug": "spinal-stenosis-treatment-hospitals",
+     "text": "척추관협착증 치료로 유명한 병원 어디야?",
+     "answers": 6,
+     "any_term_answers": 5,
+     "재활": 4,
+     "물리치료": 2,
+     "도수치료": 0,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "서울아산병원",
+      "신촌세브란스병원",
+      "청담우리들병원",
+      "서울척병원",
+      "삼성서울병원"
+     ]
+    },
+    {
+     "slug": "health-spine-best-general-3",
+     "text": "척추측만증 치료 잘하는 병원 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 4,
+     "재활": 2,
+     "물리치료": 0,
+     "도수치료": 1,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "청담우리들병원",
+      "강남세란의원",
+      "서울척병원",
+      "신촌세브란스병원",
+      "강남세브란스병원"
+     ]
+    },
+    {
+     "slug": "health-spine-best-general-4",
+     "text": "척추 관절 전문병원 중에 유명한 곳 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 3,
+     "재활": 2,
+     "물리치료": 1,
+     "도수치료": 3,
+     "answers_naming_rehab_entity": 1,
+     "top_entities_4w": [
+      "서울척병원",
+      "우리들병원",
+      "나누리병원",
+      "서울아산병원",
+      "윌스기념병원"
+     ]
+    }
+   ],
+   "answers": 30,
+   "any_term_answers": 23,
+   "answers_naming_rehab_entity": 1
+  },
+  "무릎": {
+   "label": "무릎",
+   "questions": [
+    {
+     "slug": "health-spine-best-general-6",
+     "text": "무릎 인공관절 수술 잘하는 병원 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 6,
+     "재활": 6,
+     "물리치료": 1,
+     "도수치료": 0,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "서울아산병원",
+      "연세사랑병원",
+      "삼성서울병원",
+      "힘찬병원",
+      "서울대학교병원"
+     ]
+    },
+    {
+     "slug": "health-orthopedics-best-joint-treatment",
+     "text": "무릎 관절염 치료 잘하는 정형외과 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 4,
+     "재활": 4,
+     "물리치료": 2,
+     "도수치료": 1,
+     "answers_naming_rehab_entity": 1,
+     "top_entities_4w": [
+      "연세사랑병원",
+      "제일정형외과병원",
+      "서울대학교병원",
+      "본튼튼마취통증의학과의원",
+      "허리나은병원 (강동구)"
+     ]
+    }
+   ],
+   "answers": 12,
+   "any_term_answers": 10,
+   "answers_naming_rehab_entity": 1
+  },
+  "발목": {
+   "label": "발목",
+   "questions": [
+    {
+     "slug": "health-orthopedics-best-foot-ankle",
+     "text": "족저근막염이나 발목 치료 잘하는 정형외과 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 4,
+     "재활": 4,
+     "물리치료": 1,
+     "도수치료": 3,
+     "answers_naming_rehab_entity": 1,
+     "top_entities_4w": [
+      "서울건우정형외과",
+      "두발로병원",
+      "최경진정형외과의원",
+      "SNU 서울병원",
+      "연세건우병원"
+     ]
+    },
+    {
+     "slug": "proposal-ko-cbfac36f",
+     "text": "무지외반증 수술 잘하는 병원 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 4,
+     "재활": 4,
+     "물리치료": 1,
+     "도수치료": 0,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "서울건우정형외과",
+      "세브란스",
+      "SNU 서울병원",
+      "서울아산병원",
+      "두발로병원"
+     ]
+    }
+   ],
+   "answers": 12,
+   "any_term_answers": 8,
+   "answers_naming_rehab_entity": 1
+  },
+  "손목": {
+   "label": "손목",
+   "questions": [
+    {
+     "slug": "health-orthopedics-best-hand",
+     "text": "손목이나 손가락 수술 잘하는 병원 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 5,
+     "재활": 4,
+     "물리치료": 2,
+     "도수치료": 0,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "서울대학교병원",
+      "예손병원",
+      "삼성서울병원",
+      "더블유병원 (W병원)",
+      "두팔로정형외과"
+     ]
+    }
+   ],
+   "answers": 6,
+   "any_term_answers": 5,
+   "answers_naming_rehab_entity": 0
+  },
+  "고관절": {
+   "label": "고관절",
+   "questions": [
+    {
+     "slug": "health-orthopedics-best-fracture-rehabilitation",
+     "text": "부모님 고관절 골절 수술 잘하는 병원 추천해 줘",
+     "answers": 6,
+     "any_term_answers": 5,
+     "재활": 5,
+     "물리치료": 0,
+     "도수치료": 0,
+     "answers_naming_rehab_entity": 0,
+     "top_entities_4w": [
+      "서울아산병원",
+      "삼성서울병원",
+      "서울대학교병원",
+      "서울성모병원 (가톨릭대학교)",
+      "분당서울대학교병원"
+     ]
+    }
+   ],
+   "answers": 6,
+   "any_term_answers": 5,
+   "answers_naming_rehab_entity": 0
+  }
+ }
+}

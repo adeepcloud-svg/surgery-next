@@ -1,0 +1,174 @@
+{
+ "services-health-orthopedics": {
+  "regions": 72,
+  "answers": 432,
+  "answers_ok": 432,
+  "any_term_answers": 291,
+  "any_term_share": 0.6736,
+  "answers_naming_rehab_entity": 50,
+  "rehab_named_entity_mentions": 86,
+  "citations_total": 2889,
+  "distinct_domains": 582,
+  "naver_citations": 1281,
+  "naver_share": 0.4434,
+  "platform_citations": {
+   "my-doctor.io": 191,
+   "modoodoc.com": 124,
+   "cashdoc.me": 64,
+   "goodoc.co.kr": 30,
+   "soonwidot.co.kr": 0
+  },
+  "platform_share": 0.1416,
+  "top_domains": [
+   [
+    "map.naver.com",
+    599
+   ],
+   [
+    "m.place.naver.com",
+    586
+   ],
+   [
+    "my-doctor.io",
+    191
+   ],
+   [
+    "modoodoc.com",
+    124
+   ],
+   [
+    "genrank.com",
+    104
+   ],
+   [
+    "blog.naver.com",
+    79
+   ],
+   [
+    "cashdoc.me",
+    64
+   ],
+   [
+    "hira.or.kr",
+    40
+   ],
+   [
+    "medinics.kr",
+    39
+   ],
+   [
+    "daangn.com",
+    30
+   ],
+   [
+    "goodoc.co.kr",
+    30
+   ],
+   [
+    "mediwelfare.net",
+    22
+   ],
+   [
+    "hosfit.zzxxccvv.com",
+    12
+   ],
+   [
+    "goodhosrank.com",
+    11
+   ],
+   [
+    "baram.live",
+    10
+   ]
+  ],
+  "weeks": [
+   "2026-12-27"
+  ]
+ },
+ "services-fitness-pt": {
+  "regions": 53,
+  "answers": 318,
+  "answers_ok": 318,
+  "any_term_answers": 205,
+  "any_term_share": 0.6447,
+  "answers_naming_rehab_entity": 46,
+  "rehab_named_entity_mentions": 144,
+  "citations_total": 2086,
+  "distinct_domains": 202,
+  "naver_citations": 1213,
+  "naver_share": 0.5815,
+  "platform_citations": {
+   "my-doctor.io": 7,
+   "modoodoc.com": 39,
+   "cashdoc.me": 0,
+   "goodoc.co.kr": 1,
+   "soonwidot.co.kr": 2
+  },
+  "platform_share": 0.0235,
+  "top_domains": [
+   [
+    "map.naver.com",
+    505
+   ],
+   [
+    "m.place.naver.com",
+    431
+   ],
+   [
+    "blog.naver.com",
+    252
+   ],
+   [
+    "woondoc.com",
+    187
+   ],
+   [
+    "daangn.com",
+    140
+   ],
+   [
+    "genrank.com",
+    76
+   ],
+   [
+    "da-gym.co.kr",
+    54
+   ],
+   [
+    "instagram.com",
+    40
+   ],
+   [
+    "modoodoc.com",
+    39
+   ],
+   [
+    "fitnesspeople.co.kr",
+    31
+   ],
+   [
+    "pf.kakao.com",
+    29
+   ],
+   [
+    "m.blog.naver.com",
+    21
+   ],
+   [
+    "besttimes.co.kr",
+    10
+   ],
+   [
+    "youtube.com",
+    9
+   ],
+   [
+    "soomgo.com",
+    8
+   ]
+  ],
+  "weeks": [
+   "2026-12-27"
+  ]
+ }
+}
