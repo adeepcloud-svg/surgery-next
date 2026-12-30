@@ -1,0 +1,90 @@
+name: weekly-genrank-refresh
+
+# ─────────────────────────────────────────────────────────────────────────────
+# GenRank.com 주간 상태 확인 (v2.1)
+#
+# ⚠️ 이 파일은 아직 ACTIVE가 아닙니다.
+#    GitHub 연결 앱(OAuth)에 `workflows` 쓰기 권한이 없어 이 저장소는
+#    `.github/workflows/`에 파일을 푸시할 수 없습니다. 활성화 방법(사람이 GitHub 웹 UI에서):
+#      1) GitHub → 이 저장소 → Add file → Create new file
+#      2) 파일 경로: `.github/workflows/weekly-refresh.yml`
+#      3) 이 파일(.github/workflows/weekly-refresh.yml) 내용을 그대로 붙여 넣고 commit
+#      4) Settings → Secrets and variables → Actions → New repository secret
+#           Name: GENRANK_API_KEY   Value: 발급받은 GenRank.com API 키
+#    (선택) 앱 설치 설정에서 workflows 권한을 추가하면 이후 자동 푸시도 가능합니다.
+#
+# 이 워크플로가 하는 일과 하지 않는 일
+#   - 매주 월요일 12:00 KST(03:00 UTC)에 GenRank.com API v2에 4콜(GET)로 "상태"만 확인합니다.
+#   - 두 시각을 섞지 않습니다:
+#       · API 상태 확인 시각  = api_status_checked_at_label (이 워크플로가 실행된 시각)
+#       · 분석 측정 주차      = analyzed_edition.week_start (사이트에 표시되는 수치의 에디션)
+#   - 변경된 genrank-live.json 만 커밋합니다. 새 에디션이 감지되면 new_edition_available=true 로
+#     표시하지만, 90답 전체 스냅샷 재수집은 자동화하지 않습니다(수동: data/snapshot 갱신 → npm run data → npm run build).
+#   - 실패해도 마지막으로 성공한 정상 데이터(기존 genrank-live.json)를 지우거나 덮어쓰지 않습니다.
+#     실패 내용은 data/live/last-error.json 에만 기록하고 워크플로는 notice/warning 을 남기고 종료합니다.
+#   - GENRANK_API_KEY 시크릿이 없으면 아무것도 가져오지 않고 안내만 남긴 뒤 성공적으로 종료합니다.
+# ─────────────────────────────────────────────────────────────────────────────
+on:
+  schedule:
+    - cron: '0 3 * * 1' # Monday 03:00 UTC = 12:00 KST (일요일 KST는 API 한도가 낮아 피함)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-genrank-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check GENRANK_API_KEY secret
+        id: key
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: |
+          if [ -z "$GENRANK_API_KEY" ]; then
+            echo "has_key=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=GenRank refresh skipped::GENRANK_API_KEY secret is not configured in this repository. Nothing was fetched and no files were changed. The committed snapshot (analyzed edition 2026-12-27, methodology 7.3) stays live. To enable: Settings → Secrets and variables → Actions → New repository secret → GENRANK_API_KEY."
+          else
+            echo "has_key=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check GenRank.com API status (4 GET calls, server-side) — writes api_status_checked_at + compares analyzed edition
+        if: steps.key.outputs.has_key == 'true'
+        id: fetch
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: |
+          if node scripts/fetch_genrank.mjs; then
+            echo "fetched=true" >> "$GITHUB_OUTPUT"
+            node -e "const d=require('./src/data/genrank-live.json'); console.log('API status checked at:', d.api_status_checked_at_label, '| analyzed edition (shown on site):', d.analyzed_edition && d.analyzed_edition.week_start, '| API latest edition:', d.api_latest_edition && d.api_latest_edition.week_start, '| new_edition_available:', d.new_edition_available)" >> "$GITHUB_STEP_SUMMARY" || true
+          else
+            echo "fetched=false" >> "$GITHUB_OUTPUT"
+            echo "::warning title=GenRank refresh failed::scripts/fetch_genrank.mjs failed (see data/live/last-error.json). The previous committed genrank-live.json was left untouched — last valid data stays live. Check whether the key is still active or the API rate limit (10/min · 100/day) was hit."
+            echo "GenRank refresh failed gracefully: previous committed genrank-live.json kept (last valid data)." >> "$GITHUB_STEP_SUMMARY" || true
+          fi
+
+      - name: Commit updated JSON only when changed
+        if: steps.key.outputs.has_key == 'true' && steps.fetch.outputs.fetched == 'true'
+        run: |
+          FILES="public/data/genrank-live.json src/data/genrank-live.json"
+          if git diff --quiet -- $FILES; then
+            echo "No change in GenRank.com API status — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $FILES
+          git commit -m "chore(data): GenRank API 주간 상태 갱신 ($(date -u +%Y-%m-%d))"
+          git push
