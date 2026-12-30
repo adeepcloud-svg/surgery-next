@@ -1,0 +1,162 @@
+{
+ "schema": "surgery-next/genrank-live@1",
+ "source": "GenRank.com API v2",
+ "endpoint_base": "https://www.genrank.com/api/v2",
+ "status": "ok",
+ "fetched_at": "2026-12-30T09:41:17.867Z",
+ "fetched_at_label": "2026-12-30 18:41 KST",
+ "server_generated_at": "2026-12-30T09:38:36.377Z",
+ "edition": {
+  "week_start": "2026-12-27",
+  "previous_week": "2026-12-20",
+  "methodology_version": "7.3",
+  "latest_run_week": "2026-12-27",
+  "latest_completed_week": "2026-12-27"
+ },
+ "runs_this_week": [
+  {
+   "week_start": "2026-12-27",
+   "scope": "national",
+   "status": "failed",
+   "questions_total": 3,
+   "questions_completed": 0,
+   "completed_at": null
+  },
+  {
+   "week_start": "2026-12-27",
+   "scope": "national",
+   "status": "completed",
+   "questions_total": 500,
+   "questions_completed": 500,
+   "completed_at": "2026-12-27T13:15:17.011899+00:00"
+  },
+  {
+   "week_start": "2026-12-27",
+   "scope": "national",
+   "status": "completed",
+   "questions_total": 2939,
+   "questions_completed": 2939,
+   "completed_at": "2026-12-26T16:29:18.411565+00:00"
+  }
+ ],
+ "live": {
+  "orthopedics": {
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "7.3",
+   "total": 268,
+   "top": [
+    {
+     "rank": 1,
+     "name": "서울대학교병원",
+     "slug": "서울대학교병원",
+     "score": 139.082
+    },
+    {
+     "rank": 2,
+     "name": "서울아산병원",
+     "slug": "서울아산병원",
+     "score": 134.7932
+    },
+    {
+     "rank": 3,
+     "name": "서울건우정형외과",
+     "slug": "서울건우정형외과",
+     "score": 120.9787
+    }
+   ]
+  },
+  "spine": {
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "total": 200,
+   "top": [
+    {
+     "rank": 1,
+     "name": "서울척병원",
+     "slug": "서울척병원",
+     "score": 201.1328
+    }
+   ]
+  },
+  "healthcare": {
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "total": 214,
+   "top": [
+    {
+     "rank": 1,
+     "name": "서울아산병원",
+     "slug": "서울아산병원",
+     "score": 262.4473
+    }
+   ]
+  }
+ },
+ "snapshot": {
+  "week_start": "2026-12-27",
+  "methodology": "7.3",
+  "matches": true,
+  "differences": []
+ },
+ "new_edition_available": false,
+ "message": "API 최신 에디션(2026-12-27, 방법론 7.3)이 커밋된 스냅샷과 일치합니다.",
+ "requests": [
+  {
+   "path": "/runs",
+   "query": {
+    "language": "ko",
+    "weeks": 2
+   },
+   "status": 200,
+   "ms": 392,
+   "bytes": 1572
+  },
+  {
+   "path": "/categories/services-health-orthopedics/rankings",
+   "query": {
+    "language": "ko",
+    "limit": 3
+   },
+   "status": 200,
+   "ms": 199,
+   "bytes": 826
+  },
+  {
+   "path": "/categories/services-health-spine/rankings",
+   "query": {
+    "language": "ko",
+    "limit": 1
+   },
+   "status": 200,
+   "ms": 504,
+   "bytes": 582
+  },
+  {
+   "path": "/categories/places-healthcare/rankings",
+   "query": {
+    "language": "ko",
+    "limit": 1
+   },
+   "status": 200,
+   "ms": 403,
+   "bytes": 570
+  }
+ ],
+ "api_calls": 4,
+ "error": null,
+ "api_status_checked_at": "2026-12-30T09:41:17.867Z",
+ "api_status_checked_at_label": "2026-12-30 18:41 KST",
+ "analyzed_edition": {
+  "week_start": "2026-12-27",
+  "methodology_version": "7.3",
+  "source": "src/data/app-data.json 스냅샷 (화면에 표시되는 수치의 측정 주차)",
+  "snapshot_updated_at": "2026-12-29"
+ },
+ "api_latest_edition": {
+  "week_start": "2026-12-27",
+  "methodology_version": "7.3",
+  "orthopedics_total": 268
+ },
+ "notes": "API 상태 확인 시각(api_status_checked_at_label)과 화면에 표시되는 분석 에디션(analyzed_edition.week_start)은 다를 수 있습니다. 새 에디션이 감지되면 new_edition_available=true로 알리고, 스냅샷 전체를 자동 재수집하지는 않습니다(스냅샷 갱신은 수동)."
+}
