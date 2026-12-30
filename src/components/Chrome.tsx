@@ -5,6 +5,7 @@ import { TRACK_A, TRACK_B } from '../lib/tracks';
 import { addDays, kstDateLabel } from '../lib/ics';
 import { ApiStatusBadge } from './ApiStatusBadge';
 import { FAC_META, facAppRegion } from '../lib/facilities';
+import buildInfo from '../data/build-info.json';
 
 export function Masthead() {
   const { href } = useRouter();
@@ -121,6 +122,19 @@ export function Footer() {
       </div>
       <div className="wrap foot-bottom">
         <span>출처: GenRank.com · 측정 주 {META.weekStart} (방법론 {META.methodology}) · 심평원 공공데이터 {FAC_META.as_of}</span>
+        <span>
+          v{buildInfo.version} · {buildInfo.shortSha}
+          {buildInfo.branch && buildInfo.branch !== 'HEAD' ? ` (${buildInfo.branch})` : ''} · 빌드 {buildInfo.builtAtLabel}
+          {buildInfo.commitUrl ? (
+            <>
+              {' '}
+              ·{' '}
+              <a href={buildInfo.commitUrl} target="_blank" rel="noopener noreferrer">
+                커밋 {buildInfo.shortSha} ↗
+              </a>
+            </>
+          ) : null}
+        </span>
         <span>AI 코딩 도구(Claude) 활용 제작 · 수치는 GenRank.com API v2 응답에서 집계</span>
       </div>
     </footer>

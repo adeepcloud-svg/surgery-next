@@ -201,6 +201,8 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
 
   const label = view.phase === 'live' ? 'LIVE API' : view.phase === 'error' ? 'API ERROR' : 'SNAPSHOT FALLBACK';
   const tone = view.phase === 'live' ? 'live' : view.phase === 'error' ? 'error' : 'snapshot';
+  // 두 시각을 섞지 않는다: 측정 주차(분석 에디션) ≠ API 상태 확인 시각
+  const analyzedLabel = view.phase === 'live' ? view.edition : view.snapshotEdition;
 
   if (variant === 'compact') {
     return (
@@ -210,10 +212,10 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
         aria-label={`GenRank.com API 상태: ${label} · ${view.checkedLabel || '확인 시각 없음'}`}
         title={
           view.phase === 'live'
-            ? `LIVE API — 방금 같은 출처 프록시가 GenRank.com API v2에 응답받음 (${view.checkedLabel})`
+            ? `LIVE API — 방금 같은 출처 프록시가 GenRank.com API v2에 응답받음 (확인 시각 ${view.checkedLabel}) · 분석 측정 주차 ${view.edition}`
             : view.phase === 'error'
-              ? `API 오류 ${view.errorCode || ''} — 저장된 스냅샷(${view.edition})으로 표시 중`
-              : `SNAPSHOT FALLBACK — 서버 프록시 없음 · 마지막 실제 API 확인 ${view.checkedLabel}`
+              ? `API 오류 ${view.errorCode || ''} — 저장된 스냅샷(분석 측정 주차 ${view.snapshotEdition})으로 표시 중 · 마지막 API 확인 ${view.checkedLabel}`
+              : `SNAPSHOT FALLBACK — 서버 프록시 없음 · 분석 측정 주차 ${view.snapshotEdition} · 마지막 API 상태 확인 ${view.checkedLabel}`
         }
       >
         <span className={`api-dot ${tone}`} aria-hidden="true" />
@@ -230,7 +232,9 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
           <span className={`api-dot ${tone}`} aria-hidden="true" />
           <span className="api-label">{label}</span>
         </span>
-        <span className="api-time">{view.checkedLabel || '확인 시각 없음'}</span>
+        <span className="api-time">
+          분석 측정 주차 <b>{analyzedLabel}</b> · API 상태 확인 {view.checkedLabel || '시각 없음'}
+        </span>
         <button
           type="button"
           className="btn small api-retry"
@@ -255,6 +259,10 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
             {view.liveTop?.[0] || '—'}
             {view.matches === true ? ' · 커밋된 스냅샷과 일치' : ''}
           </p>
+          <p className="api-detail">
+            분석 측정 주차(화면 수치의 에디션) <strong>{view.snapshotEdition}</strong> · API 상태 확인 시각은 <strong>{view.checkedLabel}</strong> — 두 시각은
+            다를 수 있습니다.
+          </p>
           {view.matches === false && (
             <p className="api-warn">
               저장된 스냅샷(에디션 {view.snapshotEdition})과 API 최신 에디션({view.edition})이 다릅니다. 주간 갱신(fetch_genrank.mjs)과
@@ -270,9 +278,10 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
             <strong>SNAPSHOT FALLBACK</strong> — 지금은 서버 프록시가 없어(정적 배포) 저장된 스냅샷으로 표시 중입니다.
           </p>
           <p className="api-detail">
-            스냅샷 에디션 <strong>{view.snapshotEdition}</strong> (방법론 {view.methodology}) · 마지막 실제 API 확인{' '}
+            분석 측정 주차(화면 수치의 에디션) <strong>{view.snapshotEdition}</strong> (방법론 {view.methodology}) · API 상태 마지막 확인{' '}
             <strong>{view.checkedLabel}</strong>
-            {view.matches === true ? ' · 그때 API 최신 에디션과 스냅샷이 일치했습니다.' : ''}
+            {view.matches === true ? ' · 그때 API 최신 에디션과 스냅샷이 일치했습니다.' : ''} — API 상태를 확인한 시각과 화면 수치의 측정 주차는
+            다른 개념입니다.
           </p>
           {view.newEdition && (
             <p className="api-warn">{view.message || '새 에디션이 발행되었습니다. 스냅샷 갱신이 필요합니다.'}</p>

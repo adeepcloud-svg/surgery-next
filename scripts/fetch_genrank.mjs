@@ -114,6 +114,7 @@ function loadSnapshot() {
     return {
       week_start: m.weekStart,
       methodology: m.methodology,
+      snapshot_updated_at: m.fetchedAt || null,
       orthopedics: {
         total: cats['services-health-orthopedics']?.totalRanked,
         top: (d.rankings?.['services-health-orthopedics']?.top || []).slice(0, 3).map((x) => x.name),
@@ -204,8 +205,29 @@ async function main() {
     source: 'GenRank.com API v2',
     endpoint_base: API,
     status: 'ok',
+    // TWO DIFFERENT TIMES — never conflate them:
+    //   api_status_checked_at_* : when we last called the API to check its status (a status probe)
+    //   analyzed_edition        : the edition week the numbers SHOWN ON THIS SITE are analysed from
+    //                             (the committed snapshot in src/data/app-data.json)
+    api_status_checked_at: startedAt.toISOString(),
+    api_status_checked_at_label: kstLabel(startedAt),
     fetched_at: startedAt.toISOString(),
     fetched_at_label: kstLabel(startedAt),
+    analyzed_edition: snap
+      ? {
+          week_start: snap.week_start,
+          methodology_version: snap.methodology,
+          source: 'src/data/app-data.json 스냅샷 (화면에 표시되는 수치의 측정 주차)',
+          snapshot_updated_at: snap.snapshot_updated_at || null,
+        }
+      : null,
+    api_latest_edition: {
+      week_start: live.orthopedics.week_start,
+      methodology_version: live.orthopedics.methodology_version,
+      orthopedics_total: live.orthopedics.total,
+    },
+    notes:
+      'API 상태 확인 시각(api_status_checked_at_label)과 화면에 표시되는 분석 에디션(analyzed_edition.week_start)은 다를 수 있습니다. 새 에디션이 감지되면 new_edition_available=true로 알리고, 스냅샷 전체를 자동 재수집하지는 않습니다(스냅샷 갱신은 수동).',
     server_generated_at: generatedAt,
     edition: {
       week_start: live.orthopedics.week_start,
@@ -247,6 +269,9 @@ main().catch((e) => {
     schema: 'surgery-next/genrank-live@1',
     source: 'GenRank.com API v2',
     status: 'error',
+    api_status_checked_at: new Date().toISOString(),
+    api_status_checked_at_label: kstLabel(new Date()),
+    previous_committed_data_kept: true,
     failed_at: new Date().toISOString(),
     failed_at_label: kstLabel(new Date()),
     error: {

@@ -3,6 +3,7 @@ import { ApiStatusBadge } from '../components/ApiStatusBadge';
 import { Link } from '../lib/router';
 import { BODY_PARTS, EVIDENCE, GR, HOOK, META, RANKINGS, pctText, num } from '../lib/data';
 import { FAC_META } from '../lib/facilities';
+import { CM_SURGERY, CM_AI, CM_LEGACY, CM } from '../lib/crossmatch';
 import { TRACK_A, TRACK_B } from '../lib/tracks';
 
 function BarRow({ label, count, denom, note, tone = 'ink' }: { label: string; count: number; denom: number; note?: string; tone?: 'ink' | 'red' | 'slate' }) {
@@ -50,6 +51,15 @@ export default function EvidencePage() {
   const maxCite = Math.max(...cn.rows.map((r: any) => r.citations));
   const wordOnly = Math.max(0, wd.wordOnlyNoName - wd.deptOnly);
   const ns = wd.nonSurgery;
+  const cmS = CM_SURGERY;
+  const cmAi = CM_AI;
+  const cmConfirmed: any[] = cmS.matchedFacilities || [];
+  const cmAmb: any[] = cmS.ambiguousNames || [];
+  const cmSeg = (n: number) => `${((n / cmS.namedEntities) * 100).toFixed(2)}%`;
+  const aiResolved: any[] = cmAi.resolvedByRegion || [];
+  const aiAmb: any[] = cmAi.ambiguousNames || [];
+  const cmSnap: any = CM.snapshotCap || {};
+  const cmHomonymTable: any[] = cmAi.homonymTable || [];
 
   return (
     <div className="app-screen">
@@ -85,13 +95,13 @@ export default function EvidencePage() {
           </div>
           <div className="stat-sheet red">
             <span className="ss-n">{s5.namedAnswers}<small>/{s5.N}편</small></span>
-            <span className="ss-l">이번 주 <b>답변 본문</b>에 재활 시설 이름이 나온 답 · AI가 이름을 부른 병원 {s5.distinctEntities}곳 중 ‘재활’ {s5.rehabNamedDistinct}곳</span>
-            <span className="ss-s">0.0% · {s5.entityMentions}회 언급 중 0회</span>
+            <span className="ss-l">이번 주 <b>답변 본문</b>에 재활 시설 이름이 나온 답 · AI가 이름을 부른 고유 엔티티 {s5.distinctEntities}곳 중 ‘재활’ {s5.rehabNamedDistinct}곳</span>
+            <span className="ss-s">하지만 심평원 ‘재활의학과’ 등재 확인 <b>{cmS.matchedSingle}곳</b> (단일 명칭 일치) → 반전 검증</span>
           </div>
           <div className="stat-sheet">
             <span className="ss-n">{wd.any}<small>/{wd.N}편</small></span>
             <span className="ss-l">질문 15개로 넓히면 재활을 말한 답 — 그러나 <b>답변 본문</b>에 재활 시설 이름이 나온 답은 <b className="red">{wd.named}편</b></span>
-            <span className="ss-s">{pctText(wd.any, wd.N)} 언급 → {pctText(wd.named, wd.N)} 이름 (병원 198곳 중 4곳, 2.0%)</span>
+            <span className="ss-s">{pctText(wd.any, wd.N)} 언급 → {pctText(wd.named, wd.N)} 이름 (병원 {wd.distinctEntities}곳 중 4곳, {pctText(4, wd.distinctEntities)})</span>
           </div>
           <div className="stat-sheet slate">
             <span className="ss-n">
@@ -242,7 +252,8 @@ export default function EvidencePage() {
                     <th scope="row">
                       <a href={GR.question(q.slug)} target="_blank" rel="noopener noreferrer">
                         {q.text} ↗
-                      </a>
+                      </a>{' '}
+                      <Link to={`/q/${q.slug}/`}>질문 페이지 →</Link>
                     </th>
                     <td>
                       {q.재활} / {q.answers}편
@@ -296,7 +307,7 @@ export default function EvidencePage() {
                 </li>
                 <li>
                   <b>중복 제거</b>: 같은 답변에서 같은 시설이 여러 번 나와도 답변 1편으로 세고, 여러 답변에 반복 언급된 시설은 시설
-                  이름 기준 고유 집합으로 1곳으로 셉니다. 수술 질문 5개 30편 → 0곳·0회, 15질문 90편 → 4곳·4회(198곳·462회 중).
+                  이름 기준 고유 집합으로 1곳으로 셉니다. 수술 질문 5개 30편 → 0곳·0회, 15질문 90편 → 4곳·4회({wd.distinctEntities}곳·{wd.entityMentions}회 중).
                 </li>
                 <li>
                   <b>주의</b>: 이름 기준 자동 판정이므로 이름에 ‘재활’이 없는 재활 시설(예: 일반 정형외과의 원내 재활센터)은 잡히지
@@ -401,7 +412,8 @@ export default function EvidencePage() {
                     <th scope="row">
                       <a href={GR.question(q.slug)} target="_blank" rel="noopener noreferrer">
                         {q.text} ↗
-                      </a>
+                      </a>{' '}
+                      <Link to={`/q/${q.slug}/`}>질문 페이지 →</Link>
                     </th>
                     <td>{q.answers}</td>
                     <td>{q.any}</td>
@@ -454,7 +466,7 @@ export default function EvidencePage() {
                 <BarRow label="답변 본문에 재활 시설 이름이 나온 답" count={wd.named} denom={90} tone="red" />
               </ul>
               <p className="ev-note">
-                이름을 댄 병원 198곳 · 462회 언급 중 ‘재활’ 시설은 <b>4곳 · 4회(고유 2.0% · 언급 0.9%)</b> — 연세밸런스재활의학과의원,
+                이름을 댄 고유 엔티티 {wd.distinctEntities}곳 · {wd.entityMentions}회 언급 중 ‘재활’ 시설은 <b>4곳 · 4회(고유 {pctText(4, wd.distinctEntities)} · 언급 {pctText(4, wd.entityMentions)})</b> — 연세밸런스재활의학과의원,
                 부평드림재활의학과의원, 굿본정형외과 재활의학과의원 을지로, 연세Y재활의학과의원.
               </p>
             </div>
@@ -906,6 +918,346 @@ export default function EvidencePage() {
           </div>
         </section>
 
+        {/* ---- breakthrough: '재활' name 0 vs actual 재활의학과 ---- */}
+        <section className="ev-sec" id="breakthrough">
+          <div className="sec-head">
+            <span className="sec-no">반전</span>
+            <div>
+              <h2>
+                “이름에 ‘재활’이 없으면, 정말 재활의학과도 없을까?” — {cmS.namedEntities}개를 심평원 {num(FAC_META.count)}곳과 대조했다
+              </h2>
+              <p className="sec-sub">
+                AI가 수술 질문 5개에서 이름으로 부른 고유 엔티티 {cmS.namedEntities}개(언급 {cmS.namedEntityMentions}회) 중 이름에 ‘재활’이 들어간 곳은{' '}
+                <b className="red">0곳</b>이었습니다. 그 {cmS.namedEntities}개를 심평원 「전국 병의원 및 약국 현황」({FAC_META.as_of} 기준)의 진료과목
+                ‘재활의학과’ 등재 의료기관 {num(FAC_META.count)}곳과 대조하니, 이름에 ‘재활’이 없어도 실제로 ‘재활의학과’를 둔 기관이
+                확인됐습니다. 과장하지 않기 위해 5가지로 나눠 셉니다 — 기관 식별 확인 · 단일 명칭 후보 · 동명 복수 후보 · 일치 없음 · 데이터 부족.
+              </p>
+            </div>
+          </div>
+
+          <div className="cm-hero">
+            <p className="cm-claim">
+              ‘재활’이라는 이름이 붙은 곳은 <b className="red">0곳</b> — 하지만 실제 ‘재활의학과’를 둔 곳은 확인 결과{' '}
+              <b className="good">{cmS.matchedSingle}곳</b> 있었다
+            </p>
+            <div
+              className="cm-bar"
+              role="img"
+              aria-label={`AI가 이름을 부른 고유 엔티티 ${cmS.namedEntities}개: 재활의학과 등재 단일 명칭 후보 ${cmS.matchedSingle}곳, 동명 복수 후보 ${cmS.ambiguousNameCount}개, 명칭 불일치 ${cmS.noNameMatch}개`}
+            >
+              <span className="cm-seg good" style={{ width: cmSeg(cmS.matchedSingle) }}>
+                <b>{cmS.matchedSingle}</b> 재활의학과 등재 확인
+              </span>
+              <span className="cm-seg warn" style={{ width: cmSeg(cmS.ambiguousNameCount) }} />
+              <span className="cm-seg muted" style={{ width: cmSeg(cmS.noNameMatch) }}>
+                <b>{cmS.noNameMatch}</b> 명칭 불일치
+              </span>
+            </div>
+            <ul className="cm-legend">
+              <li>
+                <i className="dot good" /> 단일 명칭 후보 = 심평원 ‘재활의학과’ 등재 기관과 이름이 1곳만 일치 <b>{cmS.matchedSingle}곳</b> (종별:{' '}
+                {Object.entries(cmS.matchedSingleLevels).map(([k, v]) => `${k} ${v}`).join(' · ')})
+              </li>
+              <li>
+                <i className="dot warn" /> 동명 복수 후보(주소 확인 필요) <b>{cmS.ambiguousNameCount}개</b> —{' '}
+                {cmAmb.map((a: any) => `${a.aiName}(심평원 ${a.candidates.length}곳 후보)`).join(', ')}
+              </li>
+              <li>
+                <i className="dot muted" /> 일치 없음 <b>{cmS.noNameMatch}개</b> — 예: {cmS.noMatchExamples.join(', ')}
+              </li>
+            </ul>
+          </div>
+
+          <h3 className="q-h2">세 지표는 분모가 다릅니다 — 합치지 않습니다</h3>
+          <div className="metric-abc">
+            <article className="abc-card">
+              <h3>A. 재활 관련 표현 언급 여부</h3>
+              <span className="abc-n">
+                {s5.any} / {s5.N}편
+              </span>
+              <span className="abc-den">분모: 수술 질문 5개 × AI 6곳 = 답 {s5.N}편</span>
+              4단어 통합(재활·물리치료·도수치료·운동치료) <b>{s5.any}/{s5.N}</b> ({pct1(s5.any, s5.N)}) · ‘재활’ 낱말만 <b>{s5.재활}/{s5.N}</b> (
+              {pct1(s5.재활, s5.N)}). 두 기준을 항상 병기하며, 차이 1건은 손목·손가락 질문의 ‘물리치료’ 언급입니다.
+            </article>
+            <article className="abc-card">
+              <h3>B. 기관명에 ‘재활’ 문자열 포함 여부</h3>
+              <span className="abc-n">
+                {cmS.namesWithRehabWord} / {cmS.namedEntities}개
+              </span>
+              <span className="abc-den">분모: AI가 이름을 부른 고유 엔티티 {cmS.namedEntities}개</span>
+              규칙: GenRank API가 답변에 붙인 엔티티 <b>이름 문자열에 ‘재활’이 포함</b>되는지만 봅니다. 같은 규칙으로 답변 본문에 ‘재활’ 시설명이
+              나온 답은 <b>{s5.namedAnswers}/{s5.N}편</b>입니다.
+            </article>
+            <article className="abc-card">
+              <h3>C. 해당 기관의 실제 ‘재활의학과’ 신고 여부</h3>
+              <span className="abc-n">
+                {cmS.matchedSingle} / {cmS.namedEntities}개
+              </span>
+              <span className="abc-den">분모: 같은 고유 엔티티 {cmS.namedEntities}개 (심평원 {num(FAC_META.count)}곳은 분모가 아님)</span>
+              공백 제거 이름 완전 일치로 심평원 ‘재활의학과’ 등재 목록(전국 {num(FAC_META.count)}곳 = 모집단 수)과 대조 → 단일 명칭 후보{' '}
+              {cmS.matchedSingle} · 동명 복수 후보 {cmS.ambiguousNameCount} · 일치 없음 {cmS.noNameMatch}.{' '}
+              <b>{num(FAC_META.count)}곳은 전국 모집단 크기이며 30답의 분모로 쓰지 않습니다.</b>
+            </article>
+          </div>
+
+          <p className="ev-k">판정 5분류 — 수술 질문 5개의 고유 엔티티 {cmS.namedEntities}개</p>
+          <div className="cm-class-grid">
+            <div className="cm-class id">
+              <b>{cmS.classification.identified}</b>
+              <span>기관 식별 확인 — 이름 + 지역·주소 문맥 일치</span>
+            </div>
+            <div className="cm-class cand">
+              <b>{cmS.classification.singleCandidate}</b>
+              <span>단일 명칭 후보 — 이름 1곳 일치, 지역 문맥 없음(확정 아님)</span>
+            </div>
+            <div className="cm-class amb">
+              <b>{cmS.classification.ambiguous}</b>
+              <span>동명 복수 후보 — {cmAmb.map((a: any) => `${a.aiName} · 후보 ${a.candidates.length}곳`).join(', ') || '없음'}</span>
+            </div>
+            <div className="cm-class none">
+              <b>{cmS.classification.noMatch}</b>
+              <span>일치 없음 — 심평원 재활의학과 목록에 같은 이름 없음</span>
+            </div>
+            <div className="cm-class ins">
+              <b>{cmS.classification.insufficient}</b>
+              <span>데이터 부족 — 판정에 필요한 소재·문맥 부족</span>
+            </div>
+          </div>
+          <p className="ev-note">
+            {cmS.classificationNote} ‘일치 없음’은 “재활의학과가 없다”는 뜻이 아닙니다. 이 목록은 심평원에 ‘재활의학과’가 등재된 기관만 담고 있어,
+            공식명이 다른 기관(예: 서울아산병원 → 재단법인아산사회복지재단 서울아산병원)은 여기서 잡히지 않습니다. 별칭 매칭으로 숫자를 부풀리지
+            않았습니다.
+          </p>
+
+          <div className="ev-split">
+            <div className="ev-box">
+              <p className="ev-k">검증 규칙 — 누구나 같은 숫자를 재현할 수 있게</p>
+              <ul className="limits">
+                <li>
+                  <b>정규화</b>: 이름에서 <b>공백만 제거</b>합니다(<code>norm(s) = re.sub(r'\s+', '', s)</code>). 별칭·괄호 제거·부분 일치는 하지
+                  않습니다.
+                </li>
+                <li>
+                  <b>AI 이름</b>: <code>data/snapshot/response_entities.json</code> — D0 원본 raw 응답 30편 각각에 붙은 <code>entities[]</code>를
+                  이름별로 집계한 전체 목록(고유 <b>{cmS.namedEntities}개</b> · 언급 <b>{cmS.namedEntityMentions}회</b>, 비의료 엔티티 ‘119’ 1개
+                  포함).
+                </li>
+                <li>
+                  <b>심평원</b>: <code>src/data/facilities.json</code> — 진료과목 ‘재활의학과’ 등재 {num(FAC_META.count)}곳(한방재활의학과 제외),{' '}
+                  <code>norm(기관명)</code> 완전 일치.
+                </li>
+                <li>
+                  <b>판정</b>: 이름이 1곳만 일치해도 지역·주소 문맥이 없으면 <b>단일 명칭 후보</b>(확정 아님) · 이름 + GenRank 지역·주소 문맥까지
+                  1곳으로 좁혀지면 <b>기관 식별 확인</b> · 같은 이름이 여러 곳이고 문맥으로 갈리지 않으면 <b>동명 복수 후보(주소 확인 필요)</b> ·
+                  이름이 목록에 없으면 <b>일치 없음</b> · 문맥과 HIRA 소재지가 어긋나면 <b>데이터 부족</b>.
+                </li>
+                <li>
+                  <b>재현</b>: <code>python3 scripts/build-crossmatch.py</code> → <code>src/data/crossmatch.json</code> · <code>npm test</code>가 같은
+                  수를 다시 계산해 검증합니다.
+                </li>
+              </ul>
+            </div>
+            <div className="ev-box" id="why-69-63">
+              <p className="ev-k red">69 vs 63 — 차이의 정확한 원인 (원본 raw로 확인)</p>
+              <p className="ev-p">
+                <b>69곳 · 164회는 오류가 아니라 전체 수치</b>입니다. D0 원본 raw의 응답 30편 각각에 붙은 <code>entities[]</code>를 모두 세면 164개
+                항목 · 고유 69개 이름입니다. 반면 <code>national_questions.json</code>의 <code>entities_this_week</code>는{' '}
+                <b>질문당 상위 20개 이름으로 잘라 저장</b>한 목록이라 63개 · 156회로 적게 잡힙니다. 다섯 수술 질문 중 네 개는 20개 이하라
+                같았고,{' '}
+                <b>
+                  ‘{cmSnap.surgery?.affectedQuestion?.text}’
+                </b>{' '}
+                질문만 raw {cmSnap.surgery?.affectedQuestion?.rawNames}개 · {cmSnap.surgery?.affectedQuestion?.rawMentions}회 → 저장{' '}
+                {cmSnap.surgery?.affectedQuestion?.storedNames}개 · {cmSnap.surgery?.affectedQuestion?.storedMentions}회로 잘렸습니다. 잘린 이름은{' '}
+                {(cmSnap.surgery?.affectedQuestion?.rawOnlyNames || []).map((x: any) => `${x.name}(${x.count})`).join(', ')}입니다.
+              </p>
+              <p className="ev-note">
+                고유 기준 차이 {cmSnap.surgery?.fullNames} − {cmSnap.surgery?.snapshotNames} = {cmSnap.surgery?.missingNameCount}개 이름 ·{' '}
+                {cmSnap.surgery?.fullMentions} − {cmSnap.surgery?.snapshotMentions} = {cmSnap.surgery?.missingMentions}회. 잘린 6개 중
+                ‘가톨릭대학교 은평성모병원’은 심평원 ‘재활의학과’ 등재 기관과 일치해, 단일 명칭 후보가 20곳 → {cmS.matchedSingle}곳으로 늘었습니다.
+                지운 기관도, 지어낸 기관도 없습니다. 같은 방식으로 15질문은 전체 {wd.distinctEntities}곳 · {wd.entityMentions}회 vs 상한 목록{' '}
+                {cmSnap.wide?.snapshotNames}곳 · {cmSnap.wide?.snapshotMentions}회(차이 {cmSnap.wide?.missingNameCount}개 이름 ·{' '}
+                {cmSnap.wide?.missingMentions}회)입니다.
+              </p>
+            </div>
+          </div>
+
+          <div className="ev-split" style={{ marginTop: 14 }}>
+            <div className="ev-box">
+              <p className="ev-k">단일 명칭 후보 — 심평원 ‘재활의학과’ 등재가 이름으로 확인된 {cmS.matchedSingle}곳</p>
+              <div className="tbl-wrap">
+                <table className="tbl narrow cm-tbl">
+                  <caption>
+                    AI가 수술 질문 5개에서 이름으로 부른 곳 중 심평원 ‘재활의학과’ 등재 기관과 공백 제거 이름이 1곳만 일치한 기관
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">AI가 부른 이름 (전부 ‘재활’ 없음)</th>
+                      <th scope="col">종별</th>
+                      <th scope="col">지역</th>
+                      <th scope="col">주소</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {cmConfirmed.map((f: any) => (
+                      <tr key={f.name}>
+                        <th scope="row">{f.name}</th>
+                        <td>{f.l}</td>
+                        <td>
+                          {f.s} {f.g}
+                        </td>
+                        <td>{f.a}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="ev-note">
+                이름에 ‘재활’이 하나도 없는데 심평원에 ‘재활의학과’가 등재된 기관입니다. 전국 질문이라 지역·주소 문맥이 없어 ‘단일 명칭
+                후보’로 두었습니다 — 방문 전 전화로 재활의학과 진료·수술 후 재활 프로그램 운영 여부를 확인하세요.
+              </p>
+            </div>
+            <div className="ev-box">
+              <p className="ev-k">
+                확정하지 않은 것 — 동명 복수 후보 {cmS.ambiguousNameCount}개 · 일치 없음 {cmS.noNameMatch}개 · 데이터 부족{' '}
+                {cmS.classification.insufficient}개
+              </p>
+              {cmAmb.map((a: any) => (
+                <div key={a.aiName} className="cm-amb">
+                  <p className="ev-p">
+                    <b>{a.aiName}</b> — 심평원에 같은 이름이 {a.candidates.length}곳 있어{' '}
+                    <span className="fac-ai amb">동명 복수 후보(주소 확인 필요)</span>
+                  </p>
+                  <ul className="limits">
+                    {a.candidates.map((c: any) => (
+                      <li key={c.a}>
+                        {c.l} · {c.s} {c.g} · {c.a}
+                        {c.t ? ` · ${c.t}` : ''}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+              <p className="ev-p" style={{ marginTop: 10 }}>
+                일치 없음 {cmS.noNameMatch}개는 확정하지 않았습니다. 예를 들어 서울아산병원은 심평원 등재명이 ‘재단법인아산사회복지재단
+                서울아산병원’처럼 법인명이 붙어 있어 공백 제거 완전 일치로는 잡히지 않습니다. 별칭·법인명 매칭을 하면 숫자가 커질 수 있지만,
+                부풀리지 않기 위해 하지 않았습니다.
+              </p>
+              <p className="ev-note">일치 없음 예: {cmS.noMatchExamples.join(', ')}</p>
+            </div>
+          </div>
+
+          <div className="ev-split" style={{ marginTop: 14 }}>
+            <div className="ev-box">
+              <p className="ev-k">AI 기록 이름 일치 {cmAi.rowsBefore}행 → 5분류 (동명 {cmAi.homonymRowsBefore}행 재검증 포함)</p>
+              <div className="cm-class-grid">
+                <div className="cm-class id">
+                  <b>{cmAi.classification.identified}</b>
+                  <span>기관 식별 확인</span>
+                </div>
+                <div className="cm-class cand">
+                  <b>{cmAi.classification.singleCandidate}</b>
+                  <span>단일 명칭 후보</span>
+                </div>
+                <div className="cm-class amb">
+                  <b>{cmAi.classification.ambiguous}</b>
+                  <span>동명 복수 후보</span>
+                </div>
+                <div className="cm-class none">
+                  <b>{cmAi.classification.noMatch}</b>
+                  <span>일치 없음(지역 불일치 제외)</span>
+                </div>
+                <div className="cm-class ins">
+                  <b>{cmAi.classification.insufficient}</b>
+                  <span>데이터 부족</span>
+                </div>
+              </div>
+              <p className="ev-p">
+                GenRank.com 저장 데이터의 재활 시설 이름 {cmAi.aiNamesAll}개 중 심평원 ‘재활의학과’ 목록과 공백 제거 이름이 맞은 것은{' '}
+                {cmAi.matchedNames}개 이름 · {cmAi.rowsBefore}행이었습니다. 그중 동명 기관 {cmAi.homonymNamesBefore}개 이름(
+                {cmAi.homonymRowsBefore}행)은 지역 문맥으로 1곳만 남는 {cmAi.resolvedByRegion.length}개 이름만 ‘기관 식별 확인’으로 남기고, 지역과
+                맞지 않는 {cmAi.removedFalseRows}행은 ‘일치 없음(제외)’으로 돌렸습니다. 단독 일치 이름 중 지역 문맥까지 맞는 56행은 ‘기관 식별
+                확인’, 지역 문맥이 없는 10행은 ‘단일 명칭 후보’, 지역이 어긋난 1행(온트재활의학과의원)은 ‘데이터 부족’입니다. 동명 기관을
+                지역·주소 없이 자동 확정한 행은 0행입니다.
+              </p>
+              <Link className="btn small" to="/facilities/?type=ai">
+                /facilities/에서 AI 기록 행 보기 →
+              </Link>
+            </div>
+            <div className="ev-box">
+              <p className="ev-k">지역 문맥으로 확인한 동명 기관 {cmAi.resolvedByRegion.length}개 · 데이터 부족 {cmAi.insufficient.length}행</p>
+              <ul className="limits">
+                {aiResolved.map((r: any) => (
+                  <li key={r.name}>
+                    <b>{r.name}</b> ← GenRank 지역 ‘{r.regionName}’ → {r.chosen.s} {r.chosen.g} {r.chosen.l} (후보 {r.candidateCount}곳 중 1곳)
+                  </li>
+                ))}
+              </ul>
+              {aiAmb.map((a: any) => (
+                <p key={a.name} className="ev-note">
+                  <span className="fac-ai amb">동명 복수 후보(주소 확인 필요)</span> {a.name} —{' '}
+                  {a.candidates.map((c: any) => `${c.s} ${c.g} ${c.l}`).join(' / ')} ({a.candidates.length}곳)
+                </p>
+              ))}
+              {(cmAi.insufficient || []).map((x: any) => (
+                <p key={x.name} className="ev-note">
+                  <span className="fac-ai ins">데이터 부족</span> {x.name} — {x.reason} (GenRank 지역{' '}
+                  {(x.regionContext || []).map((c: any) => c.name || c).join(', ')} · 심평원 {x.hira.s} {x.hira.g})
+                </p>
+              ))}
+            </div>
+          </div>
+
+          <div className="ev-box" id="homonym-table" style={{ marginTop: 14 }}>
+            <p className="ev-k">
+              동명 기관 27행 전수 점검표 ({cmAi.homonymNamesBefore}개 이름 · {cmAi.homonymRowsBefore}행) — 지역·주소 문맥 없이 자동 확정 0행
+            </p>
+            <div className="tbl-wrap">
+              <table className="tbl narrow cm-tbl">
+                <caption>
+                  이름이 같은 심평원 기관 27행 각각을 GenRank 지역 문맥(시·도·시·군·구)과 대조한 결과. 문맥이 1곳으로 좁힌 7행만 ‘기관 식별 확인’,
+                  문맥이 없는 4행은 ‘동명 복수 후보(주소 확인 필요)’, 지역이 맞지 않는 16행은 ‘일치 없음(지역 불일치 제외)’.
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">이름</th>
+                    <th scope="col">심평원 소재 · 종별</th>
+                    <th scope="col">주소</th>
+                    <th scope="col">GenRank 지역 문맥</th>
+                    <th scope="col">판정</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {cmHomonymTable.map((r: any, i: number) => (
+                    <tr key={`${r.name}-${r.s}-${r.g}-${i}`}>
+                      <th scope="row">{r.name}</th>
+                      <td>
+                        {r.s} {r.g} · {r.l}
+                      </td>
+                      <td>{r.a}</td>
+                      <td>
+                        {r.regionContext && r.regionContext.length
+                          ? r.regionContext.map((c: any) => `${c.name}(${c.sido})`).join(', ')
+                          : '없음(부위 질문·순위표)'}
+                      </td>
+                      <td className={r.result === '기관 식별 확인' ? 'hot' : r.result.startsWith('동명') ? '' : 'zero'}>{r.result}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="ev-box" style={{ marginTop: 14 }}>
+            <p className="ev-k">미측정 — 합성하지 않은 것 (Discovery #2)</p>
+            <p className="ev-p">
+              같은 주·같은 질문 조건에서 ‘재활의학과 보유 여부’별로 AI 언급률을 비교하는 동일 조건 대조군 데이터는 저장된 GenRank.com 스냅샷에
+              없습니다. 이 비교는 <b>미측정</b>으로 표시하며, 어떤 추정치·합성 데이터도 만들어 넣지 않았습니다. 새 에디션에서 같은 조건의 비교
+              데이터가 확보되면 그때 추가합니다.
+            </p>
+          </div>
+        </section>
+
         {/* ---- public data: HIRA rehabilitation facility directory ---- */}
         <section className="ev-sec" id="public-data">
           <div className="sec-head">
@@ -953,8 +1305,9 @@ export default function EvidencePage() {
                   시·도
                 </li>
                 <li>
-                  GenRank.com 저장 데이터(지역·부위 질문 엔티티 기록·순위표)에 이름이 오른 재활 시설과 기관명이 일치(공백 제거)하는 곳:{' '}
-                  <strong>{num(FAC_META.aiMatched)}곳</strong> — 이는 AI 답변 본문 언급이 아닙니다.
+                  GenRank.com 저장 데이터(지역·부위 질문 엔티티 기록·순위표)의 재활 시설 이름과 기관명이 공백 제거 후 완전 일치하는 곳:{' '}
+                  <strong>확정 {num(FAC_META.aiMatched)}곳 + 동명 복수 후보 {num(FAC_META.aiAmbiguousRows)}행</strong> — 이는 AI 답변 본문 언급이 아닙니다
+                  (<Link to="/evidence/#breakthrough">94행 → 동명 27행 재검증</Link>).
                 </li>
                 <li>물리치료실 병상을 1개 이상 신고한 기관: {num(FAC_META.bedsPositive)}곳</li>
               </ul>

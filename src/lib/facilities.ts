@@ -25,6 +25,12 @@ export const FAC_TYPE_OPTIONS: { id: string; label: string; short: string; test:
   { id: 'nursing', label: '요양병원', short: '요양병원', test: (f) => f.l === '요양병원' },
   { id: 'specialized', label: '전문병원 지정', short: '전문병원', test: (f) => Array.isArray(f.sp) && f.sp.length > 0 },
   { id: 'beds', label: '물리치료실 병상 보유', short: '물리치료실 병상', test: (f) => Number(f.b) > 0 },
+  {
+    id: 'ai',
+    label: 'AI 기록 이름 일치 (식별·후보·복수·부족)',
+    short: 'AI 기록',
+    test: (f) => f.ai === 1 || f.ai === 2 || f.ai === 3,
+  },
 ];
 
 // 전문병원 지정 분야 중 근골격계 재활과 직접 관련된 분야 (지정 기관만 해당)

@@ -6,6 +6,8 @@ import RegionPage from './pages/RegionPage';
 import RegionsIndex from './pages/RegionsIndex';
 import EvidencePage from './pages/EvidencePage';
 import FacilityPage from './pages/FacilityPage';
+import QuestionPage from './pages/QuestionPage';
+import { questionBySlug } from './lib/crossmatch';
 import NotFound from './pages/NotFound';
 
 function Routes() {
@@ -23,6 +25,11 @@ function Routes() {
   if (m) {
     const region = regionBySlug(m[1]);
     if (region) return <RegionPage region={region} />;
+  }
+  m = path.match(/^\/q\/([a-z0-9-]+)$/);
+  if (m) {
+    const question = questionBySlug(m[1]);
+    if (question) return <QuestionPage q={question} />;
   }
   return <NotFound />;
 }

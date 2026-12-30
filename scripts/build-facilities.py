@@ -54,7 +54,7 @@ META = {
         "2026-09-30 기준 분기 추출 자료입니다. 개원·폐업·전화번호·진료시간은 그 뒤 달라졌을 수 있어 방문 전 기관에 전화로 확인해야 합니다.",
         "부위(무릎·어깨·척추 등)별 세부 전문 분야는 이 공공데이터에 없습니다. ‘전문병원 지정 분야’는 지정받은 소수 기관에만 있는 항목입니다.",
         "‘과목별 전문의수’는 공공데이터 신고값으로, 재활의학과 전문의가 있어도 0으로 기재된 기관이 많아 필터로 쓰지 않았습니다.",
-        "AI(GenRank.com) 기록 대조 표시는 기관 이름 문자열의 정규화 일치 기준입니다. 이름이 비슷한 다른 기관을 섞을 수 있습니다.",
+        "AI(GenRank.com) 기록 대조 표시는 기관 이름 문자열을 공백 제거 후 완전 일치로 비교합니다. 같은 이름의 기관이 여러 곳이면 GenRank 지역 문맥(시·도/시·군·구)으로 1곳만 남을 때만 확정(ai=1)하고, 갈리지 않으면 ‘복수 후보(주소 확인 필요)’(ai=2)로 표시합니다. 별칭·법인명 차이는 일치로 보지 않습니다.",
         "한방재활의학과(한의원·한방병원)는 제외했습니다. 이 앱은 수술 후 양방 재활의학과 진료를 다룹니다.",
     ],
 }
@@ -167,26 +167,35 @@ def norm_name(s: str) -> str:
     return re.sub(r"\s+", "", s or "")
 
 
-def ai_rehab_names():
-    """Rehab-facility names that appear in GenRank.com stored data (name string only)."""
+def ai_rehab_sources():
+    """GenRank.com stored-data rehab names → list of source tuples.
+
+    ('region', slug) carries a region context used to disambiguate homonym clinics.
+    Names are keyed by norm_name (whitespace removed) — the same rule as build-crossmatch.py.
+    """
+    src = collections.defaultdict(list)
     if not APP_DATA.exists():
-        return set()
+        return src
     d = json.loads(APP_DATA.read_text(encoding="utf-8"))
-    names = set()
+
+    def add(n, item):
+        if n and item not in src[norm_name(n)]:
+            src[norm_name(n)].append(item)
+
     for r in d.get("regions", []):
         for n in r.get("namedRehab") or []:
-            names.add(n)
+            add(n, ("region", r["slug"]))
     for b in d.get("bodyParts", []):
         for q in b.get("questions", []):
             for n in q.get("namedRehab") or []:
-                names.add(n)
+                add(n, ("body", q["slug"]))
             for e in q.get("topEntities") or []:
                 if "재활" in e.get("name", ""):
-                    names.add(e["name"])
+                    add(e["name"], ("bodyTop", q["slug"]))
     for k, rk in (d.get("rankings") or {}).items():
         for e in rk.get("rehab") or []:
-            names.add(e.get("name", ""))
-    return names
+            add(e.get("name", ""), ("rank", k))
+    return src
 
 
 # 시·도 → 앱 지역(72곳) 매칭 규칙. (hira_sido, sigungu prefix or '')
@@ -248,8 +257,7 @@ def main():
         if s["진료과목코드명"] == "재활의학과":
             rehab[s["암호화요양기호"]].append(s)
 
-    ai_names = {norm_name(n) for n in ai_rehab_names() if n}
-    ai_matched = 0
+    ai_src = ai_rehab_sources()
     items = []
     for yk, rows in rehab.items():
         h = hby.get(yk)
@@ -261,8 +269,6 @@ def main():
         beds = int(f.get("물리치료실병상수") or 0)
         sp = spec_by.get(yk, [])
         specialist = sum(int(x.get("과목별 전문의수") or 0) for x in rows)
-        ai = 1 if norm_name(h["요양기관명"]) in ai_names else 0
-        ai_matched += ai
         try:
             x, y = round(float(h["좌표(X)"]), 6), round(float(h["좌표(Y)"]), 6)
         except (ValueError, KeyError):
@@ -280,13 +286,54 @@ def main():
                 "h": (h["병원홈페이지"] or "").strip(),
                 "b": beds,
                 "sp": sp,
-                "ai": ai,
+                "ai": 0,
                 "sd": specialist,
             }
         )
 
     level_order = {"상급종합": 0, "종합병원": 1, "병원": 2, "요양병원": 3, "한방병원": 4, "정신병원": 5, "의원": 6}
     items.sort(key=lambda it: (level_order.get(it["l"], 9), it["s"], it["g"], it["n"]))
+
+    # ---- AI 기록 이름 일치 + 동명 기관 해소 (build-crossmatch.py와 같은 규칙) ----
+    # 규칙: 공백 제거 후 이름 완전 일치 → 심평원 기관이 1곳이면 확정(air='name').
+    # 여러 곳이면 GenRank 지역 문맥(시·도/시·군·구)으로 1곳만 남을 때만 확정(air='region'),
+    # 아니면 ai=2(air='homonym') '복수 후보(주소 확인 필요)'.
+    region_rule = {}
+    if APP_DATA.exists():
+        d_app = json.loads(APP_DATA.read_text(encoding="utf-8"))
+        for r in d_app.get("regions", []):
+            region_rule[r["slug"]] = app_region_rule(r)
+    by_ai_name = collections.defaultdict(list)
+    for i, it in enumerate(items):
+        by_ai_name[norm_name(it["n"])].append(i)
+    flag = {}
+    for name, idxs in by_ai_name.items():
+        if name not in ai_src:
+            continue
+        if len(idxs) == 1:
+            flag[idxs[0]] = (1, "name")
+            continue
+        hit_idx = set()
+        for kind, slug in ai_src[name]:
+            if kind != "region" or slug not in region_rule:
+                continue
+            hs, pref = region_rule[slug]
+            for i in idxs:
+                if items[i]["s"] == hs and (pref == "" or items[i]["g"].startswith(pref)):
+                    hit_idx.add(i)
+        if len(hit_idx) == 1:
+            flag[next(iter(hit_idx))] = (1, "region")
+        else:
+            for i in idxs:
+                flag[i] = (2, "homonym")
+    for i, it in enumerate(items):
+        v = flag.get(i)
+        it["ai"] = v[0] if v else 0
+        if v:
+            it["air"] = v[1]
+    ai_matched = sum(1 for it in items if it["ai"] == 1)
+    ai_ambiguous_rows = sum(1 for it in items if it["ai"] == 2)
+    ai_ambiguous_names = len({norm_name(it["n"]) for it in items if it["ai"] == 2})
 
     by_level = collections.Counter(it["l"] for it in items)
     by_sido = collections.Counter(it["s"] for it in items)
@@ -318,7 +365,11 @@ def main():
             "bySido": {s: by_sido.get(s, 0) for s in sido_order if by_sido.get(s)},
             "specialties": dict(spec_counts.most_common()),
             "aiMatched": ai_matched,
-            "aiMatchNote": "GenRank.com 저장 데이터(지역 질문 엔티티 기록·부위 질문 엔티티 기록·순위표)에 이름이 오른 재활 시설과 정규화 이름이 일치하는 기관",
+            "aiAmbiguousRows": ai_ambiguous_rows,
+            "aiAmbiguousNames": ai_ambiguous_names,
+            "aiMatchedNames": len({norm_name(it["n"]) for it in items if it["ai"] >= 1}),
+            "aiRule": "GenRank.com 저장 데이터의 재활 시설 이름과 기관명을 공백 제거 후 완전 일치로 비교. 같은 이름의 심평원 기관이 여러 곳이면 GenRank 지역(시·도/시·군·구) 문맥으로 1곳만 남을 때만 확정(ai=1, air=region). 문맥으로 갈리지 않으면 ai=2(air=homonym) — ‘복수 후보(주소 확인 필요)’.",
+            "aiMatchNote": "확정(ai=1): 이름 단독 일치 또는 지역 대조로 1곳 확정 %d곳 · 동명 복수 후보(ai=2): %d행(이름 %d개, 주소 확인 필요) — AI 답변 본문 언급 아님" % (ai_matched, ai_ambiguous_rows, ai_ambiguous_names),
             "bedsPositive": sum(1 for it in items if it["b"] > 0),
             "sidoOrder": sido_order,
         },
@@ -328,7 +379,8 @@ def main():
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"wrote {OUT} ({OUT.stat().st_size / 1024:.1f} KB) · facilities={len(items)} · aiMatched={ai_matched}")
+    print(f"wrote {OUT} ({OUT.stat().st_size / 1024:.1f} KB) · facilities={len(items)} · aiMatched={ai_matched} · aiAmbiguousRows={ai_ambiguous_rows}")
+    print("다음 단계: python3 scripts/build-crossmatch.py (교차대조·질문 인덱스 갱신)")
     print("byLevel:", dict(by_level))
     print("specialties:", dict(spec_counts))
     print("sgg:", {s: len(v) for s, v in sgg.items()})

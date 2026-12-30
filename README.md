@@ -6,11 +6,52 @@
 - 공모전: GenRank.com 개발·영상 공모전 2027 — 개발 트랙 출품작
 - 데이터: **GenRank.com API v2** · 에디션 **2026-12-27** · 방법론 **7.3** · 언어 `ko`
 - 화면 표기: 모든 데이터 블록에 `출처: GenRank.com · 측정 주 2026-12-27 (방법론 7.3)` 병기
-- 배포 형태: **정적 사이트(SSG) + 선택적 서버 프록시** — 83개 정적 라우트. 브라우저는 GenRank API를 직접 호출하지 않음(CORS 없음·키 노출 방지). 서버 프록시(`scripts/live-server.mjs`)가 있으면 LIVE API, 없으면 저장된 스냅샷으로 SNAPSHOT FALLBACK 배지 표시
-- 버전: **v2.0 (feat/v2.0)** — GenRank.com API v2 라이브 상태 배지·주간 갱신 워크플로 + 건강보험심사평가원 공공데이터 기반 **지역별 재활·물리치료 기관 찾기** 추가 (main은 v1.2.1 그대로)
+- 배포 형태: **정적 사이트(SSG) + 선택적 서버 프록시** — 114개 정적 라우트(질문별 근거 31개 포함). 브라우저는 GenRank API를 직접 호출하지 않음(CORS 없음·키 노출 방지). 서버 프록시(`scripts/live-server.mjs`)가 있으면 LIVE API, 없으면 저장된 스냅샷으로 SNAPSHOT FALLBACK 배지 표시.
+- 버전: **v2.1 (feat/v2.1-genrank)** — GPT 팀장 감사 P0·P1 패치: ‘재활’ 이름 0곳 vs 실제 재활의학과 21곳 반전 검증(5분류) · 69 vs 63 원인 해소 · 세 지표 분모 분리 · 질문별 정적 페이지 `/q/<slug>/` 31개 · 페이지별 OG 이미지 42개 · 빌드 버전·커밋 SHA 푸터 표시. (main은 v1.2.1, feat/v2.0은 fa55b41 그대로)
 
 > 이 앱은 진단·치료 처방이 아닌 **재활 준비 정보**입니다. 응급 상황은 119, 수술·재활 결정은 담당 의사와 상의하세요.
 
+
+---
+
+## ★ v2.1 (feat/v2.1-genrank) — GPT 팀장 감사 P0·P1 패치 + 반전 발견 검증 (2026-12-30)
+
+기준 커밋 `fa55b41`(feat/v2.0)에서 분기한 **`feat/v2.1-genrank`** 브랜치 작업입니다. `feat/v2.0`(fa55b41)·`main`(22b91a6)은 그대로, `gh-pages` 배포·공모전 재제출 없음.
+
+### P0-1 — 주간 상태 확인: API 상태 확인 시각 ≠ 분석 측정 주차
+- `genrank-live.json`에 두 필드를 분리 저장: `api_status_checked_at_label`(API 상태를 확인한 시각) vs `analyzed_edition.week_start`(화면에 표시되는 수치의 측정 주차) + `api_latest_edition`.
+- 실패하면 기존 `genrank-live.json`을 건드리지 않고 `data/live/last-error.json`만 남겨 마지막 정상 데이터를 유지합니다(`previous_committed_data_kept: true`).
+- **⚠️ 워크플로 활성화 상태: 아직 ACTIVE 아님.** GitHub 연결 앱(OAuth)에 `workflows` 쓰기 권한이 없어 `.github/workflows/` 파일을 이 커밋으로 푸시할 수 없습니다. 템플릿은 `docs/weekly-refresh.workflow.yml`에 있으며, 활성화는 **사람이 GitHub 웹 UI에서**: ① Add file → Create new file → 경로 `.github/workflows/weekly-refresh.yml`에 템플릿 내용 붙여넣기 → commit ② Settings → Secrets and variables → Actions → New repository secret `GENRANK_API_KEY` 추가. 그 전까지는 활성화된 것처럼 표기하지 않습니다.
+
+### P0-2 — 세 지표, 분모를 섞지 않음
+| 지표 | 정의 | 수치 | 분모 |
+|---|---|---|---|
+| **A. 재활 관련 표현 언급** | 응답 원문에 4단어 통합(재활·물리치료·도수치료·운동치료) / ‘재활’ 단어만 | **25/30** (83.3%) · **24/30** (80.0%) — 둘 다 병기 | 수술 답 30편 |
+| **B. 기관명에 ‘재활’ 문자열 포함** | API 엔티티 이름 문자열에 ‘재활’ 포함 (규칙 공개) | **0/69** (본문에 ‘재활’ 시설명 나온 답 0/30) | AI가 부른 고유 엔티티 69개 |
+| **C. 실제 ‘재활의학과’ 신고 여부** | 심평원 재활의학과 등재 목록(7,501곳)과 공백 제거 이름 완전 일치 | **21/69** 단일 명칭 후보 · 동명 복수 후보 1 · 일치 없음 47 | 같은 엔티티 69개 — **7,501곳은 전국 모집단 수이며 30답의 분모가 아님** |
+
+### P0-3 — 엄격한 5분류 (지역·주소 없는 동명 자동 확정 0행)
+- 수술 5질문 고유 엔티티 **69개**: 기관 식별 확인 0 · 단일 명칭 후보 **21** · 동명 복수 후보 **1**(우리들병원, HIRA 4곳) · 일치 없음 **47** · 데이터 부족 0. (전국 질문에는 지역·주소 문맥이 없어 21곳도 ‘단일 명칭 후보’)
+- AI 기록 이름 일치 **94행**(75개 이름, 동명 8개 이름·27행) → **기관 식별 확인 63**(동명 지역해소 7 + 지역 일치 단독 56) · **단일 명칭 후보 10** · **동명 복수 후보 4**(서울본재활의학과의원×4) · **일치 없음 16**(지역 불일치 제외) · **데이터 부족 1**(온트재활의학과의원: GenRank 강남구 vs HIRA 서초구).
+- 27행 전수 점검표를 `/evidence/#homonym-table`에 공개. `/facilities/` 배지: `AI 기록 · 기관 식별 확인` / `AI 기록 · 단일 명칭 후보` / `동명 복수 후보(주소 확인 필요)` / `데이터 부족(확인 필요)`.
+
+### P0-4 — 69 vs 63 원인 (원본 raw로 확인, 병원 삭제·추가 0)
+- **69곳·164회 = 전체 수치**: D0 원본 raw 응답 30편 각각의 `entities[]`를 모두 센 값(164항목·고유 69). `data/snapshot/response_entities.json`으로 커밋.
+- **63곳·156회 = 질문당 상위 20개 상한 목록**: `national_questions.json`의 `entities_this_week`는 질문당 20개 이름만 저장. 5질문 중 4개는 같았고 **무릎 인공관절 수술 질문만 raw 28개·41회 → 저장 20개·33회**로 잘려 6개 이름·8회가 빠짐(가톨릭대학교 은평성모병원, 건국대병원, 국민건강보험 일산병원, 부평힘찬병원, 인천사랑병원, 한림대동탄병원 + 다른 질문에도 있던 국제바로병원·분당서울대학교병원).
+- 잘린 ‘가톨릭대학교 은평성모병원’이 심평원 재활의학과 등재 기관과 일치해 확인 수가 20 → **21곳**으로 늘었습니다. 15질문도 전체 **198/462** vs 상한 목록 172/422(차이 26개·40회).
+
+### P0-5 — 빌드 버전·커밋 SHA 푸터/상태 표시
+- `scripts/build-info.mjs` → `src/data/build-info.json`(버전 2.1.0 · commit SHA · 브랜치 · 빌드 시각 KST). 모든 페이지 푸터에 `v2.1.0 · <shortSha> (branch) · 빌드 시각 · 커밋 링크`.
+
+### P1 — 질문별 정적 페이지·페이지별 OG 이미지
+- `/q/<slug>/` **31개**(수술 5질문 포함 전국 질문 31) — 홈 반전 블록·근거 페이지 표에서 링크, sitemap 31 URL 추가(총 114 라우트).
+- **Discovery #1**: 수술 질문 페이지에 상호작용 탐색기 — ① AI 언급 기관 → ② 이름에 ‘재활’ 포함 여부 → ③ 심평원 진료과 대조 결과 → ④ 사용자 확인 필요 사항(필터 + 동명 후보 펼치기).
+- **Discovery #2**: 동일 조건 대조군(재활의학과 보유 여부별 AI 언급률) 데이터가 스냅샷에 없어 **미측정**으로 표시(합성 데이터 0).
+- 페이지별 OG PNG **42개**(홈·기관찾기·근거·지역 + 부위 7 + 질문 31, `1200×630`, Pillow + Noto CJK, `scripts/build-og.py`) → `scripts/prerender.mjs`가 라우트별 `og:image` 연결.
+
+### v2.1 검증 (2026-12-30)
+- `npm run typecheck` 통과 · `npm test` **120/120** (69/63 재현·상한 차이, 21/1/47 대조, 94행 5분류, 동명 27행 표, 동명 무단 확정 0, 질문 31 라우트, OG 42개 1200×630, 빌드 SHA 푸터) · `npm run build` 114 라우트 · `npm run build:pages` 성공(BASE_PATH=/surgery-next/).
+- 재현: `python3 scripts/build-facilities.py --download` → `python3 scripts/build-crossmatch.py` → `python3 scripts/build-og.py` → `node scripts/build-info.mjs` → `npm run build`.
 
 ---
 
@@ -44,7 +85,7 @@ v1.2.1이 GenRank Round 1에서 **47.2 / 80**(Claude 36 · GPT 52 · Gemini 51 �
 | `scripts/fetch_genrank.mjs` | `GET /runs?language=ko&weeks=2` · `GET /categories/services-health-orthopedics/rankings?language=ko&limit=3` · `/categories/services-health-spine/rankings?language=ko&limit=1` · `/categories/places-healthcare/rankings?language=ko&limit=1` → 에디션·방법론·총수·Top3를 스냅샷(`src/data/app-data.json`)과 비교, `new_edition_available`·`snapshot.differences` 기록. 실패 시 이전 커밋 파일은 그대로 두고 `data/live/last-error.json` 기록 후 exit 1. |
 | `scripts/live-server.mjs` | 정적 `dist/` 서빙 + `GET /api/genrank/status`(서버가 `GENRANK_API_KEY`로 정형외과 rankings 1콜). 응답: `ok`, `checked_at_label`, `edition`, `live.orthopedics_total/top3`, `snapshot.matches`, `api_calls: 1`. 키 미설정 `503 NO_KEY`. |
 | 상태 배지 | `LIVE API`(프록시 200·`ok:true`) / `SNAPSHOT FALLBACK`(프록시 없음=정적 배포, `genrank-live.json`의 실제 API 확인 시각·에디션 표시) / `API ERROR`(401·429·503·타임아웃·네트워크, 코드·메시지 + 스냅샷 유지). 지어낸 응답은 표시하지 않습니다. |
-| 주간 갱신 | `.github/workflows/weekly-refresh.yml` — 매주 월요일 03:00 UTC(12:00 KST) + 수동 `workflow_dispatch`. `GENRANK_API_KEY` 시크릿이 없으면 **아무것도 내려받지 않고** 안내 notice만 남기고 종료. 성공 시 `public/data/genrank-live.json`·`src/data/genrank-live.json`이 바뀐 경우에만 커밋. **설치 참고:** Pickle GitHub 연결 앱에 `workflows` 쓰기 권한이 없어 이 파일은 `feat/v2.0` 푸시에 포함되지 않았습니다. 같은 파일을 저장소 **`docs/weekly-refresh.workflow.yml`** 에 템플릿으로 커밋해 두었으니, GitHub 웹(Add file → Create new file → `.github/workflows/weekly-refresh.yml`)에 그대로 복사하거나 GitHub 앱 권한에 workflows를 추가한 뒤 옮기면 됩니다. |
+| 주간 갱신 | `.github/workflows/weekly-refresh.yml` — 매주 월요일 03:00 UTC(12:00 KST) + 수동 `workflow_dispatch`. `GENRANK_API_KEY` 시크릿이 없으면 **아무것도 내려받지 않고** 안내 notice만 남기고 종료. 성공 시 `public/data/genrank-live.json`·`src/data/genrank-live.json`이 바뀐 경우에만 커밋. **설치 참고(⚠️ 아직 활성 아님):** Pickle GitHub 연결 앱에 `workflows` 쓰기 권한이 없어 이 파일은 푸시되지 않았습니다. 같은 파일을 저장소 **`docs/weekly-refresh.workflow.yml`** 에 템플릿으로 커밋해 두었으니, GitHub 웹(Add file → Create new file → `.github/workflows/weekly-refresh.yml`)에 그대로 복사하고 Secrets에 `GENRANK_API_KEY`를 추가해야 비로소 돕니다. |
 | 키 없이 되는 것 | HIRA 파일데이터 다운로드·파싱(`python3 scripts/build-facilities.py --download`), `npm test`, `npm run build`. GenRank 라이브 호출만 `GENRANK_API_KEY`가 필요합니다. `DATA_GO_KR_KEY`는 **필요 없습니다**(파일데이터). |
 
 > **아직 안 된 것(솔직히):** `fetch_genrank.mjs`는 최신 에디션·스냅샷 일치 여부를 확인하고 `genrank-live.json`을 갱신합니다. 새 에디션(다음 2027-01-03)이 나왔을 때 `data/snapshot/`과 `src/data/app-data.json`의 90답 수치 전체를 자동 재수집하는 단계는 원본 수집 스크립트와 `raw/`(저장소 제외)가 필요해 이번 범위에 넣지 않았습니다. 배지는 새 에디션이 감지되면 `새 에디션 … 스냅샷 갱신 필요` 경고를 표시합니다.
@@ -182,16 +223,20 @@ v1.2.1이 GenRank Round 1에서 **47.2 / 80**(Claude 36 · GPT 52 · Gemini 51 �
 5. **지역별 72개 상세 페이지** `/regions/{slug}/` + 전체 목록 `/regions/`.
 6. **근거·방법론** `/evidence/` — **질문 편향 반론과 3중 대조(`#control`)**, F1/F1+/F2/F3/F4, 인용 역전 차트, Track A/B 공식 기준, 측정 패널, **한계**를 전부 공개.
 
-### 정적 라우트 (82개 + 404, 모두 초기 HTML에 본문 포함)
+### 정적 라우트 (v2.1 114개 + 404, 모두 초기 HTML에 본문 포함)
 
 | 경로 | 수 | 내용 |
 |---|---:|---|
-| `/` | 1 | 메인 차트 · 스크러버 · 지역 조회 |
-| `/evidence/` | 1 | 근거·방법론·한계 |
+| `/` | 1 | 메인 차트 · 스크러버 · 지역 조회 · 반전 검증(`#bias`/`#reversal`) |
+| `/evidence/` | 1 | 근거·방법론·한계 · 반전 검증(`#breakthrough`) · 동명 27행 표(`#homonym-table`) |
 | `/regions/` | 1 | 지역 72곳 인덱스 |
+| `/facilities/` | 1 | 심평원 재활의학과 7,501곳 기관 찾기 (AI 기록 5분류 배지) |
 | `/body/{part}/` | 7 | 부위별 상세 (목·어깨·허리·무릎·발목·손목·고관절) |
+| `/q/{slug}/` | 31 | **v2.1** 질문별 독립 정적 페이지(전국 질문 31개 · 수술 5질문은 반전 대조 + Discovery #1 상호작용 탐색기) |
 | `/regions/{slug}/` | 72 | 지역별 상세 (정형외과 72곳, 그중 53곳 PT 포함) |
 | `404.html` | 1 | 없는 주소 안내 |
+
+각 라우트에 고유 `<title>`, `<meta name="description">`, `canonical`, `og:title/description/image/url`, `twitter:card`, JSON-LD(WebSite/BreadcrumbList)가 들어가고, **v2.1부터 페이지별 `og:image`**(`/og/*.png`, 42개 `1200×630`)가 라우트별로 연결됩니다. 새 파일: `scripts/build-crossmatch.py`, `scripts/build-og.py`, `scripts/build-info.mjs`, `src/data/crossmatch.json`, `src/data/questions-index.json`, `data/snapshot/response_entities.json`, `public/og/*.png`, `src/pages/QuestionPage.tsx`, `src/lib/crossmatch.ts`.
 
 각 라우트에 고유 `<title>`, `<meta name="description">`, `canonical`, `og:title/description/image/url`, `twitter:card`, JSON-LD(WebSite / BreadcrumbList)를 심었고, `sitemap.xml`(82 URL)·`robots.txt`(전체 허용)를 생성합니다.
 
@@ -206,7 +251,7 @@ v1.2.1이 GenRank Round 1에서 **47.2 / 80**(Claude 36 · GPT 52 · Gemini 51 �
   - 질문 `https://www.genrank.com/ko-kr/q/{slug}`
   - 엔티티 `https://www.genrank.com/ko-kr/e/{slug}`
   - 지역 카테고리 `https://www.genrank.com/ko-kr/c/{key}/r/{region_slug}`
-- 주간 갱신(v1.2.1까지 수동): `/runs`에서 최신 `completed` 에디션의 `week_start`가 바뀌면 같은 수집 스크립트를 다시 돌려 `data/snapshot/`을 갱신하고 `npm run data && npm run build` (매주 일요일 KST는 한도가 낮아지므로 월요일 낮 권장). **v2.0에서는 `.github/workflows/weekly-refresh.yml`이 매주 월요일 12:00 KST에 API 에디션·스냅샷 일치를 자동 확인해 `genrank-live.json`을 갱신하고, 새 에디션이 감지되면 배지에 경고를 띄웁니다** (전체 스냅샷 자동 재수집은 아직 수동).
+- 주간 갱신(v1.2.1까지 수동): `/runs`에서 최신 `completed` 에디션의 `week_start`가 바뀌면 같은 수집 스크립트를 다시 돌려 `data/snapshot/`을 갱신하고 `npm run data && npm run build` (매주 일요일 KST는 한도가 낮아지므로 월요일 낮 권장). **v2.1 기준 워크플로 템플릿(`docs/weekly-refresh.workflow.yml`)은 아직 활성화되지 않았습니다** — GitHub 웹 UI로 `.github/workflows/weekly-refresh.yml`에 옮기고 `GENRANK_API_KEY` 시크릿을 넣어야 매주 월요일 12:00 KST 상태 확인이 시작됩니다. 활성화되면 새 에디션 감지 시 배지에 경고를 띄웁니다(전체 스냅샷 자동 재수집은 수동).
 - 데이터 라이선스(Terms §3): 출처를 **“GenRank.com”**으로 명시, 지수 전체·상당 부분 재배포 금지, 브랜드 보증 암시 금지 — 이 앱은 집계 수치와 개별 질문·엔티티 링크만 사용합니다.
 
 ---

@@ -7,6 +7,7 @@ import { RegionPanel } from '../components/RegionPanel';
 import { Link, useRouter } from '../lib/router';
 import { BODY_PARTS, EVIDENCE, HOOK, META, REGIONS, bodyById, regionBySlug, pctText, num } from '../lib/data';
 import { FAC_META } from '../lib/facilities';
+import { CM_SURGERY, QUESTIONS } from '../lib/crossmatch';
 import { ALL_CHECK_ITEMS, DOCTOR_QUESTIONS } from '../lib/stages';
 import { buildIcs, copyText, downloadText, addDays, kstDateLabel } from '../lib/ics';
 import { doctorMemo, regionMemo } from '../lib/memo';
@@ -134,6 +135,11 @@ export default function Home() {
   const s5 = HOOK.surgery5;
   const wd = HOOK.wide;
   const fr = EVIDENCE.f2;
+  const cmS = CM_SURGERY;
+  const cmConfirmed: any[] = cmS.matchedFacilities || [];
+  const cmAmb: any[] = cmS.ambiguousNames || [];
+  const surgeryQs: any[] = QUESTIONS.filter((q) => q.isSurgery);
+  const cmSeg = (n: number) => `${((n / cmS.namedEntities) * 100).toFixed(2)}%`;
 
   return (
     <>
@@ -149,12 +155,14 @@ export default function Home() {
                 <br />
                 AI 30답 중 <span className="hl-ink">25편</span>이 재활을 말했다.
                 <br />
-                재활 시설 이름은, <span className="hl-red">0곳</span>.
+                ‘재활’이라는 이름이 붙은 곳은, <span className="hl-red">0곳</span>.
               </h1>
               <p className="lede">
                 정형외과·척추 ‘수술’ 질문 5개 × AI 6곳 = 30편을 전부 읽었습니다. 25편이 재활·물리치료·도수치료를
-                언급했지만(‘재활’만 24편), AI가 이름을 부른 병원 69곳 중 ‘재활’이 들어간 곳은 한 곳도 없었습니다. 수술을 앞둔
-                사람과 가족이 퇴원 다음 날 무엇을 물어야 하는지 이 차트에 담았습니다.
+                언급했지만(‘재활’만 24편), AI가 이름을 부른 고유 엔티티 {s5.distinctEntities}곳 중 ‘재활’이 들어간 곳은 0곳이었습니다. 그런데 그{' '}
+                {s5.distinctEntities}곳을 심평원 공공데이터와 이름으로 대조하니, <strong>{cmS.matchedSingle}곳은 실제로 ‘재활의학과’를 둔 의료기관</strong>이었습니다(단일
+                명칭 일치 · 동명 복수 후보 {cmS.ambiguousNameCount}개 · 명칭 불일치 {cmS.noNameMatch}개). 수술을 앞둔 사람과 가족이 퇴원 다음 날 무엇을
+                물어야 하는지 이 차트에 담았습니다.
               </p>
               <div className="hero-actions">
                 <a className="btn primary" href="#chart">
@@ -193,12 +201,16 @@ export default function Home() {
                     <dd>수술 질문 5개 × AI 6곳</dd>
                   </div>
                   <div>
-                    <dt>AI가 이름을 부른 병원</dt>
-                    <dd>69곳 · 164회</dd>
+                    <dt>AI가 이름을 부른 고유 엔티티</dt>
+                    <dd>{s5.distinctEntities}곳 · {s5.entityMentions}회</dd>
                   </div>
                   <div>
-                    <dt>그중 ‘재활’</dt>
+                    <dt>그중 ‘재활’ 이름</dt>
                     <dd className="red">0곳</dd>
+                  </div>
+                  <div>
+                    <dt>심평원 ‘재활의학과’ 등재 확인</dt>
+                    <dd>{cmS.matchedSingle}곳 <small>(단일 명칭 일치)</small></dd>
                   </div>
                 </dl>
                 <p className="hs-foot">
@@ -306,18 +318,107 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="bias-public">
-                <div>
-                  <p className="bp-kicker">0곳의 반대편 — 심평원 공공데이터</p>
-                  <p className="bp-text">
-                    건강보험심사평가원 「전국 병의원 및 약국 현황」({FAC_META.as_of} 기준)에는 진료과목 ‘재활의학과’를 둔 의료기관이 전국{' '}
-                    <strong>{num(FAC_META.count)}곳</strong> 있습니다. AI가 이름을 댄 0곳 대신, 시·도·시·군·구로 내 동네 재활의학과를 찾고
-                    방문 전 확인할 전화번호까지 이어서 볼 수 있습니다.
-                  </p>
+              <div className="bias-reversal" id="reversal">
+                <p className="bp-kicker">반전 발견 — “이름에 ‘재활’이 없으면, 정말 재활의학과도 없을까?”</p>
+                <h3 className="br-h">
+                  ‘재활’이라는 이름이 붙은 곳은 0곳 — 하지만 실제 ‘재활의학과’를 둔 곳은 확인 결과{' '}
+                  <span className="hl-ink">{cmS.matchedSingle}곳</span> 있었다
+                </h3>
+                <p className="bp-text">
+                  AI가 수술 질문 5개에서 이름으로 부른 고유 엔티티 <strong>{cmS.namedEntities}개</strong>(언급 {cmS.namedEntityMentions}회)를 건강보험심사평가원
+                  「전국 병의원 및 약국 현황」({FAC_META.as_of} 기준)의 진료과목 ‘재활의학과’ 등재 의료기관 {num(FAC_META.count)}곳과 공백을 제거한
+                  <strong> 이름 완전 일치</strong>로 대조했습니다. 이름에 ‘재활’이 들어간 곳은 0곳이었지만, 이름이 달라도 실제로 재활의학과를 둔
+                  곳은 단일 명칭 일치만 <strong>{cmS.matchedSingle}곳</strong>이었습니다. 같은 이름의 기관이 여러 곳인 {cmS.ambiguousNameCount}개
+                  이름은 확정하지 않고 ‘복수 후보(주소 확인 필요)’로 표시했으며, 이름이 다른 {cmS.noNameMatch}개는 별칭 매칭을 하지 않아 확정하지 않았습니다.
+                </p>
+
+                <div className="cm-bar" role="img" aria-label={`AI가 이름을 부른 고유 엔티티 ${cmS.namedEntities}개: 재활의학과 등재 확인 ${cmS.matchedSingle}곳, 동명 복수 후보 ${cmS.ambiguousNameCount}개, 명칭 불일치 ${cmS.noNameMatch}개`}>
+                  <span className="cm-seg good" style={{ width: cmSeg(cmS.matchedSingle) }}>
+                    <b>{cmS.matchedSingle}</b> 재활의학과 등재 확인
+                  </span>
+                  <span className="cm-seg warn" style={{ width: cmSeg(cmS.ambiguousNameCount) }} title={`동명 복수 후보 ${cmS.ambiguousNameCount}개(${cmS.ambiguousCandidateRows}곳 후보)`} />
+                  <span className="cm-seg muted" style={{ width: cmSeg(cmS.noNameMatch) }}>
+                    <b>{cmS.noNameMatch}</b> 명칭 불일치
+                  </span>
                 </div>
-                <Link className="btn primary" to="/facilities/">
-                  지역별 재활·물리치료 기관 찾기 →
-                </Link>
+                <ul className="cm-legend">
+                  <li>
+                    <i className="dot good" /> 심평원 ‘재활의학과’ 등재 · 단일 명칭 일치 <b>{cmS.matchedSingle}곳</b> (분모: AI가 부른 고유 엔티티{' '}
+                    {cmS.namedEntities}개)
+                  </li>
+                  <li>
+                    <i className="dot warn" /> 동명 복수 후보(주소 확인 필요) <b>{cmS.ambiguousNameCount}개</b> —{' '}
+                    {cmAmb.map((a: any) => `${a.aiName}(${a.candidates.length}곳 후보)`).join(', ')}
+                  </li>
+                  <li>
+                    <i className="dot muted" /> 이름 불일치(별칭 매칭 안 함) <b>{cmS.noNameMatch}개</b> — 예: {cmS.noMatchExamples.slice(0, 4).join(', ')}
+                  </li>
+                </ul>
+
+                <details className="cm-details">
+                  <summary>확인된 {cmS.matchedSingle}곳 목록 보기 (이름에는 ‘재활’이 없지만 심평원에 재활의학과가 등재된 기관)</summary>
+                  <ul className="cm-chips">
+                    {cmConfirmed.map((f: any) => (
+                      <li key={f.name}>
+                        <b>{f.name}</b>
+                        <span>
+                          {f.l} · {f.s} {f.g}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+
+                <div className="cm-details" style={{ border: '1px solid var(--rule)', background: 'var(--paper)', padding: '9px 12px', margin: '0 0 12px', fontSize: 13 }}>
+                  <p style={{ margin: '0 0 6px', fontFamily: 'var(--mono)', fontSize: 10.5, letterSpacing: '0.06em', color: 'var(--ink-3)' }}>
+                    세 지표의 분모는 서로 다릅니다 — 섞지 않습니다
+                  </p>
+                  <ul className="limits" style={{ margin: 0 }}>
+                    <li>
+                      <b>A. 재활 관련 표현 언급</b> — 답 {s5.N}편 기준: 4단어 통합(재활·물리치료·도수치료·운동치료) {s5.any}/{s5.N} · ‘재활’
+                      낱말만 {s5.재활}/{s5.N}
+                    </li>
+                    <li>
+                      <b>B. 기관명에 ‘재활’ 문자열</b> — AI가 부른 고유 엔티티 {cmS.namedEntities}개 기준: {cmS.namesWithRehabWord}개 (본문에 ‘재활’ 시설명이 나온 답
+                      도 {s5.namedAnswers}/{s5.N})
+                    </li>
+                    <li>
+                      <b>C. 실제 ‘재활의학과’ 신고</b> — 같은 {cmS.namedEntities}개 기준: 단일 명칭 일치 {cmS.matchedSingle} · 동명 복수 후보{' '}
+                      {cmS.ambiguousNameCount} · 일치 없음 {cmS.noNameMatch}. 심평원 {num(FAC_META.count)}곳은 전국 모집단 수이며 30답의 분모가 아닙니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="br-actions">
+                  <Link className="btn primary" to="/evidence/#breakthrough">
+                    검증 방식 · 63 vs 69 해소 · 94행 동명 정리 보기 →
+                  </Link>
+                  <Link className="btn" to="/facilities/">
+                    지역별 재활·물리치료 기관 찾기 →
+                  </Link>
+                </div>
+                <p className="br-qlinks">
+                  <span>질문별 근거 슬라이스:</span>
+                  {surgeryQs.map((q: any) => (
+                    <Link key={q.slug} to={`/q/${q.slug}/`}>
+                      {q.text.replace(' 추천해 줘', '').replace(' 추천해줘', '')}
+                    </Link>
+                  ))}
+                </p>
+
+                <div className="bias-public">
+                  <div>
+                    <p className="bp-kicker">0곳의 반대편 — 심평원 공공데이터</p>
+                    <p className="bp-text">
+                      건강보험심사평가원 「전국 병의원 및 약국 현황」({FAC_META.as_of} 기준)에는 진료과목 ‘재활의학과’를 둔 의료기관이 전국{' '}
+                      <strong>{num(FAC_META.count)}곳</strong> 있습니다. AI가 이름을 댄 0곳 대신, 시·도·시·군·구로 내 동네 재활의학과를 찾고
+                      방문 전 확인할 전화번호까지 이어서 볼 수 있습니다.
+                    </p>
+                  </div>
+                  <Link className="btn primary" to="/facilities/">
+                    지역별 재활·물리치료 기관 찾기 →
+                  </Link>
+                </div>
               </div>
             </div>
           </section>

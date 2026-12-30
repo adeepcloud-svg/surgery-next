@@ -499,6 +499,23 @@ def main():
         "rankings": rank_out, "evidence": evidence,
     }
 
+    # v2.1: adopt the full per-response entity counts verified by build-crossmatch.py
+    # (69/164 surgery 5, 198/462 wide). national_questions.json entities_this_week is capped at
+    # 20 per question (63/156, 172/422) — see crossmatch.json meta.reconciliation & snapshotCap.
+    cm_path = ROOT / "src" / "data" / "crossmatch.json"
+    if cm_path.exists():
+        cm = json.loads(cm_path.read_text(encoding="utf-8"))
+        hook["surgery5"]["distinctEntities"] = cm["surgery"]["namedEntities"]
+        hook["surgery5"]["entityMentions"] = cm["surgery"]["namedEntityMentions"]
+        hook["surgery5"]["snapshotCapDistinctEntities"] = cm["snapshotCap"]["surgery"]["snapshotNames"]
+        hook["surgery5"]["snapshotCapEntityMentions"] = cm["snapshotCap"]["surgery"]["snapshotMentions"]
+        hook["surgery5"]["entityCountRule"] = "response_entities.json — D0 raw 응답별 entities[] 전체 집계 (질문당 20개 상한 목록은 63/156)"
+        hook["wide"]["distinctEntities"] = cm["wide"]["namedEntities"]
+        hook["wide"]["entityMentions"] = cm["wide"]["namedEntityMentions"]
+        hook["wide"]["snapshotCapDistinctEntities"] = cm["wide"]["snapshotCapNames"]
+        hook["wide"]["snapshotCapEntityMentions"] = cm["wide"]["snapshotCapMentions"]
+        hook["wide"]["entityCountRule"] = "response_entities.json — D0 raw 응답별 entities[] 전체 집계 (질문당 20개 상한 목록은 172/422)"
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))

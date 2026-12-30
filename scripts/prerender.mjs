@@ -12,6 +12,9 @@ const { render } = await import(pathToFileURL(path.join(ROOT, 'dist-ssr', 'entry
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/app-data.json'), 'utf8'));
 const fac = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/facilities.json'), 'utf8'));
 const FM = fac.meta;
+const cm = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/crossmatch.json'), 'utf8'));
+const qidx = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/questions-index.json'), 'utf8'));
+const CMS = cm.surgery;
 
 const META = data.meta;
 const HOOK = data.hook;
@@ -29,31 +32,31 @@ const routes = [];
 
 routes.push({
   route: '/',
-  title: `수술 다음 — 수술 잘하는 병원은 물었지만, AI는 재활 시설 이름을 0곳 댔다 | GenRank ${META.weekStart}`,
-  description: `수술 질문 5개에 대한 AI 6곳의 답 ${s5.N}편 중 ${s5.any}편(${pct(s5.any, s5.N)})이 재활을 말했지만 답변 본문에 재활 시설 이름이 나온 답은 ${s5.namedAnswers}편. 질문 편향 3중 대조(수술 5문항 → 전체 15질문 → 순위표), 일곱 부위 인체 차트, 수술 후 4주/8주/12주 일정(급여 재활치료 vs 도수치료 관리급여), 전국 72개 지역 조회, .ics 캘린더 저장. 출처: GenRank.com (측정 주 ${META.weekStart}, 방법론 ${META.methodology}).`,
-  image: '/og-image.png',
+  title: `수술 다음 — AI는 ‘재활’이라는 이름의 시설을 0곳 댔다. 그런데 그 병원 ${CMS.matchedSingle}곳은 실제로 재활의학과가 있었다 | GenRank ${META.weekStart}`,
+  description: `수술 질문 5개에 대한 AI 6곳의 답 ${s5.N}편 중 ${s5.any}편(${pct(s5.any, s5.N)})이 재활을 말했지만 답변 본문에 재활 시설 이름이 나온 답은 ${s5.namedAnswers}편. AI가 이름을 부른 고유 엔티티 ${s5.distinctEntities}개 중 ‘재활’ 이름은 0곳 — 그러나 심평원 공공데이터(재활의학과 ${FM.count.toLocaleString('ko-KR')}곳)와 공백 제거 이름을 대조하니 ${CMS.matchedSingle}곳은 실제로 ‘재활의학과’ 등재 기관이었다(단일 명칭 일치 · 동명 복수 후보 ${CMS.ambiguousNameCount}개 · 명칭 불일치 ${CMS.noNameMatch}개). 질문별 근거 페이지 31개, 지역 재활 기관 찾기, 수술 후 4주/8주/12주 일정. 출처: GenRank.com (측정 주 ${META.weekStart}, 방법론 ${META.methodology}) · 건강보험심사평가원.`,
+  image: '/og/home.png',
   extra: { 'article:modified_time': `${META.weekStart}T00:00:00+09:00` },
 });
 
 routes.push({
   route: '/evidence/',
-  title: `근거와 방법론 — AI 15질문 90답의 재활 공백 | 수술 다음`,
-  description: `정형외과·척추 활성 질문 15개 × AI 6곳 = 90편. ${wd.any}편(${pct(wd.any, wd.N)})이 재활을 말했고 답변 본문에 재활 시설 이름이 나온 답은 ${wd.named}편. 질문 편향 3중 대조(수술 5문항 25/30→0/30 · 전체 15질문 65/90→4/90 · places-healthcare 순위표 Top 20 3곳), 순위 Top 20 ‘재활’ 0곳, 인용 출처 역전(전국 병원 홈페이지 51.3% vs 지역 네이버 44.3%), Track A 급여 재활치료·Track B 도수치료 관리급여 2026-07-01 기준까지. 출처: GenRank.com.`,
-  image: '/og-image.png',
+  title: `근거와 방법론 — ‘재활’ 이름 0곳 vs 실제 재활의학과 ${CMS.matchedSingle}곳 · AI 15질문 90답의 재활 공백 | 수술 다음`,
+  description: `정형외과·척추 활성 질문 15개 × AI 6곳 = 90편. ${wd.any}편(${pct(wd.any, wd.N)})이 재활을 말했고 답변 본문에 재활 시설 이름이 나온 답은 ${wd.named}편. 반전 검증: 수술 질문 5개의 고유 엔티티 ${CMS.namedEntities}개(언급 ${CMS.namedEntityMentions}회 · 공백 제거 기준) 중 이름에 ‘재활’ 0곳, 심평원 ‘재활의학과’ 등재 단일 명칭 후보 ${CMS.matchedSingle}곳 · 동명 복수 후보 ${CMS.ambiguousNameCount}개 · 일치 없음 ${CMS.noNameMatch}개. AI 기록 이름 일치 94행 5분류: 기관 식별 확인 ${cm.aiRecords.classification.identified} · 단일 명칭 후보 ${cm.aiRecords.classification.singleCandidate} · 동명 복수 후보 ${cm.aiRecords.classification.ambiguous} · 일치 없음 ${cm.aiRecords.classification.noMatch} · 데이터 부족 ${cm.aiRecords.classification.insufficient}. 69 vs 63 차이는 질문당 상위 20개 상한 때문임을 원본 raw로 확인. 출처: GenRank.com · 건강보험심사평가원.`,
+  image: '/og/evidence.png',
 });
 
 routes.push({
   route: '/regions/',
   title: `지역별 정형외과·재활 AI 답변 — 전국 72개 지역 | 수술 다음`,
   description: `GenRank.com 정형외과 지역 질문 72곳 432답 중 ${HOOK.regional.orth.any}답(${pct(HOOK.regional.orth.any, HOOK.regional.orth.answers)})이 재활을 말했지만 답변 본문에 재활 시설 이름이 나온 답은 ${HOOK.regional.orth.namedAnswers}답. 지역별 AI가 부른 병원, 재활 시설, PT 스튜디오 측정 여부. 측정 주 ${META.weekStart}.`,
-  image: '/og-image.png',
+  image: '/og/regions.png',
 });
 
 routes.push({
   route: '/facilities/',
-  title: `지역별 재활·물리치료 기관 찾기 — AI 0곳 vs 심평원 재활의학과 ${FM.count.toLocaleString('ko-KR')}곳 | 수술 다음`,
-  description: `AI 30답 중 재활 시설 이름은 0곳. 건강보험심사평가원 「전국 병의원 및 약국 현황」(${FM.as_of} 기준)에는 진료과목 ‘재활의학과’를 둔 의료기관이 전국 ${FM.count.toLocaleString('ko-KR')}곳. 시·도·시·군·구와 수술·재활 유형(외래·입원·요양병원·전문병원·물리치료실 병상)으로 찾고 전화번호·지도·AI 기록을 함께 봅니다. 출처: 건강보험심사평가원(공공데이터포털) · GenRank.com.`,
-  image: '/og-image.png',
+  title: `지역별 재활·물리치료 기관 찾기 — AI ‘재활’ 이름 0곳, 실제 재활의학과 ${CMS.matchedSingle}곳 · 심평원 ${FM.count.toLocaleString('ko-KR')}곳 | 수술 다음`,
+  description: `AI 30답 본문에 재활 시설 이름은 0곳. 그런데 AI가 이름을 부른 병원 ${CMS.namedEntities}개 중 ${CMS.matchedSingle}곳은 심평원에 ‘재활의학과’가 등재된 기관이었다. 건강보험심사평가원 「전국 병의원 및 약국 현황」(${FM.as_of} 기준) 재활의학과 ${FM.count.toLocaleString('ko-KR')}곳(전국 모집단). 시·도·시·군·구와 수술·재활 유형으로 찾고, AI 기록은 기관 식별 확인 ${FM.aiIdentified} · 단일 명칭 후보 ${FM.aiSingleCandidate} · 동명 복수 후보 ${FM.aiAmbiguousRows}행(주소 확인 필요) · 데이터 부족 ${FM.aiInsufficientRows}행으로 표시합니다. 출처: 건강보험심사평가원 · GenRank.com.`,
+  image: '/og/facilities.png',
 });
 
 for (const b of data.bodyParts) {
@@ -62,7 +65,7 @@ for (const b of data.bodyParts) {
     route: `/body/${b.id}/`,
     title: `${b.label} 수술 후 재활 — AI 6곳의 답과 본문에 재활 시설 이름이 나온 답 ${b.named}/${b.answers}편 | 수술 다음`,
     description: `${b.label} 관련 정형외과·척추 질문 ${b.questionCount}개, AI 6곳의 답 ${b.answers}편 중 ${b.any}편(${pct(b.any, b.answers)})이 재활·물리·도수치료를 언급했고 ${namedText}. AI 답변 원문 인용과 AI가 이름을 부른 병원 목록. 출처: GenRank.com (측정 주 ${META.weekStart}, 방법론 ${META.methodology}).`,
-    image: '/og-image.png',
+    image: `/og/body-${b.id}.png`,
   });
 }
 
@@ -72,7 +75,20 @@ for (const r of data.regions) {
     route: `/regions/${r.slug}/`,
     title: `${r.name}(${r.sido}) 정형외과 — AI 6곳의 답과 재활 시설 공백 | 수술 다음`,
     description: `“${r.questionText}” — AI ${r.answers}편 중 재활 언급 ${r.any}편, 답변 본문에 재활 시설 이름이 나온 답 ${r.named}편. AI가 4주간 이름을 올린 ${r.name} 병원, 재활 시설, 인용 출처. ${ptText} 출처: GenRank.com (측정 주 ${META.weekStart}).`,
-    image: '/og-image.png',
+    image: '/og/regions.png',
+  });
+}
+
+// per-question static pages: /q/<slug>/
+for (const q of qidx.questions) {
+  const cmPart = q.crossmatch
+    ? ` 이 질문에서 AI가 이름을 부른 ${q.crossmatch.names}개 중 ‘재활’ 이름은 0곳 — 심평원 ‘재활의학과’ 등재 단일 명칭 일치 ${q.crossmatch.confirmed.length}곳, 동명 복수 후보 ${q.crossmatch.ambiguous.length}개, 명칭 불일치 ${q.crossmatch.noMatch}개.`
+    : '';
+  routes.push({
+    route: `/q/${q.slug}/`,
+    title: `“${q.text}” — AI 6곳의 답 ${q.answers}편, 재활 언급 ${q.any}편 · 재활 시설 이름 ${q.named}편 | 수술 다음`,
+    description: `${q.catLabel} 질문 “${q.text}”에 대한 AI 6곳의 답 ${q.answers}편 중 ${q.any}편(${pct(q.any, q.answers)})이 재활을 언급, 답변 본문에 재활 시설 이름이 나온 답은 ${q.named}편.${cmPart} 이번 주 AI가 이름을 부른 엔티티 ${q.entities.length}개와 4주 언급 상위, 인용 출처 ${q.citationsTotal}건. 출처: GenRank.com (측정 주 ${q.weekStart}, 방법론 ${q.methodology}).`,
+    image: `/og/q-${q.slug}.png`,
   });
 }
 
@@ -86,6 +102,8 @@ function breadcrumb(route, name) {
     items.push({ '@type': 'ListItem', position: 2, name: '지역 72곳', item: SITE + '/regions/' });
   } else if (route.startsWith('/body/')) {
     items.push({ '@type': 'ListItem', position: 2, name: '부위 차트', item: SITE + '/#chart' });
+  } else if (route.startsWith('/q/')) {
+    items.push({ '@type': 'ListItem', position: 2, name: '질문별 근거', item: SITE + '/evidence/#breakthrough' });
   } else if (route === '/facilities/') {
     items.push({ '@type': 'ListItem', position: 2, name: '지역별 재활·물리치료 기관 찾기', item: SITE + '/facilities/' });
   }
@@ -131,7 +149,7 @@ function headTags({ title, description, route, image = '/og-image.png', extra = 
       }),
     );
   } else if (!route.endsWith('404.html')) {
-    const name = route === '/evidence/' ? '근거 · 방법론' : route === '/regions/' ? '지역 72곳' : route === '/facilities/' ? '재활 기관 찾기' : title.split('—')[0].trim();
+    const name = route === '/evidence/' ? '근거 · 방법론' : route === '/regions/' ? '지역 72곳' : route === '/facilities/' ? '재활 기관 찾기' : route.startsWith('/q/') ? '질문별 근거' : title.split('—')[0].trim();
     tags.push(ldJson(breadcrumb(route, name)));
   }
   return tags.join('\n    ');
@@ -172,7 +190,7 @@ const sitemap = [
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
   ...routes.map(
     (r) =>
-      `  <url><loc>${esc(SITE + r.route)}</loc><lastmod>${today}</lastmod><changefreq>${r.route === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r.route === '/' ? '1.0' : r.route.startsWith('/facilities/') ? '0.9' : r.route.startsWith('/regions/') || r.route.startsWith('/body/') ? '0.7' : '0.8'}</priority></url>`,
+      `  <url><loc>${esc(SITE + r.route)}</loc><lastmod>${today}</lastmod><changefreq>${r.route === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r.route === '/' ? '1.0' : r.route.startsWith('/facilities/') ? '0.9' : r.route.startsWith('/q/') ? '0.8' : r.route.startsWith('/regions/') || r.route.startsWith('/body/') ? '0.7' : '0.8'}</priority></url>`,
   ),
   '</urlset>',
   '',

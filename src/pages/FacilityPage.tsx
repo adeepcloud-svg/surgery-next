@@ -3,6 +3,7 @@ import { Masthead, Footer } from '../components/Chrome';
 import { ApiStatusBadge } from '../components/ApiStatusBadge';
 import { Link } from '../lib/router';
 import { HOOK, META, REGIONS, naverMap, kakaoMap, num } from '../lib/data';
+import { CM_SURGERY } from '../lib/crossmatch';
 import {
   FACILITIES,
   FAC_META,
@@ -176,8 +177,17 @@ export default function FacilityPage() {
       ? `${SIDO_LABEL[f.sido] || f.sido} ${f.sigungu || '전체'}`
       : '전국';
 
-  const aiMatchedHere = f.regionSlug ? list.filter((x: any) => x.ai === 1).length : null;
-  const aiMatchedBase = baseList.filter((x: any) => x.ai === 1).length;
+  const aiFlagged = (x: any) => x.ai === 1 || x.ai === 2 || x.ai === 3;
+  const aiMatchedHere = f.regionSlug ? list.filter(aiFlagged).length : null;
+  const aiIdBase = baseList.filter((x: any) => x.ai === 1 && x.air === 'identified').length;
+  const aiSingleBase = baseList.filter((x: any) => x.ai === 1 && x.air === 'single').length;
+  const aiAmbigBase = baseList.filter((x: any) => x.ai === 2).length;
+  const aiInsuffBase = baseList.filter((x: any) => x.ai === 3).length;
+  const aiIdList = list.filter((x: any) => x.ai === 1 && x.air === 'identified').length;
+  const aiSingleList = list.filter((x: any) => x.ai === 1 && x.air === 'single').length;
+  const aiAmbigList = list.filter((x: any) => x.ai === 2).length;
+  const aiInsuffList = list.filter((x: any) => x.ai === 3).length;
+  const cmS = CM_SURGERY;
 
   return (
     <div className="app-screen">
@@ -192,15 +202,20 @@ export default function FacilityPage() {
         <header className="page-hero">
           <p className="kicker">공공데이터 대조 · 건강보험심사평가원 2026.9 기준</p>
           <h1>
-            AI는 재활 시설 이름을 <span className="hl-red">0곳</span> 댔다.
+            AI는 ‘재활’이라는 이름의 시설을 <span className="hl-red">0곳</span> 댔다.
+            <br />
+            그런데 AI가 이름을 댄 병원 <span className="hl-ink">{cmS.matchedSingle}곳</span>은 실제로 ‘재활의학과’를 두고 있었다.
             <br />
             심평원 공공데이터에는 <span className="hl-ink">{num(FAC_META.count)}곳</span>이 있다.
           </h1>
           <p className="lede">
             수술 질문 5개에 대한 AI 6곳의 답 {HOOK_S5.N}편 중 답변 본문에 재활 시설 이름이 나온 답은 {HOOK_S5.namedAnswers}편이었습니다.
-            같은 나라의 건강보험심사평가원 공공데이터({FAC_META.as_of} 추출)에는 진료과목에 ‘재활의학과’를 둔 의료기관이 전국{' '}
-            <strong>{num(FAC_META.count)}곳</strong> 있습니다. 시·도와 시·군·구, 수술·재활 유형으로 좁혀 내 동네 기관을 찾고,
-            GenRank.com 저장 데이터에 이름이 오른 곳은 ‘AI 기록’으로 표시했습니다.
+            AI가 이름으로 부른 고유 엔티티 {cmS.namedEntities}개를 심평원 「전국 병의원 및 약국 현황」({FAC_META.as_of} 추출)과 공백 제거
+            이름 완전 일치로 대조하니, 이름에 ‘재활’이 들어간 곳은 0곳이지만 <strong>{cmS.matchedSingle}곳은 실제로 진료과목 ‘재활의학과’를 둔
+            의료기관</strong>이었습니다(단일 명칭 일치 · 동명 복수 후보 {cmS.ambiguousNameCount}개 · 명칭 불일치 {cmS.noNameMatch}개).
+            심평원에 ‘재활의학과’가 등재된 의료기관은 전국{' '}
+            <strong>{num(FAC_META.count)}곳</strong>입니다. 시·도와 시·군·구, 수술·재활 유형으로 좁혀 내 동네 기관을 찾고,
+            GenRank.com 저장 데이터와 이름이 맞는 곳은 ‘AI 기록’으로 표시했습니다.
           </p>
           <p className="src-line">
             출처: {FAC_META.source}({FAC_META.as_of} 기준 · {FAC_META.registered} 등록) · 공공데이터포털{' '}
@@ -240,9 +255,13 @@ export default function FacilityPage() {
               <small>곳</small>
             </span>
             <span className="ss-l">
-              위 기관 중 GenRank.com 저장 데이터(엔티티 기록·순위표)에 이름이 오른 재활 시설과 <b>이름 일치</b>
+              위 기관 중 GenRank.com 저장 데이터 이름과 <b>공백 제거 완전 일치</b>한 ‘AI 기록’ — 기관 식별 확인 + 단일 명칭 후보
             </span>
-            <span className="ss-s">정규화 이름 일치 기준 · 본문 언급 아님</span>
+            <span className="ss-s">
+              기관 식별 확인 {num(FAC_META.aiIdentified)} · 단일 명칭 후보 {num(FAC_META.aiSingleCandidate)} · 동명 복수 후보{' '}
+              {num(FAC_META.aiAmbiguousRows)}행 · 데이터 부족 {num(FAC_META.aiInsufficientRows)}행 · 지역 불일치 제외 16행 (대조 전{' '}
+              {num(FAC_META.aiBeforeRows)}행)
+            </span>
           </div>
           <div className="stat-sheet">
             <span className="ss-n">
@@ -385,13 +404,19 @@ export default function FacilityPage() {
             </h2>
             <p className="fac-count" role="status">
               <strong>{num(list.length)}곳</strong> 중 {num(Math.min(visible, list.length))}곳 표시
-              {aiMatchedHere !== null ? ` · 이 동네 AI 기록 이름 일치 ${aiMatchedHere}곳` : aiMatchedBase > 0 ? ` · AI 기록 이름 일치 ${aiMatchedBase}곳` : ''}
+              {aiMatchedHere !== null
+                ? ` · 이 동네 AI 기록 ${aiMatchedHere}곳(식별 ${aiIdList} · 후보 ${aiSingleList} · 복수 ${aiAmbigList} · 부족 ${aiInsuffList})`
+                : aiIdBase + aiSingleBase + aiAmbigBase + aiInsuffBase > 0
+                  ? ` · AI 기록 식별 ${num(aiIdBase)} · 후보 ${num(aiSingleBase)} · 복수 후보 ${num(aiAmbigBase)} · 데이터 부족 ${num(aiInsuffBase)}`
+                  : ''}
             </p>
           </div>
 
           <p className="fac-ai-key">
-            <span className="fac-ai">AI 기록</span> = GenRank.com 저장 데이터(지역·부위 질문 엔티티 기록, 순위표)에 이름이 오른 재활 시설과
-            기관명이 일치(공백 제거). AI <b>답변 본문</b>에 이름이 나온 것은 아닙니다.
+            <span className="fac-ai">기관 식별 확인</span> = 이름이 1곳만 일치하고 GenRank 지역(시·도·시·군·구) 문맥과 소재가 맞거나 동명 중 지역으로 1곳만 남음 ·{' '}
+            <span className="fac-ai">단일 명칭 후보</span> = 이름이 1곳만 일치하지만 지역 문맥 없음(확정 아님) ·{' '}
+            <span className="fac-ai amb">동명 복수 후보(주소 확인 필요)</span> = 같은 이름이 여러 곳 ·{' '}
+            <span className="fac-ai ins">데이터 부족</span> = 지역 문맥과 HIRA 소재지가 어긋나 확인 불가. AI <b>답변 본문</b>에 이름이 나온 것은 아닙니다.
           </p>
 
           {f.prefix && (
@@ -436,9 +461,24 @@ export default function FacilityPage() {
                       {Array.isArray(it.sp) && it.sp.length > 0 && (
                         <span className="fac-tag spec">전문병원 {it.sp.join('·')}</span>
                       )}
-                      {it.ai === 1 && (
-                        <span className="fac-ai" title="GenRank.com 저장 데이터의 재활 시설 이름과 일치">
-                          AI 기록
+                      {it.ai === 1 && it.air === 'identified' && (
+                        <span className="fac-ai id" title="이름이 1곳만 일치하고 GenRank 지역 문맥과 소재가 맞음 (또는 동명 중 지역으로 1곳만 남음)">
+                          AI 기록 · 기관 식별 확인
+                        </span>
+                      )}
+                      {it.ai === 1 && it.air === 'single' && (
+                        <span className="fac-ai" title="이름이 1곳만 일치하지만 GenRank 지역·주소 문맥이 없어 확정하지 않았습니다. 방문 전 전화 확인이 필요합니다.">
+                          AI 기록 · 단일 명칭 후보
+                        </span>
+                      )}
+                      {it.ai === 2 && (
+                        <span className="fac-ai amb" title="같은 이름의 심평원 기관이 여러 곳이라 GenRank 지역 문맥만으로는 1곳을 고를 수 없습니다. 주소·전화로 확인하세요.">
+                          동명 복수 후보(주소 확인 필요)
+                        </span>
+                      )}
+                      {it.ai === 3 && (
+                        <span className="fac-ai ins" title="이름은 1곳과 일치하지만 GenRank 지역 문맥과 HIRA 소재지가 달라 동일 기관 여부를 확인할 수 없습니다.">
+                          데이터 부족(확인 필요)
                         </span>
                       )}
                     </div>
@@ -523,8 +563,10 @@ export default function FacilityPage() {
                   <li key={i}>{l}</li>
                 ))}
                 <li>
-                  AI 기록 표시는 {num(FAC_META.aiMatched)}곳입니다. GenRank.com 지역 72곳 엔티티 기록·부위별 질문 엔티티 기록·순위표에
-                  나온 재활 시설 이름과 기관명 문자열이 같은 경우만 셌습니다.
+                  AI 기록 표시는 기관 식별 확인 {num(FAC_META.aiIdentified)}곳 · 단일 명칭 후보 {num(FAC_META.aiSingleCandidate)}곳 · 동명 복수 후보{' '}
+                  {num(FAC_META.aiAmbiguousRows)}행 · 데이터 부족 {num(FAC_META.aiInsufficientRows)}행입니다. 대조 전 이름 일치 {num(FAC_META.aiBeforeRows)}행 중
+                  동명 기관 {num(FAC_META.aiHomonymRowsBefore)}행을 지역 문맥으로 재검증해, 지역 불일치 16행은 제외했습니다. 동명 기관은 지역·주소 없이
+                  자동 확정하지 않았고, 이름이 다른 기관은 별칭으로 이어 붙이지 않았습니다.
                 </li>
               </ul>
               <p className="ev-note">
@@ -537,8 +579,8 @@ export default function FacilityPage() {
             <Link className="btn primary" to="/#timeline">
               4주 재활 일정으로 돌아가기
             </Link>
-            <Link className="btn" to="/#bias">
-              AI 0곳 대조 보기
+            <Link className="btn" to="/#reversal">
+              AI 0곳 → 재활의학과 {cmS.matchedSingle}곳 대조 보기
             </Link>
             <Link className="btn" to="/evidence/#public-data">
               방법론·한계 전체
