@@ -45,6 +45,7 @@ routes.push({
   image: '/og/evidence.png',
 });
 
+routes.push({route: "/plan/", title: "내 퇴원 준비표 — 수술 다음", description: "수술 부위와 퇴원일을 선택하고 지역별 기관 전화 확인표를 인쇄하거나 일정으로 저장하세요.", image: "/og/facilities.png"});
 routes.push({
   route: '/regions/',
   title: `지역별 정형외과·재활 AI 답변 — 전국 72개 지역 | 수술 다음`,

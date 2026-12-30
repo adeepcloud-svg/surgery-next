@@ -164,6 +164,7 @@ export default function Home() {
                 물어야 하는지 이 차트에 담았습니다.
               </p>
               <div className="hero-actions">
+              <div className="prep-actions"><Link to="/plan/">내 퇴원 준비표 만들기 →</Link><Link to="/regions/">72개 지역 정보 격차 보기</Link></div>
                 <a className="btn primary" href="#chart">
                   부위 차트부터 보기 ↓
                 </a>

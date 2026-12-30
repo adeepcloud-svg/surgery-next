@@ -153,3 +153,15 @@ export async function copyText(text: string): Promise<boolean> {
     return false;
   }
 }
+
+// One all-day reminder. Never use discharge day as a proxy for surgery day.
+export function dischargeIcs(date: string, summary: string, details: string) {
+  const day = date.replace(/-/g, '');
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').slice(0,15) + 'Z';
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Surgery Next//Discharge//KO',
+    'BEGIN:VEVENT','UID:discharge-' + day + '-' + Date.now() + '@surgery-next',
+    'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + day,
+    'DTEND;VALUE=DATE:' + addDays(date,1).replace(/-/g,''),
+    'SUMMARY:' + esc(summary),'DESCRIPTION:' + esc(details),
+    'END:VEVENT','END:VCALENDAR',''].map(fold).join('\r\n');
+}

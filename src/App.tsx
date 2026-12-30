@@ -1,3 +1,4 @@
+import Plan from './pages/Plan';
 import { RouterProvider, stripBase, useRouter } from './lib/router';
 import { bodyById, regionBySlug } from './lib/data';
 import Home from './pages/Home';
@@ -14,6 +15,7 @@ function Routes() {
   const { path } = useRouter();
   if (path === '/') return <Home />;
   if (path === '/evidence') return <EvidencePage />;
+  if (path === '/plan') return <Plan />;
   if (path === '/regions') return <RegionsIndex />;
   if (path === '/facilities') return <FacilityPage />;
   let m = path.match(/^\/body\/([a-z]+)$/);

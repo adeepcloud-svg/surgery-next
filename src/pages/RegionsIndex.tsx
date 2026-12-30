@@ -1,3 +1,4 @@
+import GapExplorer from '../components/GapExplorer';
 import { Masthead, Footer } from '../components/Chrome';
 import { Link } from '../lib/router';
 import { HOOK, META, REGIONS, pctText } from '../lib/data';
@@ -33,6 +34,7 @@ export default function RegionsIndex() {
             출처: GenRank.com · 측정 주 {META.weekStart} (방법론 {META.methodology})
           </p>
         </header>
+        <GapExplorer />
 
         {SIDO_ORDER.filter((s) => groups[s]).map((s) => (
           <section key={s} className="sido-group" aria-labelledby={`sido-${s}`}>

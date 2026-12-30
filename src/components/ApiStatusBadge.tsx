@@ -223,7 +223,7 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
         aria-label={`GenRank.com API 상태: ${label} · ${view.checkedLabel || '확인 시각 없음'}`}
         title={
           view.phase === 'live'
-            ? `LIVE API — 방금 같은 출처 프록시가 GenRank.com API v2에 응답받음 (확인 시각 ${view.checkedLabel}) · 분석 측정 주차 ${view.edition}`
+            ? `LIVE API — 방금 같은 출처 프록시가 GenRank.com API v2에 응답받음 (확인 시각 ${view.checkedLabel}) · 분석 측정 주차 ${view.snapshotEdition}`
             : view.phase === 'error'
               ? `API 오류 ${view.errorCode || ''} — 저장된 스냅샷(분석 측정 주차 ${view.snapshotEdition})으로 표시 중 · 마지막 API 확인 ${view.checkedLabel}`
               : `SNAPSHOT FALLBACK — 서버 프록시 없음 · 분석 측정 주차 ${view.snapshotEdition} · 마지막 API 상태 확인 ${view.checkedLabel}`
