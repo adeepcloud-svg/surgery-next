@@ -9,7 +9,7 @@ const RESULT_CLASS: Record<string, string> = {
   '단일 명칭 후보': 'cand',
   '동명 복수 후보': 'amb',
   '일치 없음': 'none',
-  '기관 식별 확인': 'ok',
+  '기관명·지역 일치': 'ok',
 };
 
 /** Discovery #1 — interactive per-question explorer:
@@ -203,13 +203,12 @@ export default function QuestionPage({ q }: { q: any }) {
               <span className="sec-no">반전</span>
               <div>
                 <h2 id="q-cm-title">
-                  이 질문에서 AI가 이름을 부른 {cm.names}개 중 — ‘재활’ 이름은 0곳, 실제 ‘재활의학과’ 등재 기관은 {cm.confirmed.length}곳
+                  이 질문에서 AI가 이름을 부른 {cm.names}개 중 — ‘재활’ 이름은 0곳, 심평원 등재 기관명 단일 일치 후보는 {cm.confirmed.length}곳
                 </h2>
                 <p className="sec-sub">
                   이 질문의 답 {q.answers}편에서 AI가 이름으로 부른 고유 엔티티 {cm.names}개(언급 {cm.mentions}회)를 심평원
                   「전국 병의원 및 약국 현황」({FAC_META.as_of} 기준)의 진료과목 ‘재활의학과’ 등재 의료기관 {num(FAC_META.count)}곳과
-                  공백을 제거한 이름 완전 일치로 대조했습니다. 이름에 ‘재활’이 들어간 곳은 0곳이지만, 이름이 달라도 실제로 재활의학과를 둔
-                  곳은 {cm.confirmed.length}곳 확인됐습니다.
+                  공백을 제거하고 대조했습니다. 단일 명칭 후보 {cm.confirmed.length}개는 동일 기관인지 별도 확인이 필요합니다.
                 </p>
               </div>
             </div>
@@ -235,7 +234,7 @@ export default function QuestionPage({ q }: { q: any }) {
 
             {cm.confirmed.length > 0 ? (
               <>
-                <p className="ev-k">이 질문에서 AI가 이름을 부른 곳 중 실제 ‘재활의학과’ 등재가 확인된 기관 ({cm.confirmed.length}곳)</p>
+                <p className="ev-k">이 질문에서 AI가 이름을 부른 곳 중 재활의학과 등재 목록과 이름이 일치한 후보 ({cm.confirmed.length}곳)</p>
                 <ul className="cm-fac-list">
                   {cm.confirmed.map((f: any) => (
                     <li key={f.name}>

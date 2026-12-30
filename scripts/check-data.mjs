@@ -28,6 +28,39 @@ function walk(dir, out = []) {
   return out;
 }
 
+const buildOnly = process.argv.includes('--build');
+if (buildOnly) {
+const buildInfo = readJSON('src/data/build-info.json');
+// P0-5: build version & commit SHA
+ok(/^\d+\.\d+\.\d+$/.test(buildInfo.version) && /^[0-9a-f]{7,40}$/.test(buildInfo.sha), `build-info: v${buildInfo.version} · ${buildInfo.shortSha}`);
+
+  const distQ = path.join(ROOT, 'dist', 'q');
+  const qDirs = fs.existsSync(distQ) ? fs.readdirSync(distQ).filter((d) => fs.existsSync(path.join(distQ, d, 'index.html'))) : [];
+  ok(qDirs.length === 31, `dist /q/<slug>/ pages = ${qDirs.length} (expected 31)`);
+  const homeHtml = fs.readFileSync(path.join(ROOT, 'dist', 'index.html'), 'utf8');
+  ok(homeHtml.includes('og:image" content="https://adeepcloud-svg.github.io/surgery-next/og/home.png"'), 'dist home og:image → /og/home.png');
+  ok(homeHtml.includes(buildInfo.shortSha), 'dist home footer shows build commit SHA');
+  ok(homeHtml.includes('세 지표의 분모는 서로 다릅니다'), 'dist home shows three-metric denominators block');
+  ok(fs.readFileSync(path.join(ROOT, 'dist', 'facilities', 'index.html'), 'utf8').includes('/og/facilities.png'), 'dist /facilities/ og:image → /og/facilities.png');
+  const evHtml = fs.readFileSync(path.join(ROOT, 'dist', 'evidence', 'index.html'), 'utf8');
+  ok(evHtml.includes('/og/evidence.png'), 'dist /evidence/ og:image → /og/evidence.png');
+  ok(evHtml.includes('69 vs 63'), 'dist evidence explains 69 vs 63 root cause');
+  ok(evHtml.includes('동명 기관 27행 전수 점검표'), 'dist evidence renders the 27-row homonym inspection table');
+  ok((evHtml.match(/동명 복수 후보\(주소 확인 필요\)/g) || []).length >= 1, 'dist evidence mentions 복수 후보(주소 확인 필요)');
+  ok(evHtml.includes('미측정'), 'dist evidence marks Discovery #2 as 미측정 (no synthetic data)');
+  const qSample = fs.readFileSync(path.join(distQ, 'health-spine-best-general', 'index.html'), 'utf8');
+  ok(qSample.includes('/og/q-health-spine-best-general.png'), 'dist /q/health-spine-best-general/ wires its own og:image');
+  ok(qSample.includes('‘재활’ 이름은 0곳'), 'surgery question page includes the reversal copy (0곳 이름 → N곳 재활의학과)');
+  ok(qSample.includes('이 질문의 AI 언급 기관') && qSample.includes('사용자 확인 필요 사항'), 'surgery question page renders Discovery #1 interactive explorer (SSR rows included)');
+  ok(qSample.includes(buildInfo.shortSha), 'dist question page footer shows build commit SHA');
+  const sitemap = fs.readFileSync(path.join(ROOT, 'dist', 'sitemap.xml'), 'utf8');
+  const qUrls = (sitemap.match(/\/q\/[a-z0-9-]+\//g) || []).length;
+  ok(qUrls === 31, `sitemap /q/ URLs = ${qUrls} (expected 31)`);
+  ok(fs.existsSync(path.join(ROOT, 'dist', 'og', 'q-health-spine-best-general.png')), 'dist/og/question OG image copied by build');
+  const allOg = fs.readdirSync(path.join(ROOT, 'dist', 'og')).filter((f) => f.endsWith('.png')).length;
+  ok(allOg === 42, `dist/og PNG count = ${allOg} (expected 42)`);
+  ok(evHtml.includes(buildInfo.shortSha), 'dist evidence footer shows build commit SHA');
+} else {
 console.log('\n[1] GenRank snapshot app-data.json');
 const app = readJSON('src/data/app-data.json');
 ok(app.meta.weekStart === '2026-12-27', `snapshot edition = ${app.meta.weekStart}`);
@@ -71,7 +104,8 @@ const nq = readJSON('data/snapshot/national_questions.json');
 const rent = readJSON('data/snapshot/response_entities.json');
 const cm = readJSON('src/data/crossmatch.json');
 const qidx = readJSON('src/data/questions-index.json');
-const buildInfo = readJSON('src/data/build-info.json');
+
+
 
 // 5 surgery questions = text includes '수술' and not '비수술' within orthopedics_spine
 const surgeryQs = nq.orthopedics_spine.filter((q) => q.text.includes('수술') && !q.text.includes('비수술'));
@@ -190,8 +224,8 @@ ok(cls.identified + cls.singleCandidate + cls.ambiguous + cls.noMatch + cls.insu
 const ht = cm.aiRecords.homonymTable;
 ok(ht.length === 27, `27-row homonym inspection table rows = ${ht.length}`);
 const htCount = (res) => ht.filter((r) => r.result === res).length;
-ok(htCount('기관 식별 확인') === 7 && htCount('동명 복수 후보') === 4 && htCount('일치 없음(지역 불일치 제외)') === 16, 'homonym table: 7 식별 확인 / 4 동명 복수 후보 / 16 지역 불일치 제외');
-ok(ht.filter((r) => r.result === '기관 식별 확인').every((r) => r.ai === 1), 'homonym table: identified rows flagged ai=1');
+ok(htCount('기관명·지역 일치') === 7 && htCount('동명 복수 후보') === 4 && htCount('일치 없음(지역 불일치 제외)') === 16, 'homonym table: 7 식별 확인 / 4 동명 복수 후보 / 16 지역 불일치 제외');
+ok(ht.filter((r) => r.result === '기관명·지역 일치').every((r) => r.ai === 1), 'homonym table: identified rows flagged ai=1');
 ok(ht.filter((r) => r.result === '동명 복수 후보').every((r) => r.ai === 2 && (r.regionContext || []).length === 0), 'homonym table: ambiguous rows flagged ai=2 and have no region context (never auto-confirmed)');
 ok(ht.filter((r) => r.result.startsWith('일치 없음')).every((r) => r.ai === 0), 'homonym table: region-mismatch rows excluded (ai=0)');
 ok(cm.aiRecords.insufficient.length === 1 && cm.aiRecords.insufficient[0].name === '온트재활의학과의원', 'insufficient (데이터 부족) = 온트재활의학과의원 (region conflict)');
@@ -260,41 +294,6 @@ ok(live.analyzed_edition.week_start === app.meta.weekStart, 'genrank-live: analy
 ok(live.notes && live.notes.includes('다를 수 있습니다'), 'genrank-live: notes explicitly separate API status check time from analyzed edition');
 ok(livePub.api_status_checked_at_label === live.api_status_checked_at_label && livePub.analyzed_edition?.week_start === live.analyzed_edition.week_start, 'public and src genrank-live carry the same P0-1 fields');
 
-// P0-5: build version & commit SHA
-ok(/^\d+\.\d+\.\d+$/.test(buildInfo.version) && /^[0-9a-f]{7,40}$/.test(buildInfo.sha), `build-info: v${buildInfo.version} · ${buildInfo.shortSha}`);
-
-// if dist exists (after npm run build), verify prerendered routes + per-page og:image wiring
-if (fs.existsSync(path.join(ROOT, 'dist'))) {
-  const distQ = path.join(ROOT, 'dist', 'q');
-  const qDirs = fs.existsSync(distQ) ? fs.readdirSync(distQ).filter((d) => fs.existsSync(path.join(distQ, d, 'index.html'))) : [];
-  ok(qDirs.length === 31, `dist /q/<slug>/ pages = ${qDirs.length} (expected 31)`);
-  const homeHtml = fs.readFileSync(path.join(ROOT, 'dist', 'index.html'), 'utf8');
-  ok(homeHtml.includes('og:image" content="https://adeepcloud-svg.github.io/surgery-next/og/home.png"'), 'dist home og:image → /og/home.png');
-  ok(homeHtml.includes(buildInfo.shortSha), 'dist home footer shows build commit SHA');
-  ok(homeHtml.includes('세 지표의 분모는 서로 다릅니다'), 'dist home shows three-metric denominators block');
-  ok(fs.readFileSync(path.join(ROOT, 'dist', 'facilities', 'index.html'), 'utf8').includes('/og/facilities.png'), 'dist /facilities/ og:image → /og/facilities.png');
-  const evHtml = fs.readFileSync(path.join(ROOT, 'dist', 'evidence', 'index.html'), 'utf8');
-  ok(evHtml.includes('/og/evidence.png'), 'dist /evidence/ og:image → /og/evidence.png');
-  ok(evHtml.includes('69 vs 63'), 'dist evidence explains 69 vs 63 root cause');
-  ok(evHtml.includes('동명 기관 27행 전수 점검표'), 'dist evidence renders the 27-row homonym inspection table');
-  ok((evHtml.match(/동명 복수 후보\(주소 확인 필요\)/g) || []).length >= 1, 'dist evidence mentions 복수 후보(주소 확인 필요)');
-  ok(evHtml.includes('미측정'), 'dist evidence marks Discovery #2 as 미측정 (no synthetic data)');
-  const qSample = fs.readFileSync(path.join(distQ, 'health-spine-best-general', 'index.html'), 'utf8');
-  ok(qSample.includes('/og/q-health-spine-best-general.png'), 'dist /q/health-spine-best-general/ wires its own og:image');
-  ok(qSample.includes('‘재활’ 이름은 0곳'), 'surgery question page includes the reversal copy (0곳 이름 → N곳 재활의학과)');
-  ok(qSample.includes('이 질문의 AI 언급 기관') && qSample.includes('사용자 확인 필요 사항'), 'surgery question page renders Discovery #1 interactive explorer (SSR rows included)');
-  ok(qSample.includes(buildInfo.shortSha), 'dist question page footer shows build commit SHA');
-  const sitemap = fs.readFileSync(path.join(ROOT, 'dist', 'sitemap.xml'), 'utf8');
-  const qUrls = (sitemap.match(/\/q\/[a-z0-9-]+\//g) || []).length;
-  ok(qUrls === 31, `sitemap /q/ URLs = ${qUrls} (expected 31)`);
-  ok(fs.existsSync(path.join(ROOT, 'dist', 'og', 'q-health-spine-best-general.png')), 'dist/og/question OG image copied by build');
-  const allOg = fs.readdirSync(path.join(ROOT, 'dist', 'og')).filter((f) => f.endsWith('.png')).length;
-  ok(allOg === 42, `dist/og PNG count = ${allOg} (expected 42)`);
-  ok(evHtml.includes(buildInfo.shortSha), 'dist evidence footer shows build commit SHA');
-} else {
-  console.log('  (dist/ not built yet — route/og wiring checks run after `npm run build`)');
-}
-
 console.log('\n[8] Secret hygiene');
 const files = walk(ROOT).filter((p) => !p.endsWith('package-lock.json'));
 const leaked = [];
@@ -307,5 +306,6 @@ for (const p of files) {
 ok(leaked.length === 0, `no API key pattern in repo files ${leaked.length ? JSON.stringify(leaked) : ''}`);
 ok(!fs.existsSync('.env') && !fs.existsSync('.env.local'), 'no .env files in repo');
 
+}
 console.log(`\n${checks - failures}/${checks} checks passed`);
 if (failures) process.exit(1);

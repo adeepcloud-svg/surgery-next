@@ -27,6 +27,7 @@ export type LiveView = {
   snapshotEdition: string;
   matches?: boolean;
   newEdition?: boolean;
+  contentMismatch?: boolean;
   message?: string;
   errorCode?: string;
   errorStatus?: number;
@@ -39,6 +40,16 @@ export type LiveView = {
 
 const STATIC: any = liveJson as any;
 
+function comparison(data: any) {
+  const saved = data.snapshot?.week_start;
+  const live = data.edition?.week_start;
+  const comparable = Boolean(saved && live);
+  return {
+    newEdition: comparable && saved !== live,
+    contentMismatch: comparable && saved === live && data.snapshot?.matches === false,
+  };
+}
+
 function staticFallback(): LiveView {
   if (STATIC?.status === 'ok') {
     const ed = STATIC.edition || {};
@@ -49,7 +60,7 @@ function staticFallback(): LiveView {
       methodology: String(ed.methodology_version || '—'),
       snapshotEdition: STATIC.snapshot?.week_start || ed.week_start || '—',
       matches: !!STATIC.snapshot?.matches,
-      newEdition: !!STATIC.new_edition_available,
+      ...comparison(STATIC),
       message: STATIC.message || '',
       proxyAbsent: false,
     };
@@ -114,12 +125,12 @@ async function doProbe(href: (to: string) => string): Promise<LiveView> {
         methodology: String(data.edition?.methodology_version || '—'),
         snapshotEdition: data.snapshot?.week_start || fb.edition,
         matches: !!data.snapshot?.matches,
-        newEdition: data.snapshot?.matches === false,
+        ...comparison(data),
         liveTotal: data.live?.orthopedics_total,
         liveTop: (data.live?.top3 || []).map((x: any) => x.name),
         apiCalls: data.api_calls,
         message:
-          data.snapshot?.matches === false
+          comparison(data).newEdition
             ? `저장된 스냅샷(${data.snapshot?.week_start})과 API 최신 에디션(${data.edition?.week_start})이 다릅니다.`
             : '',
       };
@@ -263,7 +274,8 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
             분석 측정 주차(화면 수치의 에디션) <strong>{view.snapshotEdition}</strong> · API 상태 확인 시각은 <strong>{view.checkedLabel}</strong> — 두 시각은
             다를 수 있습니다.
           </p>
-          {view.matches === false && (
+          {view.contentMismatch && <p className="api-warn">측정 주는 같지만 방법론 또는 순위 데이터가 다릅니다.</p>}
+          {view.newEdition && (
             <p className="api-warn">
               저장된 스냅샷(에디션 {view.snapshotEdition})과 API 최신 에디션({view.edition})이 다릅니다. 주간 갱신(fetch_genrank.mjs)과
               스냅샷 재수집이 필요합니다.
@@ -283,6 +295,7 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
             {view.matches === true ? ' · 그때 API 최신 에디션과 스냅샷이 일치했습니다.' : ''} — API 상태를 확인한 시각과 화면 수치의 측정 주차는
             다른 개념입니다.
           </p>
+          {view.contentMismatch && <p className="api-warn">측정 주는 같지만 방법론 또는 순위 데이터가 다릅니다.</p>}
           {view.newEdition && (
             <p className="api-warn">{view.message || '새 에디션이 발행되었습니다. 스냅샷 갱신이 필요합니다.'}</p>
           )}

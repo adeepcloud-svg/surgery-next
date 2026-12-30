@@ -32,16 +32,16 @@ const routes = [];
 
 routes.push({
   route: '/',
-  title: `수술 다음 — AI는 ‘재활’이라는 이름의 시설을 0곳 댔다. 그런데 그 병원 ${CMS.matchedSingle}곳은 실제로 재활의학과가 있었다 | GenRank ${META.weekStart}`,
-  description: `수술 질문 5개에 대한 AI 6곳의 답 ${s5.N}편 중 ${s5.any}편(${pct(s5.any, s5.N)})이 재활을 말했지만 답변 본문에 재활 시설 이름이 나온 답은 ${s5.namedAnswers}편. AI가 이름을 부른 고유 엔티티 ${s5.distinctEntities}개 중 ‘재활’ 이름은 0곳 — 그러나 심평원 공공데이터(재활의학과 ${FM.count.toLocaleString('ko-KR')}곳)와 공백 제거 이름을 대조하니 ${CMS.matchedSingle}곳은 실제로 ‘재활의학과’ 등재 기관이었다(단일 명칭 일치 · 동명 복수 후보 ${CMS.ambiguousNameCount}개 · 명칭 불일치 ${CMS.noNameMatch}개). 질문별 근거 페이지 31개, 지역 재활 기관 찾기, 수술 후 4주/8주/12주 일정. 출처: GenRank.com (측정 주 ${META.weekStart}, 방법론 ${META.methodology}) · 건강보험심사평가원.`,
+  title: `수술 다음 — AI는 ‘재활’이라는 이름의 시설을 0곳 댔다. 심평원 등재 기관명 단일 일치 후보 ${CMS.matchedSingle}개 | GenRank ${META.weekStart}`,
+  description: `수술 질문 5개에 대한 AI 6곳의 답 ${s5.N}편 중 ${s5.any}편(${pct(s5.any, s5.N)})이 재활을 말했지만 답변 본문에 재활 시설 이름이 나온 답은 ${s5.namedAnswers}편. AI가 이름을 부른 고유 엔티티 ${s5.distinctEntities}개 중 ‘재활’ 이름은 0곳 — 그러나 심평원 공공데이터(재활의학과 ${FM.count.toLocaleString('ko-KR')}곳)와 공백 제거 이름을 대조하니 단일 명칭 후보 ${CMS.matchedSingle}개가 나왔다(단일 명칭 일치 · 동명 복수 후보 ${CMS.ambiguousNameCount}개 · 명칭 불일치 ${CMS.noNameMatch}개). 질문별 근거 페이지 31개, 지역 재활 기관 찾기, 수술 후 4주/8주/12주 일정. 출처: GenRank.com (측정 주 ${META.weekStart}, 방법론 ${META.methodology}) · 건강보험심사평가원.`,
   image: '/og/home.png',
   extra: { 'article:modified_time': `${META.weekStart}T00:00:00+09:00` },
 });
 
 routes.push({
   route: '/evidence/',
-  title: `근거와 방법론 — ‘재활’ 이름 0곳 vs 실제 재활의학과 ${CMS.matchedSingle}곳 · AI 15질문 90답의 재활 공백 | 수술 다음`,
-  description: `정형외과·척추 활성 질문 15개 × AI 6곳 = 90편. ${wd.any}편(${pct(wd.any, wd.N)})이 재활을 말했고 답변 본문에 재활 시설 이름이 나온 답은 ${wd.named}편. 반전 검증: 수술 질문 5개의 고유 엔티티 ${CMS.namedEntities}개(언급 ${CMS.namedEntityMentions}회 · 공백 제거 기준) 중 이름에 ‘재활’ 0곳, 심평원 ‘재활의학과’ 등재 단일 명칭 후보 ${CMS.matchedSingle}곳 · 동명 복수 후보 ${CMS.ambiguousNameCount}개 · 일치 없음 ${CMS.noNameMatch}개. AI 기록 이름 일치 94행 5분류: 기관 식별 확인 ${cm.aiRecords.classification.identified} · 단일 명칭 후보 ${cm.aiRecords.classification.singleCandidate} · 동명 복수 후보 ${cm.aiRecords.classification.ambiguous} · 일치 없음 ${cm.aiRecords.classification.noMatch} · 데이터 부족 ${cm.aiRecords.classification.insufficient}. 69 vs 63 차이는 질문당 상위 20개 상한 때문임을 원본 raw로 확인. 출처: GenRank.com · 건강보험심사평가원.`,
+  title: `근거와 방법론 — ‘재활’ 이름 0곳 vs 심평원 등재 기관명 단일 일치 후보 ${CMS.matchedSingle}개 · AI 15질문 90답의 재활 공백 | 수술 다음`,
+  description: `정형외과·척추 활성 질문 15개 × AI 6곳 = 90편. ${wd.any}편(${pct(wd.any, wd.N)})이 재활을 말했고 답변 본문에 재활 시설 이름이 나온 답은 ${wd.named}편. 반전 검증: 수술 질문 5개의 고유 엔티티 ${CMS.namedEntities}개(언급 ${CMS.namedEntityMentions}회 · 공백 제거 기준) 중 이름에 ‘재활’ 0곳, 심평원 ‘재활의학과’ 등재 단일 명칭 후보 ${CMS.matchedSingle}곳 · 동명 복수 후보 ${CMS.ambiguousNameCount}개 · 일치 없음 ${CMS.noNameMatch}개. AI 기록 이름 일치 94행 5분류: 기관명·지역 일치 ${cm.aiRecords.classification.identified} · 단일 명칭 후보 ${cm.aiRecords.classification.singleCandidate} · 동명 복수 후보 ${cm.aiRecords.classification.ambiguous} · 일치 없음 ${cm.aiRecords.classification.noMatch} · 데이터 부족 ${cm.aiRecords.classification.insufficient}. 69 vs 63 차이는 질문당 상위 20개 상한 때문임을 원본 raw로 확인. 출처: GenRank.com · 건강보험심사평가원.`,
   image: '/og/evidence.png',
 });
 
@@ -54,8 +54,8 @@ routes.push({
 
 routes.push({
   route: '/facilities/',
-  title: `지역별 재활·물리치료 기관 찾기 — AI ‘재활’ 이름 0곳, 실제 재활의학과 ${CMS.matchedSingle}곳 · 심평원 ${FM.count.toLocaleString('ko-KR')}곳 | 수술 다음`,
-  description: `AI 30답 본문에 재활 시설 이름은 0곳. 그런데 AI가 이름을 부른 병원 ${CMS.namedEntities}개 중 ${CMS.matchedSingle}곳은 심평원에 ‘재활의학과’가 등재된 기관이었다. 건강보험심사평가원 「전국 병의원 및 약국 현황」(${FM.as_of} 기준) 재활의학과 ${FM.count.toLocaleString('ko-KR')}곳(전국 모집단). 시·도·시·군·구와 수술·재활 유형으로 찾고, AI 기록은 기관 식별 확인 ${FM.aiIdentified} · 단일 명칭 후보 ${FM.aiSingleCandidate} · 동명 복수 후보 ${FM.aiAmbiguousRows}행(주소 확인 필요) · 데이터 부족 ${FM.aiInsufficientRows}행으로 표시합니다. 출처: 건강보험심사평가원 · GenRank.com.`,
+  title: `지역별 재활·물리치료 기관 찾기 — AI ‘재활’ 이름 0곳, 심평원 등재 기관명 단일 일치 후보 ${CMS.matchedSingle}개 · 심평원 ${FM.count.toLocaleString('ko-KR')}곳 | 수술 다음`,
+  description: `AI 30답 본문에 재활 시설 이름은 0곳. 그런데 AI가 이름을 부른 병원 ${CMS.namedEntities}개 중 심평원 등재 기관명 단일 일치 후보는 ${CMS.matchedSingle}개였다. 건강보험심사평가원 「전국 병의원 및 약국 현황」(${FM.as_of} 기준) 재활의학과 ${FM.count.toLocaleString('ko-KR')}곳(전국 모집단). 시·도·시·군·구와 수술·재활 유형으로 찾고, AI 기록은 기관명·지역 일치 ${FM.aiIdentified} · 단일 명칭 후보 ${FM.aiSingleCandidate} · 동명 복수 후보 ${FM.aiAmbiguousRows}행(주소 확인 필요) · 데이터 부족 ${FM.aiInsufficientRows}행으로 표시합니다. 출처: 건강보험심사평가원 · GenRank.com.`,
   image: '/og/facilities.png',
 });
 

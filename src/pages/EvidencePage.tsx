@@ -96,7 +96,7 @@ export default function EvidencePage() {
           <div className="stat-sheet red">
             <span className="ss-n">{s5.namedAnswers}<small>/{s5.N}편</small></span>
             <span className="ss-l">이번 주 <b>답변 본문</b>에 재활 시설 이름이 나온 답 · AI가 이름을 부른 고유 엔티티 {s5.distinctEntities}곳 중 ‘재활’ {s5.rehabNamedDistinct}곳</span>
-            <span className="ss-s">하지만 심평원 ‘재활의학과’ 등재 확인 <b>{cmS.matchedSingle}곳</b> (단일 명칭 일치) → 반전 검증</span>
+            <span className="ss-s">하지만 심평원 등재 기관명 단일 일치 후보 <b>{cmS.matchedSingle}곳</b> (단일 명칭 일치) → 반전 검증</span>
           </div>
           <div className="stat-sheet">
             <span className="ss-n">{wd.any}<small>/{wd.N}편</small></span>
@@ -929,16 +929,16 @@ export default function EvidencePage() {
               <p className="sec-sub">
                 AI가 수술 질문 5개에서 이름으로 부른 고유 엔티티 {cmS.namedEntities}개(언급 {cmS.namedEntityMentions}회) 중 이름에 ‘재활’이 들어간 곳은{' '}
                 <b className="red">0곳</b>이었습니다. 그 {cmS.namedEntities}개를 심평원 「전국 병의원 및 약국 현황」({FAC_META.as_of} 기준)의 진료과목
-                ‘재활의학과’ 등재 의료기관 {num(FAC_META.count)}곳과 대조하니, 이름에 ‘재활’이 없어도 실제로 ‘재활의학과’를 둔 기관이
-                확인됐습니다. 과장하지 않기 위해 5가지로 나눠 셉니다 — 기관 식별 확인 · 단일 명칭 후보 · 동명 복수 후보 · 일치 없음 · 데이터 부족.
+                ‘재활의학과’ 등재 의료기관 {num(FAC_META.count)}곳과 대조하니, 단일 명칭 후보가
+                확인됐습니다. 과장하지 않기 위해 5가지로 나눠 셉니다 — 기관명·지역 일치 · 단일 명칭 후보 · 동명 복수 후보 · 일치 없음 · 데이터 부족.
               </p>
             </div>
           </div>
 
           <div className="cm-hero">
             <p className="cm-claim">
-              ‘재활’이라는 이름이 붙은 곳은 <b className="red">0곳</b> — 하지만 실제 ‘재활의학과’를 둔 곳은 확인 결과{' '}
-              <b className="good">{cmS.matchedSingle}곳</b> 있었다
+              ‘재활’이라는 이름이 붙은 곳은 <b className="red">0곳</b> — 심평원 등재 기관명 단일 일치 후보{' '}
+              <b className="good">{cmS.matchedSingle}개</b>
             </p>
             <div
               className="cm-bar"
@@ -946,7 +946,7 @@ export default function EvidencePage() {
               aria-label={`AI가 이름을 부른 고유 엔티티 ${cmS.namedEntities}개: 재활의학과 등재 단일 명칭 후보 ${cmS.matchedSingle}곳, 동명 복수 후보 ${cmS.ambiguousNameCount}개, 명칭 불일치 ${cmS.noNameMatch}개`}
             >
               <span className="cm-seg good" style={{ width: cmSeg(cmS.matchedSingle) }}>
-                <b>{cmS.matchedSingle}</b> 재활의학과 등재 확인
+                <b>{cmS.matchedSingle}</b> 재활의학과 등재 명칭 후보
               </span>
               <span className="cm-seg warn" style={{ width: cmSeg(cmS.ambiguousNameCount) }} />
               <span className="cm-seg muted" style={{ width: cmSeg(cmS.noNameMatch) }}>
@@ -989,7 +989,7 @@ export default function EvidencePage() {
               나온 답은 <b>{s5.namedAnswers}/{s5.N}편</b>입니다.
             </article>
             <article className="abc-card">
-              <h3>C. 해당 기관의 실제 ‘재활의학과’ 신고 여부</h3>
+              <h3>C. 해당 기관의 재활의학과 등재 목록 대조</h3>
               <span className="abc-n">
                 {cmS.matchedSingle} / {cmS.namedEntities}개
               </span>
@@ -1004,7 +1004,7 @@ export default function EvidencePage() {
           <div className="cm-class-grid">
             <div className="cm-class id">
               <b>{cmS.classification.identified}</b>
-              <span>기관 식별 확인 — 이름 + 지역·주소 문맥 일치</span>
+              <span>기관명·지역 일치 — 이름 + 지역·주소 문맥 일치</span>
             </div>
             <div className="cm-class cand">
               <b>{cmS.classification.singleCandidate}</b>
@@ -1048,7 +1048,7 @@ export default function EvidencePage() {
                 </li>
                 <li>
                   <b>판정</b>: 이름이 1곳만 일치해도 지역·주소 문맥이 없으면 <b>단일 명칭 후보</b>(확정 아님) · 이름 + GenRank 지역·주소 문맥까지
-                  1곳으로 좁혀지면 <b>기관 식별 확인</b> · 같은 이름이 여러 곳이고 문맥으로 갈리지 않으면 <b>동명 복수 후보(주소 확인 필요)</b> ·
+                  1곳으로 좁혀지면 <b>기관명·지역 일치</b> · 같은 이름이 여러 곳이고 문맥으로 갈리지 않으면 <b>동명 복수 후보(주소 확인 필요)</b> ·
                   이름이 목록에 없으면 <b>일치 없음</b> · 문맥과 HIRA 소재지가 어긋나면 <b>데이터 부족</b>.
                 </li>
                 <li>
@@ -1153,7 +1153,7 @@ export default function EvidencePage() {
               <div className="cm-class-grid">
                 <div className="cm-class id">
                   <b>{cmAi.classification.identified}</b>
-                  <span>기관 식별 확인</span>
+                  <span>기관명·지역 일치</span>
                 </div>
                 <div className="cm-class cand">
                   <b>{cmAi.classification.singleCandidate}</b>
@@ -1175,7 +1175,7 @@ export default function EvidencePage() {
               <p className="ev-p">
                 GenRank.com 저장 데이터의 재활 시설 이름 {cmAi.aiNamesAll}개 중 심평원 ‘재활의학과’ 목록과 공백 제거 이름이 맞은 것은{' '}
                 {cmAi.matchedNames}개 이름 · {cmAi.rowsBefore}행이었습니다. 그중 동명 기관 {cmAi.homonymNamesBefore}개 이름(
-                {cmAi.homonymRowsBefore}행)은 지역 문맥으로 1곳만 남는 {cmAi.resolvedByRegion.length}개 이름만 ‘기관 식별 확인’으로 남기고, 지역과
+                {cmAi.homonymRowsBefore}행)은 지역 문맥으로 1곳만 남는 {cmAi.resolvedByRegion.length}개 이름만 ‘기관명·지역 일치’으로 남기고, 지역과
                 맞지 않는 {cmAi.removedFalseRows}행은 ‘일치 없음(제외)’으로 돌렸습니다. 단독 일치 이름 중 지역 문맥까지 맞는 56행은 ‘기관 식별
                 확인’, 지역 문맥이 없는 10행은 ‘단일 명칭 후보’, 지역이 어긋난 1행(온트재활의학과의원)은 ‘데이터 부족’입니다. 동명 기관을
                 지역·주소 없이 자동 확정한 행은 0행입니다.
@@ -1215,7 +1215,7 @@ export default function EvidencePage() {
             <div className="tbl-wrap">
               <table className="tbl narrow cm-tbl">
                 <caption>
-                  이름이 같은 심평원 기관 27행 각각을 GenRank 지역 문맥(시·도·시·군·구)과 대조한 결과. 문맥이 1곳으로 좁힌 7행만 ‘기관 식별 확인’,
+                  이름이 같은 심평원 기관 27행 각각을 GenRank 지역 문맥(시·도·시·군·구)과 대조한 결과. 문맥이 1곳으로 좁힌 7행만 ‘기관명·지역 일치’,
                   문맥이 없는 4행은 ‘동명 복수 후보(주소 확인 필요)’, 지역이 맞지 않는 16행은 ‘일치 없음(지역 불일치 제외)’.
                 </caption>
                 <thead>
@@ -1240,7 +1240,7 @@ export default function EvidencePage() {
                           ? r.regionContext.map((c: any) => `${c.name}(${c.sido})`).join(', ')
                           : '없음(부위 질문·순위표)'}
                       </td>
-                      <td className={r.result === '기관 식별 확인' ? 'hot' : r.result.startsWith('동명') ? '' : 'zero'}>{r.result}</td>
+                      <td className={r.result === '기관명·지역 일치' ? 'hot' : r.result.startsWith('동명') ? '' : 'zero'}>{r.result}</td>
                     </tr>
                   ))}
                 </tbody>

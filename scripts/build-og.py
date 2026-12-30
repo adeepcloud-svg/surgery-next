@@ -50,6 +50,7 @@ FONT_CANDIDATES_BOLD = [
 ]
 FONT_CANDIDATES_SERIF = [
     os.environ.get("OG_FONT_SERIF", ""),
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
     "/usr/share/fonts/pickle-hwp/NotoSerifCJKkr-Regular.ttf",
     "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf",
     "/workspace/tmp/fonts/NotoSansCJKkr-Regular.otf",
@@ -205,10 +206,10 @@ def main():
     files.append(make_topic(
         "home.png",
         "반전 검증 · ‘이름’이 아니라 ‘진료과’를 봤다",
-        f"‘재활’이라는 이름이 붙은 곳은 0곳 —\n하지만 실제 ‘재활의학과’를 둔 곳은 {cs['matchedSingle']}곳이었다",
+        f"‘재활’이라는 이름이 붙은 곳은 0곳 —\n심평원 등재 기관명 단일 일치 후보 {cs['matchedSingle']}개",
         f"수술 질문 5개 × AI 6곳 = {s5['N']}편 · 재활 언급 {s5['any']}/{s5['N']} · 답변 본문 시설 이름 {s5['namedAnswers']}/{s5['N']} · "
         f"AI가 부른 고유 엔티티 {cs['namedEntities']}개를 심평원 {kr(fac['count'])}곳과 공백 제거 이름 대조",
-        [("0곳", "이름에 ‘재활’ 포함", RED), (f"{cs['matchedSingle']}곳", "심평원 ‘재활의학과’ 등재 확인 (단일 명칭 후보)", SLATE),
+        [("0곳", "이름에 ‘재활’ 포함", RED), (f"{cs['matchedSingle']}개", "심평원 등재 기관명 단일 일치 후보", SLATE),
          (f"{cs['ambiguousNameCount']}개", f"동명 복수 후보(주소 확인 필요) · 일치 없음 {cs['noNameMatch']}", INK)],
         "출처: GenRank.com (2026-12-27, 방법론 7.3) · 건강보험심사평가원 「전국 병의원 및 약국 현황」 2026.9 · 재현 scripts/build-crossmatch.py",
     ))
@@ -216,9 +217,9 @@ def main():
     files.append(make_topic(
         "facilities.png",
         "지역별 재활·물리치료 기관 찾기 · 심평원 공공데이터",
-        f"AI는 ‘재활’이라는 이름의 시설을 0곳 댔다.\n그런데 그 병원 {cs['matchedSingle']}곳은 실제로 재활의학과가 있었다.\n심평원에는 {kr(fac['count'])}곳이 있다.",
-        f"시·도·시·군·구·수술·재활 유형 필터 · 전화·지도 연결 · AI 기록 기관 식별 확인 {fac['aiIdentified']} · 단일 명칭 후보 {fac['aiSingleCandidate']} · 동명 복수 후보 {fac['aiAmbiguousRows']}행(주소 확인 필요) · 데이터 부족 {fac['aiInsufficientRows']}행",
-        [(f"{cs['matchedSingle']}곳", "AI가 이름을 댄 병원 중 실제 재활의학과 등재 (단일 명칭 후보)", SLATE), (kr(fac['count']), "심평원 재활의학과 등재 의료기관 (전국 모집단)", INK),
+        f"AI는 ‘재활’이라는 이름의 시설을 0곳 댔다.\n심평원 등재 기관명 단일 일치 후보 {cs['matchedSingle']}개.\n심평원에는 {kr(fac['count'])}곳이 있다.",
+        f"시·도·시·군·구·수술·재활 유형 필터 · 전화·지도 연결 · AI 기록 기관명·지역 일치 {fac['aiIdentified']} · 단일 명칭 후보 {fac['aiSingleCandidate']} · 동명 복수 후보 {fac['aiAmbiguousRows']}행(주소 확인 필요) · 데이터 부족 {fac['aiInsufficientRows']}행",
+        [(f"{cs['matchedSingle']}개", "심평원 등재 기관명 단일 일치 후보", SLATE), (kr(fac['count']), "심평원 재활의학과 등재 의료기관 (전국 모집단)", INK),
          (f"{ai['flaggedRows']}행", f"AI 기록 5분류 합계 (대조 전 {ai['rowsBefore']}행 · 동명 {ai['homonymRowsBefore']}행 점검)", INK)],
         "출처: 건강보험심사평가원 「전국 병의원 및 약국 현황」 2026.9 (data.go.kr/15051059) · GenRank.com · AI 답변 본문 언급 아님",
     ))
@@ -226,10 +227,10 @@ def main():
     files.append(make_topic(
         "evidence.png",
         "근거 · 방법론 · 한계",
-        f"‘재활’ 이름 0곳 vs 실제 재활의학과 {cs['matchedSingle']}곳\n{cs['namedEntities']}개 엔티티를 심평원 {kr(fac['count'])}곳과 대조한 기록",
+        f"‘재활’ 이름 0곳 vs 단일 명칭 후보 {cs['matchedSingle']}개\n{cs['namedEntities']}개 엔티티를 심평원 {kr(fac['count'])}곳과 대조한 기록",
         f"공백만 제거한 이름 완전 일치 · 별칭 매칭 안 함 · 단일 명칭 후보 {cs['matchedSingle']} · 동명 복수 후보 {cs['ambiguousNameCount']} · 일치 없음 {cs['noNameMatch']} · "
         f"질문 15개 90편 중 재활 언급 {wd['any']}/90 · 본문 시설 이름 {wd['named']}/90",
-        [(f"{cs['matchedSingle']}곳", "심평원 재활의학과 등재 단일 명칭 후보", SLATE), (f"{cs['namedEntities']}개", f"AI가 부른 고유 엔티티 (언급 {cs['namedEntityMentions']}회)", INK),
+        [(f"{cs['matchedSingle']}개", "심평원 재활의학과 등재 단일 명칭 후보", SLATE), (f"{cs['namedEntities']}개", f"AI가 부른 고유 엔티티 (언급 {cs['namedEntityMentions']}회)", INK),
          (f"{ai['flaggedRows']}행", f"AI 기록 5분류 (식별 {ai['classification']['identified']}·후보 {ai['classification']['singleCandidate']}·복수 {ai['classification']['ambiguous']}·부족 {ai['classification']['insufficient']})", INK)],
         "출처: GenRank.com (2026-12-27, 방법론 7.3) · 건강보험심사평가원 2026.9 · 모든 수치 재현 가능 (npm test)",
     ))
@@ -262,7 +263,7 @@ def main():
                    f"이 질문의 엔티티 {cmq['names']}개 중 ‘재활’ 이름 0곳, 심평원 재활의학과 등재 단일 명칭 일치 {len(cmq['confirmed'])}곳 · "
                    f"동명 복수 후보 {len(cmq['ambiguous'])} · 명칭 불일치 {cmq['noMatch']}")
             stats = [(f"0/{q['answers']}", "답변 본문에 재활 시설 이름", RED),
-                     (f"{len(cmq['confirmed'])}곳", "이 질문에서 이름을 부른 재활의학과 등재 기관", SLATE),
+                     (f"{len(cmq['confirmed'])}곳", "심평원 등재 기관명 단일 일치 후보", SLATE),
                      (f"{q['any']}/{q['answers']}", "재활 관련 낱말 언급", INK)]
         else:
             sub = (f"AI 6곳 답 {q['answers']}편 · 재활 언급 {q['any']}편({round(q['any']/q['answers']*100, 1)}%) · "

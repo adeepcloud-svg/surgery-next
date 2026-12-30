@@ -160,8 +160,7 @@ export default function Home() {
               <p className="lede">
                 정형외과·척추 ‘수술’ 질문 5개 × AI 6곳 = 30편을 전부 읽었습니다. 25편이 재활·물리치료·도수치료를
                 언급했지만(‘재활’만 24편), AI가 이름을 부른 고유 엔티티 {s5.distinctEntities}곳 중 ‘재활’이 들어간 곳은 0곳이었습니다. 그런데 그{' '}
-                {s5.distinctEntities}곳을 심평원 공공데이터와 이름으로 대조하니, <strong>{cmS.matchedSingle}곳은 실제로 ‘재활의학과’를 둔 의료기관</strong>이었습니다(단일
-                명칭 일치 · 동명 복수 후보 {cmS.ambiguousNameCount}개 · 명칭 불일치 {cmS.noNameMatch}개). 수술을 앞둔 사람과 가족이 퇴원 다음 날 무엇을
+                {s5.distinctEntities}개를 대조한 결과는 <strong>심평원 등재 기관명 단일 일치 후보 {cmS.matchedSingle}개</strong>, 동명 복수 후보 {cmS.ambiguousNameCount}개, 명칭 불일치 {cmS.noNameMatch}개였습니다. 수술을 앞둔 사람과 가족이 퇴원 다음 날 무엇을
                 물어야 하는지 이 차트에 담았습니다.
               </p>
               <div className="hero-actions">
@@ -209,8 +208,8 @@ export default function Home() {
                     <dd className="red">0곳</dd>
                   </div>
                   <div>
-                    <dt>심평원 ‘재활의학과’ 등재 확인</dt>
-                    <dd>{cmS.matchedSingle}곳 <small>(단일 명칭 일치)</small></dd>
+                    <dt>심평원 등재 기관명 단일 일치 후보</dt>
+                    <dd>{cmS.matchedSingle}개</dd>
                   </div>
                 </dl>
                 <p className="hs-foot">
@@ -321,20 +320,19 @@ export default function Home() {
               <div className="bias-reversal" id="reversal">
                 <p className="bp-kicker">반전 발견 — “이름에 ‘재활’이 없으면, 정말 재활의학과도 없을까?”</p>
                 <h3 className="br-h">
-                  ‘재활’이라는 이름이 붙은 곳은 0곳 — 하지만 실제 ‘재활의학과’를 둔 곳은 확인 결과{' '}
-                  <span className="hl-ink">{cmS.matchedSingle}곳</span> 있었다
+                  ‘재활’이라는 이름이 붙은 곳은 0곳 — 심평원 등재 기관명 단일 일치 후보{' '}
+                  <span className="hl-ink">{cmS.matchedSingle}개</span>
                 </h3>
                 <p className="bp-text">
                   AI가 수술 질문 5개에서 이름으로 부른 고유 엔티티 <strong>{cmS.namedEntities}개</strong>(언급 {cmS.namedEntityMentions}회)를 건강보험심사평가원
                   「전국 병의원 및 약국 현황」({FAC_META.as_of} 기준)의 진료과목 ‘재활의학과’ 등재 의료기관 {num(FAC_META.count)}곳과 공백을 제거한
-                  <strong> 이름 완전 일치</strong>로 대조했습니다. 이름에 ‘재활’이 들어간 곳은 0곳이었지만, 이름이 달라도 실제로 재활의학과를 둔
-                  곳은 단일 명칭 일치만 <strong>{cmS.matchedSingle}곳</strong>이었습니다. 같은 이름의 기관이 여러 곳인 {cmS.ambiguousNameCount}개
+                  <strong> 이름 완전 일치</strong>로 대조했습니다. 이름에 ‘재활’이 들어간 곳은 0곳이었지만, 심평원 등재 기관명 단일 일치 후보는 <strong>{cmS.matchedSingle}곳</strong>이었습니다. 같은 이름의 기관이 여러 곳인 {cmS.ambiguousNameCount}개
                   이름은 확정하지 않고 ‘복수 후보(주소 확인 필요)’로 표시했으며, 이름이 다른 {cmS.noNameMatch}개는 별칭 매칭을 하지 않아 확정하지 않았습니다.
                 </p>
 
-                <div className="cm-bar" role="img" aria-label={`AI가 이름을 부른 고유 엔티티 ${cmS.namedEntities}개: 재활의학과 등재 확인 ${cmS.matchedSingle}곳, 동명 복수 후보 ${cmS.ambiguousNameCount}개, 명칭 불일치 ${cmS.noNameMatch}개`}>
+                <div className="cm-bar" role="img" aria-label={`AI가 이름을 부른 고유 엔티티 ${cmS.namedEntities}개: 재활의학과 등재 명칭 후보 ${cmS.matchedSingle}곳, 동명 복수 후보 ${cmS.ambiguousNameCount}개, 명칭 불일치 ${cmS.noNameMatch}개`}>
                   <span className="cm-seg good" style={{ width: cmSeg(cmS.matchedSingle) }}>
-                    <b>{cmS.matchedSingle}</b> 재활의학과 등재 확인
+                    <b>{cmS.matchedSingle}</b> 재활의학과 등재 명칭 후보
                   </span>
                   <span className="cm-seg warn" style={{ width: cmSeg(cmS.ambiguousNameCount) }} title={`동명 복수 후보 ${cmS.ambiguousNameCount}개(${cmS.ambiguousCandidateRows}곳 후보)`} />
                   <span className="cm-seg muted" style={{ width: cmSeg(cmS.noNameMatch) }}>
@@ -383,7 +381,7 @@ export default function Home() {
                       도 {s5.namedAnswers}/{s5.N})
                     </li>
                     <li>
-                      <b>C. 실제 ‘재활의학과’ 신고</b> — 같은 {cmS.namedEntities}개 기준: 단일 명칭 일치 {cmS.matchedSingle} · 동명 복수 후보{' '}
+                      <b>C. 재활의학과 등재 목록 대조</b> — 같은 {cmS.namedEntities}개 기준: 단일 명칭 일치 {cmS.matchedSingle} · 동명 복수 후보{' '}
                       {cmS.ambiguousNameCount} · 일치 없음 {cmS.noNameMatch}. 심평원 {num(FAC_META.count)}곳은 전국 모집단 수이며 30답의 분모가 아닙니다.
                     </li>
                   </ul>

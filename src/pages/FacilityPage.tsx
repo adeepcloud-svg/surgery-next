@@ -204,15 +204,14 @@ export default function FacilityPage() {
           <h1>
             AI는 ‘재활’이라는 이름의 시설을 <span className="hl-red">0곳</span> 댔다.
             <br />
-            그런데 AI가 이름을 댄 병원 <span className="hl-ink">{cmS.matchedSingle}곳</span>은 실제로 ‘재활의학과’를 두고 있었다.
+            심평원 등재 기관명 단일 일치 후보 <span className="hl-ink">{cmS.matchedSingle}개</span>
             <br />
             심평원 공공데이터에는 <span className="hl-ink">{num(FAC_META.count)}곳</span>이 있다.
           </h1>
           <p className="lede">
             수술 질문 5개에 대한 AI 6곳의 답 {HOOK_S5.N}편 중 답변 본문에 재활 시설 이름이 나온 답은 {HOOK_S5.namedAnswers}편이었습니다.
             AI가 이름으로 부른 고유 엔티티 {cmS.namedEntities}개를 심평원 「전국 병의원 및 약국 현황」({FAC_META.as_of} 추출)과 공백 제거
-            이름 완전 일치로 대조하니, 이름에 ‘재활’이 들어간 곳은 0곳이지만 <strong>{cmS.matchedSingle}곳은 실제로 진료과목 ‘재활의학과’를 둔
-            의료기관</strong>이었습니다(단일 명칭 일치 · 동명 복수 후보 {cmS.ambiguousNameCount}개 · 명칭 불일치 {cmS.noNameMatch}개).
+            이름을 대조한 결과 <strong>단일 명칭 후보 {cmS.matchedSingle}개</strong>, 동명 복수 후보 {cmS.ambiguousNameCount}개, 명칭 불일치 {cmS.noNameMatch}개였습니다.
             심평원에 ‘재활의학과’가 등재된 의료기관은 전국{' '}
             <strong>{num(FAC_META.count)}곳</strong>입니다. 시·도와 시·군·구, 수술·재활 유형으로 좁혀 내 동네 기관을 찾고,
             GenRank.com 저장 데이터와 이름이 맞는 곳은 ‘AI 기록’으로 표시했습니다.
@@ -255,10 +254,10 @@ export default function FacilityPage() {
               <small>곳</small>
             </span>
             <span className="ss-l">
-              위 기관 중 GenRank.com 저장 데이터 이름과 <b>공백 제거 완전 일치</b>한 ‘AI 기록’ — 기관 식별 확인 + 단일 명칭 후보
+              위 기관 중 GenRank.com 저장 데이터 이름과 <b>공백 제거 완전 일치</b>한 ‘AI 기록’ — 기관명·지역 일치 + 단일 명칭 후보
             </span>
             <span className="ss-s">
-              기관 식별 확인 {num(FAC_META.aiIdentified)} · 단일 명칭 후보 {num(FAC_META.aiSingleCandidate)} · 동명 복수 후보{' '}
+              기관명·지역 일치 {num(FAC_META.aiIdentified)} · 단일 명칭 후보 {num(FAC_META.aiSingleCandidate)} · 동명 복수 후보{' '}
               {num(FAC_META.aiAmbiguousRows)}행 · 데이터 부족 {num(FAC_META.aiInsufficientRows)}행 · 지역 불일치 제외 16행 (대조 전{' '}
               {num(FAC_META.aiBeforeRows)}행)
             </span>
@@ -413,7 +412,7 @@ export default function FacilityPage() {
           </div>
 
           <p className="fac-ai-key">
-            <span className="fac-ai">기관 식별 확인</span> = 이름이 1곳만 일치하고 GenRank 지역(시·도·시·군·구) 문맥과 소재가 맞거나 동명 중 지역으로 1곳만 남음 ·{' '}
+            <span className="fac-ai">기관명·지역 일치</span> = 이름이 1곳만 일치하고 GenRank 지역(시·도·시·군·구) 문맥과 소재가 맞거나 동명 중 지역으로 1곳만 남음 ·{' '}
             <span className="fac-ai">단일 명칭 후보</span> = 이름이 1곳만 일치하지만 지역 문맥 없음(확정 아님) ·{' '}
             <span className="fac-ai amb">동명 복수 후보(주소 확인 필요)</span> = 같은 이름이 여러 곳 ·{' '}
             <span className="fac-ai ins">데이터 부족</span> = 지역 문맥과 HIRA 소재지가 어긋나 확인 불가. AI <b>답변 본문</b>에 이름이 나온 것은 아닙니다.
@@ -463,7 +462,7 @@ export default function FacilityPage() {
                       )}
                       {it.ai === 1 && it.air === 'identified' && (
                         <span className="fac-ai id" title="이름이 1곳만 일치하고 GenRank 지역 문맥과 소재가 맞음 (또는 동명 중 지역으로 1곳만 남음)">
-                          AI 기록 · 기관 식별 확인
+                          AI 기록 · 기관명·지역 일치
                         </span>
                       )}
                       {it.ai === 1 && it.air === 'single' && (
@@ -563,7 +562,7 @@ export default function FacilityPage() {
                   <li key={i}>{l}</li>
                 ))}
                 <li>
-                  AI 기록 표시는 기관 식별 확인 {num(FAC_META.aiIdentified)}곳 · 단일 명칭 후보 {num(FAC_META.aiSingleCandidate)}곳 · 동명 복수 후보{' '}
+                  AI 기록 표시는 기관명·지역 일치 {num(FAC_META.aiIdentified)}곳 · 단일 명칭 후보 {num(FAC_META.aiSingleCandidate)}곳 · 동명 복수 후보{' '}
                   {num(FAC_META.aiAmbiguousRows)}행 · 데이터 부족 {num(FAC_META.aiInsufficientRows)}행입니다. 대조 전 이름 일치 {num(FAC_META.aiBeforeRows)}행 중
                   동명 기관 {num(FAC_META.aiHomonymRowsBefore)}행을 지역 문맥으로 재검증해, 지역 불일치 16행은 제외했습니다. 동명 기관은 지역·주소 없이
                   자동 확정하지 않았고, 이름이 다른 기관은 별칭으로 이어 붙이지 않았습니다.

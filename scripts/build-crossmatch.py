@@ -37,13 +37,13 @@ NORMALIZATION RULE (applied to every name before any comparison):
      HIRA 7,501곳 is the NATIONAL population size and is NEVER used as a denominator for the 30 answers.
 
 === P0-3: strict 5-way classification (zero auto-confirmation of homonyms without region/address) ===
-  기관 식별 확인 / 단일 명칭 후보 / 동명 복수 후보 / 일치 없음 / 데이터 부족
+  기관명·지역 일치 / 단일 명칭 후보 / 동명 복수 후보 / 일치 없음 / 데이터 부족
   - Surgery 69 entities (national question has no region/address context):
-      기관 식별 확인 0 · 단일 명칭 후보 21 · 동명 복수 후보 1 (우리들병원, 4 HIRA rows) ·
+      기관명·지역 일치 0 · 단일 명칭 후보 21 · 동명 복수 후보 1 (우리들병원, 4 HIRA rows) ·
       일치 없음 47 · 데이터 부족 0
   - AI record (regions/body/rankings) 94 name-match rows before resolution:
       8 homonym names = 27 rows; region cross-check resolves 7 names to 1 row each.
-      Classified: 기관 식별 확인 63 (7 homonym-resolved + 56 single-name with region-consistent context) ·
+      Classified: 기관명·지역 일치 63 (7 homonym-resolved + 56 single-name with region-consistent context) ·
       단일 명칭 후보 10 (single name, no region context) · 동명 복수 후보 4 (서울본재활의학과의원 ×4) ·
       일치 없음 16 (homonym rows that fail the region cross-check → removed) ·
       데이터 부족 1 (온트재활의학과의원: GenRank region 강남구 vs HIRA 소재지 서초구 → 확인 불가)
@@ -230,7 +230,7 @@ def main():
             "identified": 0, "singleCandidate": len(confirmed), "ambiguous": len(ambiguous),
             "noMatch": len(no_match), "insufficient": 0,
         },
-        "classificationNote": "전국 질문에는 지역·주소 문맥이 없어 이름이 1곳만 일치해도 ‘단일 명칭 후보’로 둡니다(기관 식별 확인 아님).",
+        "classificationNote": "전국 질문에는 지역·주소 문맥이 없어 이름이 1곳만 일치해도 ‘단일 명칭 후보’로 둡니다(기관명·지역 일치 아님).",
     }
 
     # =====================================================================
@@ -315,7 +315,7 @@ def main():
             cons = [s for s in reg_src if region_contains(app_region_by_slug[s[1]], f)]
             conflict = [s for s in reg_src if not region_contains(app_region_by_slug[s[1]], f)]
             if cons:
-                flags[idxs[0]] = (1, "identified", "기관 식별 확인", f"이름 1곳 일치 + GenRank 지역({cons[0][2]}) 소재 일치")
+                flags[idxs[0]] = (1, "identified", "기관명·지역 일치", f"이름 1곳 일치 + GenRank 지역({cons[0][2]}) 소재 일치")
             elif conflict:
                 flags[idxs[0]] = (3, "insufficient", "데이터 부족", f"이름은 1곳 일치하나 GenRank 지역({conflict[0][2]})과 HIRA 소재지({f['s']} {f['g']})가 달라 동일 기관 여부 확인 불가")
                 insufficient.append({"name": f["n"], "aiName": n, "hira": fac_brief(f), "regionContext": reg_ctx, "reason": "지역 불일치 (HIRA 소재지와 GenRank 지역이 다름)"})
@@ -334,7 +334,7 @@ def main():
                     hits.add(i)
         if len(hits) == 1:
             chosen = next(iter(hits))
-            flags[chosen] = (1, "identified", "기관 식별 확인", f"동명 {len(idxs)}곳 중 GenRank 지역({reg_src[0][2]}) 소재와 일치하는 1곳")
+            flags[chosen] = (1, "identified", "기관명·지역 일치", f"동명 {len(idxs)}곳 중 GenRank 지역({reg_src[0][2]}) 소재와 일치하는 1곳")
             resolved.append({
                 "name": facilities[chosen]["n"], "regionSlug": reg_src[0][1], "regionName": reg_src[0][2],
                 "chosen": fac_brief(facilities[chosen]), "candidateCount": len(idxs),
@@ -345,7 +345,7 @@ def main():
                 homonym_table.append({
                     "name": facilities[i]["n"], **fac_brief(facilities[i]), "aiName": n,
                     "regionContext": reg_ctx,
-                    "result": "기관 식별 확인" if i == chosen else "일치 없음(지역 불일치 제외)",
+                    "result": "기관명·지역 일치" if i == chosen else "일치 없음(지역 불일치 제외)",
                     "ai": 1 if i == chosen else 0,
                 })
         else:
@@ -380,13 +380,13 @@ def main():
         "singleCandidateRows": sum(1 for v in flags.values() if v[1] == "single"),
         "flaggedRows": sum(1 for v in flags.values() if v[0] >= 1),
         "classification": {
-            "identified": sum(1 for v in flags.values() if v[2] == "기관 식별 확인"),
+            "identified": sum(1 for v in flags.values() if v[2] == "기관명·지역 일치"),
             "singleCandidate": sum(1 for v in flags.values() if v[2] == "단일 명칭 후보"),
             "ambiguous": sum(1 for v in flags.values() if v[2] == "동명 복수 후보"),
             "noMatch": removed_rows,
             "insufficient": sum(1 for v in flags.values() if v[2] == "데이터 부족"),
         },
-        "homonymTable": sorted(homonym_table, key=lambda x: (x["aiName"], 0 if x["result"] == "기관 식별 확인" else 1, x["s"], x["g"])),
+        "homonymTable": sorted(homonym_table, key=lambda x: (x["aiName"], 0 if x["result"] == "기관명·지역 일치" else 1, x["s"], x["g"])),
     }
     c = ai_records["classification"]
     assert c["identified"] + c["singleCandidate"] + c["ambiguous"] + c["noMatch"] + c["insufficient"] == 94, c
@@ -416,17 +416,17 @@ def main():
     meta["aiHomonymRowsBefore"] = homonym_rows_before
     meta["aiRule"] = (
         "GenRank.com 저장 데이터의 재활 시설 이름과 심평원 기관명을 공백 제거 후 완전 일치로 비교합니다. "
-        "이름이 1곳만 일치해도 지역 문맥이 없으면 '단일 명칭 후보', GenRank 지역(시·도/시·군·구)과 소재가 일치하면 '기관 식별 확인', "
-        "같은 이름이 여러 곳이면 지역으로 1곳만 남을 때만 '기관 식별 확인'하고 아니면 '동명 복수 후보(주소 확인 필요)', "
+        "이름이 1곳만 일치해도 지역 문맥이 없으면 '단일 명칭 후보', GenRank 지역(시·도/시·군·구)과 소재가 일치하면 '기관명·지역 일치', "
+        "같은 이름이 여러 곳이면 지역으로 1곳만 남을 때만 '기관명·지역 일치'하고 아니면 '동명 복수 후보(주소 확인 필요)', "
         "지역 문맥과 HIRA 소재지가 어긋나면 '데이터 부족'으로 둡니다. 동명 기관을 지역·주소 없이 자동 확정하지 않습니다."
     )
     meta["aiMatchNote"] = (
-        "기관 식별 확인 %d · 단일 명칭 후보 %d · 동명 복수 후보 %d행(이름 %d개) · 데이터 부족 %d행 · 지역 불일치 제외 %d행 (대조 전 %d행)"
+        "기관명·지역 일치 %d · 단일 명칭 후보 %d · 동명 복수 후보 %d행(이름 %d개) · 데이터 부족 %d행 · 지역 불일치 제외 %d행 (대조 전 %d행)"
         % (c["identified"], c["singleCandidate"], c["ambiguous"], len(ambiguous_ai), c["insufficient"], removed_rows, rows_before)
     )
     new_lim = (
         "AI(GenRank.com) 기록 대조 표시는 기관 이름 문자열을 공백 제거 후 완전 일치로 비교합니다. 이름이 1곳만 일치해도 지역 문맥이 없으면 "
-        "‘단일 명칭 후보’, GenRank 지역과 소재가 맞으면 ‘기관 식별 확인’, 같은 이름이 여러 곳이면 지역으로 1곳만 남을 때만 확인하고 아니면 "
+        "‘단일 명칭 후보’, GenRank 지역과 소재가 맞으면 ‘기관명·지역 일치’, 같은 이름이 여러 곳이면 지역으로 1곳만 남을 때만 확인하고 아니면 "
         "‘동명 복수 후보(주소 확인 필요)’, 지역과 HIRA 소재지가 어긋나면 ‘데이터 부족’으로 표시합니다. 동명 기관을 지역·주소 없이 자동 확정하지 않습니다."
     )
     lims = meta.get("limitations") or []
