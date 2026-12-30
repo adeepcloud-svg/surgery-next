@@ -8,7 +8,7 @@ name: weekly-genrank-refresh
 #    `.github/workflows/`에 파일을 푸시할 수 없습니다. 활성화 방법(사람이 GitHub 웹 UI에서):
 #      1) GitHub → 이 저장소 → Add file → Create new file
 #      2) 파일 경로: `.github/workflows/weekly-refresh.yml`
-#      3) 이 파일(docs/weekly-refresh.workflow.yml) 내용을 그대로 붙여 넣고 commit
+#      3) 이 파일(.github/workflows/weekly-refresh.yml) 내용을 그대로 붙여 넣고 commit
 #      4) Settings → Secrets and variables → Actions → New repository secret
 #           Name: GENRANK_API_KEY   Value: 발급받은 GenRank.com API 키
 #    (선택) 앱 설치 설정에서 workflows 권한을 추가하면 이후 자동 푸시도 가능합니다.
