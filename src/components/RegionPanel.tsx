@@ -2,6 +2,7 @@ import { Link } from '../lib/router';
 import { GR, HOOK, META, REGIONS, pctText, naverMap, kakaoMap } from '../lib/data';
 import { Ticks } from './Ticks';
 import { EntityList } from './EntityList';
+import { facAppRegion } from '../lib/facilities';
 
 const PT_SEOUL_NEARBY = ['seoul-seodaemun', 'seoul-gangbuk', 'seoul-yongsan'];
 
@@ -17,6 +18,7 @@ export function RegionPanel({
   copyStatus?: string;
 }) {
   const fr = HOOK.regional.orth;
+  const facRegion = facAppRegion(region.slug);
   const maxCite = Math.max(1, ...region.citationsTop.map((c: any) => c[1]));
   const rehabSearch = naverMap('재활의학과', region.name);
 
@@ -189,6 +191,11 @@ export function RegionPanel({
       </div>
 
       <div className="rp-actions">
+        {facRegion && (
+          <Link className="btn primary" to={`/facilities/?region=${region.slug}`}>
+            {region.name} 재활의학과 찾기 — 심평원 {facRegion.count}곳 →
+          </Link>
+        )}
         <a className="btn" href={rehabSearch} target="_blank" rel="noopener noreferrer">
           네이버지도에서 ‘재활의학과 {region.name}’ 검색
         </a>

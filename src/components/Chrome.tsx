@@ -3,6 +3,8 @@ import { META, SOURCE_LINE, BODY_ORDER, EVIDENCE, REGIONS } from '../lib/data';
 import { ALL_CHECK_ITEMS, CHECKLIST, DOCTOR_QUESTIONS, STAGE_META } from '../lib/stages';
 import { TRACK_A, TRACK_B } from '../lib/tracks';
 import { addDays, kstDateLabel } from '../lib/ics';
+import { ApiStatusBadge } from './ApiStatusBadge';
+import { FAC_META, facAppRegion } from '../lib/facilities';
 
 export function Masthead() {
   const { href } = useRouter();
@@ -18,8 +20,10 @@ export function Masthead() {
           <a href={href('/') + '#timeline'}>회복 일정</a>
           <a href={href('/') + '#region'}>내 동네</a>
           <Link to="/regions/">지역 72</Link>
+          <Link to="/facilities/">기관 찾기</Link>
           <Link to="/evidence/">근거</Link>
         </nav>
+        <ApiStatusBadge />
         <span className="mast-stamp" aria-hidden="true">
           제 2026-53주 · v{META.methodology}
         </span>
@@ -75,6 +79,13 @@ export function Footer() {
               </a>
             </li>
             <li>
+              {FAC_META.source} ({FAC_META.as_of} 기준) ·{' '}
+              <a href={FAC_META.url} target="_blank" rel="noopener noreferrer">
+                공공데이터포털 ↗
+              </a>{' '}
+              — 진료과목 ‘재활의학과’ 등재 의료기관 {FAC_META.count.toLocaleString('ko-KR')}곳
+            </li>
+            <li>
               수술 후 재활: Track A 건강보험 급여 재활치료(의사 처방) · Track B 도수치료 관리급여: {EVIDENCE.policy.notices.join('·')} (
               {EVIDENCE.policy.effective} 시행) ·{' '}
               <a href={EVIDENCE.policy.sources[0].url} target="_blank" rel="noopener noreferrer">
@@ -99,6 +110,9 @@ export function Footer() {
               <Link to="/regions/">지역 {REGIONS.length}곳 전체</Link>
             </li>
             <li>
+              <Link to="/facilities/">지역별 재활·물리치료 기관 찾기</Link>
+            </li>
+            <li>
               <Link to="/evidence/">근거 · 방법론 · 한계</Link>
             </li>
           </ul>
@@ -106,7 +120,7 @@ export function Footer() {
         </div>
       </div>
       <div className="wrap foot-bottom">
-        <span>출처: GenRank.com · 측정 주 {META.weekStart} (방법론 {META.methodology})</span>
+        <span>출처: GenRank.com · 측정 주 {META.weekStart} (방법론 {META.methodology}) · 심평원 공공데이터 {FAC_META.as_of}</span>
         <span>AI 코딩 도구(Claude) 활용 제작 · 수치는 GenRank.com API v2 응답에서 집계</span>
       </div>
     </footer>

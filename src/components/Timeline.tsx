@@ -3,6 +3,7 @@ import { GR, EVIDENCE, HOOK, RANKINGS } from '../lib/data';
 import { STAGE_META, CHECKLIST } from '../lib/stages';
 import { TRACK_A, TRACK_B } from '../lib/tracks';
 import { addDays, kstDateLabel } from '../lib/ics';
+import { facAppRegion } from '../lib/facilities';
 
 function mmdd(iso: string): string {
   const [, m, d] = iso.split('-');
@@ -30,6 +31,7 @@ export function Timeline(props: TimelineProps) {
   const policy = EVIDENCE.policy;
   const s5 = HOOK.surgery5;
   const rehabQ = HOOK.contrast['healthcare-best-rehab'];
+  const facRegion = facAppRegion(region.slug);
 
   let big: React.ReactNode = null;
   let body: React.ReactNode = null;
@@ -101,6 +103,11 @@ export function Timeline(props: TimelineProps) {
           </a>
           {' '}· <Link to="/evidence/#policy">공식 기준 전체 보기 →</Link>
         </p>
+        <p className="stage-fac-link">
+          <Link to={`/facilities/?region=${region.slug}`}>
+            4주 재활 시작 — {region.name} 재활의학과를 심평원 공공데이터에서 찾기{facRegion ? ` (${facRegion.count}곳)` : ''} →
+          </Link>
+        </p>
       </>
     );
   } else if (stage === 2) {
@@ -152,6 +159,11 @@ export function Timeline(props: TimelineProps) {
           <a href={GR.regionCategory('services-health-orthopedics', region.slug)} target="_blank" rel="noopener noreferrer">
             GenRank.com {region.name} 정형외과 페이지 ↗
           </a>
+        </p>
+        <p className="stage-fac-link">
+          <Link to={`/facilities/?region=${region.slug}`}>
+            8주 재활 점검 — {region.name} 재활의학과 {facRegion ? `${facRegion.count}곳` : ''}을 공공데이터로 확인 →
+          </Link>
         </p>
       </>
     );

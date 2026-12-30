@@ -10,6 +10,8 @@ const dist = path.join(ROOT, 'dist');
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const { render } = await import(pathToFileURL(path.join(ROOT, 'dist-ssr', 'entry-server.js')).href);
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/app-data.json'), 'utf8'));
+const fac = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/facilities.json'), 'utf8'));
+const FM = fac.meta;
 
 const META = data.meta;
 const HOOK = data.hook;
@@ -47,6 +49,13 @@ routes.push({
   image: '/og-image.png',
 });
 
+routes.push({
+  route: '/facilities/',
+  title: `지역별 재활·물리치료 기관 찾기 — AI 0곳 vs 심평원 재활의학과 ${FM.count.toLocaleString('ko-KR')}곳 | 수술 다음`,
+  description: `AI 30답 중 재활 시설 이름은 0곳. 건강보험심사평가원 「전국 병의원 및 약국 현황」(${FM.as_of} 기준)에는 진료과목 ‘재활의학과’를 둔 의료기관이 전국 ${FM.count.toLocaleString('ko-KR')}곳. 시·도·시·군·구와 수술·재활 유형(외래·입원·요양병원·전문병원·물리치료실 병상)으로 찾고 전화번호·지도·AI 기록을 함께 봅니다. 출처: 건강보험심사평가원(공공데이터포털) · GenRank.com.`,
+  image: '/og-image.png',
+});
+
 for (const b of data.bodyParts) {
   const namedText = b.named === 0 ? `답변 본문에 재활 시설 이름이 나온 답은 0편` : `답변 본문에 재활 시설 이름이 나온 답은 ${b.named}편`;
   routes.push({
@@ -77,6 +86,8 @@ function breadcrumb(route, name) {
     items.push({ '@type': 'ListItem', position: 2, name: '지역 72곳', item: SITE + '/regions/' });
   } else if (route.startsWith('/body/')) {
     items.push({ '@type': 'ListItem', position: 2, name: '부위 차트', item: SITE + '/#chart' });
+  } else if (route === '/facilities/') {
+    items.push({ '@type': 'ListItem', position: 2, name: '지역별 재활·물리치료 기관 찾기', item: SITE + '/facilities/' });
   }
   items.push({ '@type': 'ListItem', position: items.length + 1, name, item: SITE + route });
   return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items };
@@ -120,7 +131,7 @@ function headTags({ title, description, route, image = '/og-image.png', extra = 
       }),
     );
   } else if (!route.endsWith('404.html')) {
-    const name = route === '/evidence/' ? '근거 · 방법론' : route === '/regions/' ? '지역 72곳' : title.split('—')[0].trim();
+    const name = route === '/evidence/' ? '근거 · 방법론' : route === '/regions/' ? '지역 72곳' : route === '/facilities/' ? '재활 기관 찾기' : title.split('—')[0].trim();
     tags.push(ldJson(breadcrumb(route, name)));
   }
   return tags.join('\n    ');
@@ -155,13 +166,13 @@ for (const r of routes) {
 }
 
 // sitemap + robots
-const today = '2026-12-29';
+const today = '2026-12-30';
 const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
   ...routes.map(
     (r) =>
-      `  <url><loc>${esc(SITE + r.route)}</loc><lastmod>${today}</lastmod><changefreq>${r.route === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r.route === '/' ? '1.0' : r.route.startsWith('/regions/') || r.route.startsWith('/body/') ? '0.7' : '0.8'}</priority></url>`,
+      `  <url><loc>${esc(SITE + r.route)}</loc><lastmod>${today}</lastmod><changefreq>${r.route === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r.route === '/' ? '1.0' : r.route.startsWith('/facilities/') ? '0.9' : r.route.startsWith('/regions/') || r.route.startsWith('/body/') ? '0.7' : '0.8'}</priority></url>`,
   ),
   '</urlset>',
   '',

@@ -72,8 +72,19 @@ export function RouterProvider({ base, initialPath, children }: { base: string; 
         return;
       }
       const [rawPath, hash] = to.split('#');
-      const target = normalizePath(rawPath);
+      const qi = rawPath.indexOf('?');
+      const pathOnly = qi >= 0 ? rawPath.slice(0, qi) : rawPath;
+      const query = qi >= 0 ? rawPath.slice(qi) : '';
+      const target = normalizePath(pathOnly);
       if (target === path) {
+        if (query) {
+          try {
+            window.history.pushState({}, '', href(rawPath));
+            window.dispatchEvent(new PopStateEvent('popstate'));
+          } catch {
+            window.location.href = href(to);
+          }
+        }
         if (hash) document.getElementById(hash)?.scrollIntoView();
         return;
       }

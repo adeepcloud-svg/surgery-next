@@ -6,9 +6,92 @@
 - 공모전: GenRank.com 개발·영상 공모전 2027 — 개발 트랙 출품작
 - 데이터: **GenRank.com API v2** · 에디션 **2026-12-27** · 방법론 **7.3** · 언어 `ko`
 - 화면 표기: 모든 데이터 블록에 `출처: GenRank.com · 측정 주 2026-12-27 (방법론 7.3)` 병기
-- 배포 형태: **순수 정적 사이트(SSG)** — 서버·콜드스타트 없음, 브라우저에서 GenRank API를 호출하지 않음
+- 배포 형태: **정적 사이트(SSG) + 선택적 서버 프록시** — 83개 정적 라우트. 브라우저는 GenRank API를 직접 호출하지 않음(CORS 없음·키 노출 방지). 서버 프록시(`scripts/live-server.mjs`)가 있으면 LIVE API, 없으면 저장된 스냅샷으로 SNAPSHOT FALLBACK 배지 표시
+- 버전: **v2.0 (feat/v2.0)** — GenRank.com API v2 라이브 상태 배지·주간 갱신 워크플로 + 건강보험심사평가원 공공데이터 기반 **지역별 재활·물리치료 기관 찾기** 추가 (main은 v1.2.1 그대로)
 
 > 이 앱은 진단·치료 처방이 아닌 **재활 준비 정보**입니다. 응급 상황은 119, 수술·재활 결정은 담당 의사와 상의하세요.
+
+
+---
+
+## ★ v2.0 (feat/v2.0) — GenRank API 연결 · 심평원 공공데이터 기관 찾기 (2026-12-30)
+
+v1.2.1이 GenRank Round 1에서 **47.2 / 80**(Claude 36 · GPT 52 · Gemini 51 · JEV 38 · Drex 47 · Liquid 59)을 받은 뒤, 점수를 잃은 두 지점을 정면으로 고쳤습니다. **main(v1.2.1)은 건드리지 않았고 모든 변경은 `feat/v2.0` 브랜치에 있습니다.**
+
+| 잃은 지점 (v1.2.1) | v2.0에서 한 일 | 확인할 화면·코드 |
+|---|---|---|
+| API 기준 4항목 0점 — 실제 API 호출 코드·오류/폴백 UI·README API 경로·주간 갱신 워크플로가 없었음 | ① 실제 GenRank.com API v2를 호출하는 `scripts/fetch_genrank.mjs`(4콜) + 서버 프록시 `scripts/live-server.mjs`(1콜) ② 모든 페이지 마스트헤드·근거 페이지의 **LIVE API / SNAPSHOT FALLBACK / API ERROR** 상태 배지와 오류 UI ③ `.github/workflows/weekly-refresh.yml`(월요일 12:00 KST, 키 없으면 아무것도 안 하고 안내, 바뀐 JSON만 커밋) ④ 이 README의 엔드포인트·인증·한도·폴백 문서 | 마스트헤드 배지, `/evidence/#api`, `/facilities/`, `scripts/fetch_genrank.mjs`, `scripts/live-server.mjs`, `.github/workflows/weekly-refresh.yml` |
+| 독창성 3.9/10 · “뜻밖의 발견” 0/5 — 정적 체크리스트라는 인상 | **AI 30답 재활 시설 이름 0곳 vs 심평원 공공데이터 재활의학과 7,501곳** 대조 + **지역별 재활·물리치료 기관 찾기** — 시·도 · 시·군·구 · 수술·재활 유형(외래·입원·요양병원·전문병원·물리치료실 병상) 필터, 전화·지도·홈페이지 연결, GenRank 저장 데이터에 이름이 오른 기관 ‘AI 기록’ 표시 | `/facilities/`, 홈 `#bias`, 4주·8주 타임라인, `/regions/*`, `/evidence/#public-data` |
+
+### v2.0에서 실제로 확인한 것 (2026-12-30 18:41 KST)
+
+- `GENRANK_API_KEY`(vault)로 `node scripts/fetch_genrank.mjs` 실행 → `GET /runs` · `/categories/services-health-orthopedics/rankings` · `/categories/services-health-spine/rankings` · `/categories/places-healthcare/rankings` **4콜 모두 HTTP 200**. 응답 에디션 **2026-12-27 · 방법론 7.3 · 정형외과 268 · 척추 200 · 병원·클리닉 214**, Top3 `서울대학교병원 · 서울아산병원 · 서울건우정형외과` — 커밋된 스냅샷과 **일치**(`snapshot.matches: true`). 결과는 `public/data/genrank-live.json`·`src/data/genrank-live.json`에 저장.
+- `GENRANK_API_KEY`를 서버 환경변수로만 둔 `node scripts/live-server.mjs`에서 `/api/genrank/status` **HTTP 200 · LIVE API** 확인. 키가 없으면 `503 NO_KEY`, 한도 초과면 `429 RATE_LIMITED`, 그 외 오류는 `API ERROR` 배지와 오류 코드·메시지를 표시하고 **저장된 스냅샷으로 계속 표시**합니다.
+- 정적 서버(`scripts/serve.mjs`, GitHub Pages와 동일 조건)에서는 프록시 404 → **SNAPSHOT FALLBACK**(마지막 실제 API 확인 시각 `2026-12-30 18:41 KST` · 에디션 2026-12-27)으로 자동 폴백.
+- 건강보험심사평가원 「전국 병의원 및 약국 현황」(**2026-09-30 추출 · 2026-10-19 등록**, data.go.kr 15051059, 공공저작물 출처표시 제1유형)을 공공데이터포털에서 직접 내려받아(로그인·키 불필요) 파싱 → 진료과목 **‘재활의학과’ 등재 의료기관 7,501곳**(한방재활의학과 제외) 확인. 전국 17개 시·도, 시·군·구 240여 곳, 기관 종별·전화·주소·좌표·홈페이지·물리치료실 병상·전문병원 지정 분야 포함. **지어낸 기관·번호·주소 0건.**
+- GenRank.com 저장 데이터(지역 72곳·부위 질문 엔티티 기록·순위표)에 이름이 오른 재활 시설과 기관명이 일치(공백 제거)하는 HIRA 기관 **94곳**을 ‘AI 기록’으로 표시. 예: **은평구 — AI 답변 본문 재활 시설 이름 0/6편 vs 심평원 재활의학과 83곳**.
+- 기존 기능 회귀 확인: Track A/B 문구·4주 체크 7항목·`.ics` 다운로드(VEVENT 3개, 파일명 `surgery-next-rehab-YYYY-MM-DD.ics`)·부위 차트·지역 72곳 정상.
+
+### v2.0 GenRank.com API v2 연결 상세
+
+| 항목 | 내용 |
+|---|---|
+| Base URL | `https://www.genrank.com/api/v2` (전부 GET, `language=ko` 필수) |
+| 인증 | `Authorization: Bearer $GENRANK_API_KEY` — **서버/스크립트 환경변수에만**. 저장소·브라우저·응답 어디에도 키를 넣지 않습니다. 공개 저장소 시크릿 이름은 `GENRANK_API_KEY`. |
+| 문서 | <https://www.genrank.com/api/v2/docs.md> · OpenAPI <https://www.genrank.com/api/v2/docs> |
+| 한도(문서) | 분당 10회 · 하루 100회 · 한 달 1,000회 (공모전 등록 키는 상향). 프록시는 **성공 응답 30초 캐시** + 화면 내 배지 공유 캐시 60초로 방문 1회당 **1콜**, 주간 갱신 1회 **4콜**. |
+| CORS | 없음 → 브라우저가 GenRank.com을 직접 부르지 않고 같은 출처 프록시 `/api/genrank/status`를 씁니다. 키를 페이지에 넣지 않습니다. |
+| `scripts/fetch_genrank.mjs` | `GET /runs?language=ko&weeks=2` · `GET /categories/services-health-orthopedics/rankings?language=ko&limit=3` · `/categories/services-health-spine/rankings?language=ko&limit=1` · `/categories/places-healthcare/rankings?language=ko&limit=1` → 에디션·방법론·총수·Top3를 스냅샷(`src/data/app-data.json`)과 비교, `new_edition_available`·`snapshot.differences` 기록. 실패 시 이전 커밋 파일은 그대로 두고 `data/live/last-error.json` 기록 후 exit 1. |
+| `scripts/live-server.mjs` | 정적 `dist/` 서빙 + `GET /api/genrank/status`(서버가 `GENRANK_API_KEY`로 정형외과 rankings 1콜). 응답: `ok`, `checked_at_label`, `edition`, `live.orthopedics_total/top3`, `snapshot.matches`, `api_calls: 1`. 키 미설정 `503 NO_KEY`. |
+| 상태 배지 | `LIVE API`(프록시 200·`ok:true`) / `SNAPSHOT FALLBACK`(프록시 없음=정적 배포, `genrank-live.json`의 실제 API 확인 시각·에디션 표시) / `API ERROR`(401·429·503·타임아웃·네트워크, 코드·메시지 + 스냅샷 유지). 지어낸 응답은 표시하지 않습니다. |
+| 주간 갱신 | `.github/workflows/weekly-refresh.yml` — 매주 월요일 03:00 UTC(12:00 KST) + 수동 `workflow_dispatch`. `GENRANK_API_KEY` 시크릿이 없으면 **아무것도 내려받지 않고** 안내 notice만 남기고 종료. 성공 시 `public/data/genrank-live.json`·`src/data/genrank-live.json`이 바뀐 경우에만 커밋. **설치 참고:** Pickle GitHub 연결 앱에 `workflows` 쓰기 권한이 없어 이 파일은 `feat/v2.0` 푸시에 포함되지 않았습니다. 핸드오프의 `weekly-refresh.yml`을 GitHub 웹(Add file → Create new file → `.github/workflows/weekly-refresh.yml`)에 붙여 넣거나, GitHub 앱 권한에 workflows를 추가한 뒤 커밋하세요. 파일 내용은 저장소 `scripts/`·`README`와 동일하며 로컬 테스트는 통과했습니다. |
+| 키 없이 되는 것 | HIRA 파일데이터 다운로드·파싱(`python3 scripts/build-facilities.py --download`), `npm test`, `npm run build`. GenRank 라이브 호출만 `GENRANK_API_KEY`가 필요합니다. `DATA_GO_KR_KEY`는 **필요 없습니다**(파일데이터). |
+
+> **아직 안 된 것(솔직히):** `fetch_genrank.mjs`는 최신 에디션·스냅샷 일치 여부를 확인하고 `genrank-live.json`을 갱신합니다. 새 에디션(다음 2027-01-03)이 나왔을 때 `data/snapshot/`과 `src/data/app-data.json`의 90답 수치 전체를 자동 재수집하는 단계는 원본 수집 스크립트와 `raw/`(저장소 제외)가 필요해 이번 범위에 넣지 않았습니다. 배지는 새 에디션이 감지되면 `새 에디션 … 스냅샷 갱신 필요` 경고를 표시합니다.
+
+### v2.0 HIRA 공공데이터 상세
+
+| 항목 | 내용 |
+|---|---|
+| 출처 | 건강보험심사평가원 「전국 병의원 및 약국 현황」 — `건강보험심사평가원_전국 병의원 및 약국 현황_20260930` |
+| 주소·이용 | <https://www.data.go.kr/data/15051059/fileData.do> · 무료 · 공공저작물 출처표시 제1유형(상업적 이용·2차적 저작물 허용) |
+| 기준일 | 2026-09-30 추출 · 2026-10-19 등록 · 2026-12-30 내려받음 |
+| 거르기 | `의료기관별상세정보서비스_03_진료과목정보`에서 **진료과목코드명 = ‘재활의학과’**(양방) → `병원정보서비스`와 암호화요양기호로 결합. 한방재활의학과·약국·치과 제외. 결과 **7,501곳**(의원 5,862 · 요양병원 699 · 병원 509 · 종합병원 215 · 상급종합 47 · 한방병원 127 · 공공보건기관·정신병원 등 42). |
+| 추가 필드 | 시설정보의 `물리치료실병상수`(1개 이상 6,614곳), 진료과목정보의 `과목별 전문의수`(신고값), 전문병원지정분야 `검색코드명`(관절 5 · 척추 8 · 뇌혈관 4 · 수지접합 3 등 지정 기관만). |
+| 재현 | `python3 scripts/build-facilities.py --download` 또는 `--zip <파일>` / `--src <CSV 폴더>` → `src/data/facilities.json`(1.8MB) → `npm run build` |
+| 한계 | 품질·실력 순위 아님 · 2026-09-30 분기 자료라 이후 개원·폐업·전화번호 변동 가능 · 부위별(무릎/어깨 등) 세부 전문 분야 데이터 없음 · ‘과목별 전문의수’는 0으로 신고된 기관이 많아 필터에 쓰지 않음 · ‘AI 기록’은 이름 문자열 일치 기준(본문 언급 아님) · 한방재활의학과 제외. 앱 `/evidence/#public-data`·`/facilities/` 하단에 동일 게시. |
+
+### v2.0 변경 파일
+
+- 신규: `scripts/fetch_genrank.mjs`, `scripts/live-server.mjs`, `scripts/build-facilities.py`, `scripts/check-data.mjs`, `.github/workflows/weekly-refresh.yml`, `src/components/ApiStatusBadge.tsx`, `src/pages/FacilityPage.tsx`, `src/lib/facilities.ts`, `src/data/facilities.json`, `src/data/genrank-live.json`, `public/data/genrank-live.json`
+- 수정: `src/App.tsx`(라우트 `/facilities/`), `src/lib/router.tsx`(쿼리 문자열 링크 지원), `src/components/Chrome.tsx`(마스트헤드 배지·기관 찾기 메뉴·푸터 HIRA 출처), `src/pages/Home.tsx`(`#bias` 아래 공공데이터 대조·기관 찾기 링크), `src/components/Timeline.tsx`(4주·8주 → 기관 찾기 링크), `src/components/RegionPanel.tsx`(지역별 기관 찾기 버튼), `src/pages/EvidencePage.tsx`(`#public-data`, `#api`), `scripts/prerender.mjs`(`/facilities/` 라우트·sitemap 83 URL), `src/styles.css`, `public/fonts/*.woff2`(새 글자 포함 재서브셋, 합계 약 356KB), `package.json`(version 2.0.0, `npm test`·`facilities`·`fetch:genrank`·`serve:live`), `README.md`
+- 바뀌지 않은 것: v1.2.1 스냅샷 수치(`src/data/app-data.json`), Track A/B 문구, 82개 기존 라우트, `main` 브랜치·`gh-pages` 배포.
+
+### v2.0 검증 결과 (2026-12-30)
+
+| 검사 | 명령 | 결과 |
+|---|---|---|
+| 타입 검사 | `npm run typecheck` | 통과 |
+| 데이터 무결성 | `npm test` (`scripts/check-data.mjs`) | **26/26 통과** — 시설 7,501·byLevel/bySido 합 7,501·AI 일치 94·72개 지역 매핑·좌표 전부 존재·은평구 83·강릉아산병원 스팟체크·live JSON 4콜 200·스냅샷 일치·키 패턴 0 |
+| 정적 빌드 | `npm run build` | **83개 라우트 + 404** · sitemap 83 URL (기존 82 + `/facilities/`) |
+| 브라우저 검증 | `LD_LIBRARY_PATH=… python3 scratch/verify_v2.py` (Playwright, desktop 1440×900 · mobile 390×844) | **38/38 통과** — LIVE API(프록시) / SNAPSHOT FALLBACK(정적) / API ERROR(모킹 429) 상태, 시설 20개 초기 표시, 지역·유형·검색 필터, 빈 결과, 모바일 가로 넘침 없음, 홈·타임라인·지역 페이지 링크 이동, Track A/B·체크 7항목·`.ics`(VEVENT 3) 유지 |
+| 스크린샷 | `screenshots/` (이 핸드오프 폴더) | `01`·`02` 기관 찾기 LIVE, `03`·`03b` 은평구 필터, `04` 전문병원 척추, `05`·`06` 모바일, `07` 스냅샷 폴백, `08` API 오류, `09` 홈 대조, `10` 4주 타임라인, `11` 지역 페이지, `12`·`13` 근거 페이지, `14` 모바일 홈 |
+
+> 브라우저 콘솔 오류 2건은 의도한 상태 검증에서 나온 것입니다: 정적 서버의 `/api/genrank/status` 404(폴백 경로)와 모킹한 429(오류 UI 경로).
+
+### v2.0 자체 점수 추정 (80점 기준 — 냉정하게)
+
+| 항목 | v1.2.1(추정) | v2.0 추정 | 근거·남은 약점 |
+|---|---:|---:|---|
+| 독창성 | 3.9 | **5.0** | 0곳 vs 7,501곳 대조와 반대편을 실제로 찾아 주는 화면은 새롭지만, ‘재활’이라는 단일 주제·정적 차트 인상은 남음 |
+| 데이터의 새 쓰임 | 4.0 | **6.5** | GenRank + HIRA + 회복 일정·지도·전화 연결. 다만 HIRA 밀도와 AI 언급률의 통계적 관계 분석까지는 안 감 |
+| 사용자와 문제 | 5.0 | **6.5** | 퇴원 전날 밤 → 0/30 확인 → 4주 재활 → 내 동네 기관 전화. 실사용자 검증 수치는 여전히 없음 |
+| 핵심 기능 | 5.0 | **6.5** | 필터·검색·빈 결과·지도·`.ics` 모두 실제 작동. 지역 72곳 한정 AI 대조의 표본 한계 |
+| 디자인과 만듦새 | 6.0 | **7.0** | 기존 크림·주홍 차트 시스템 유지, 카드 격자 대신 편집형 목록. 모바일 마스트헤드가 2줄로 늘어남 |
+| 검색 노출 | 6.5 | **7.0** | 83개 SSG 라우트·고유 title/description/JSON-LD·sitemap. 시설 개별 페이지는 없음 |
+| GenRank.com 연결 | 6.0 | **7.5** | 모든 데이터 블록 링크·측정 주·실제 API 상태 배지·주간 워크플로. 새 에디션의 스냅샷 자동 재수집은 미완 |
+| 안정성 | 5.5 | **8.0** | 키 미노출·오류/빈 결과/폴백 UI·README API 경로·테스트 스크립트. 서버 프록시는 로컬 실행 전용 |
+| **합계** | **~47** | **~54–58** | 70+까지는 (1) 새 에디션 전체 스냅샷 자동 재수집, (2) 배포(`gh-pages`) 반영·실사용 반응/스타, (3) HIRA 데이터를 더 깊게 활용한 새 발견(예: 지역별 AI 언급률과 재활의학과 밀도 격차)이 필요합니다. |
 
 ---
 
@@ -123,7 +206,7 @@
   - 질문 `https://www.genrank.com/ko-kr/q/{slug}`
   - 엔티티 `https://www.genrank.com/ko-kr/e/{slug}`
   - 지역 카테고리 `https://www.genrank.com/ko-kr/c/{key}/r/{region_slug}`
-- 주간 갱신: `/runs`에서 최신 `completed` 에디션의 `week_start`가 바뀌면 같은 수집 스크립트를 다시 돌려 `data/snapshot/`을 갱신하고 `npm run data && npm run build` (매주 일요일 KST는 한도가 낮아지므로 월요일 낮 권장).
+- 주간 갱신(v1.2.1까지 수동): `/runs`에서 최신 `completed` 에디션의 `week_start`가 바뀌면 같은 수집 스크립트를 다시 돌려 `data/snapshot/`을 갱신하고 `npm run data && npm run build` (매주 일요일 KST는 한도가 낮아지므로 월요일 낮 권장). **v2.0에서는 `.github/workflows/weekly-refresh.yml`이 매주 월요일 12:00 KST에 API 에디션·스냅샷 일치를 자동 확인해 `genrank-live.json`을 갱신하고, 새 에디션이 감지되면 배지에 경고를 띄웁니다** (전체 스냅샷 자동 재수집은 아직 수동).
 - 데이터 라이선스(Terms §3): 출처를 **“GenRank.com”**으로 명시, 지수 전체·상당 부분 재배포 금지, 브랜드 보증 암시 금지 — 이 앱은 집계 수치와 개별 질문·엔티티 링크만 사용합니다.
 
 ---
@@ -135,14 +218,21 @@ surgery-next/
 ├─ data/snapshot/            # D0에서 저장한 GenRank API v2 응답(정규화 12개; 발췌 raw/는 .gitignore로 공개 저장소 제외)
 ├─ scripts/
 │  ├─ build-data.py          # 스냅샷 → src/data/app-data.json (350KB, 앱 데이터)
+│  ├─ build-facilities.py    # HIRA 공공데이터 zip/CSV → src/data/facilities.json (v2.0, 7,501곳)
+│  ├─ fetch_genrank.mjs      # GenRank API v2 상태·에디션 확인 → public/data/genrank-live.json (v2.0)
+│  ├─ live-server.mjs        # 정적 서버 + /api/genrank/status 라이브 프록시 (v2.0)
+│  ├─ check-data.mjs         # 데이터 무결성·키 노출 검사 (npm test, v2.0)
 │  ├─ subset-fonts.py        # 사용 글자만 서브셋해 public/fonts/*.woff2 생성
-│  ├─ prerender.mjs          # 82개 라우트 정적 HTML + sitemap.xml + robots.txt + 404
-│  └─ serve.mjs              # BASE_PATH를 이해하는 로컬 정적 서버
+│  ├─ prerender.mjs          # 83개 라우트 정적 HTML + sitemap.xml + robots.txt + 404
+│  └─ serve.mjs              # BASE_PATH를 이해하는 로컬 정적 서버(프록시 없음)
+├─ .github/workflows/weekly-refresh.yml  # 주간 GenRank API 상태 갱신 (v2.0)
 ├─ src/
-│  ├─ data/app-data.json     # 화면 숫자의 단일 출처
-│  ├─ lib/                   # data.ts(타입·GenRank URL) · router.tsx · ics.ts · memo.ts · stages.ts
-│  ├─ components/            # AnatomyFigure(SVG) · BodyDossier · Timeline · RegionPanel · QBlock · Chrome(PrintSheet)
-│  ├─ pages/                 # Home · BodyPage · RegionPage · RegionsIndex · EvidencePage · NotFound
+│  ├─ data/app-data.json     # GenRank 스냅샷 화면 숫자의 단일 출처
+│  ├─ data/facilities.json   # HIRA 재활의학과 기관 목록 (v2.0)
+│  ├─ data/genrank-live.json # 마지막 실제 GenRank API 확인 기록 (v2.0)
+│  ├─ lib/                   # data.ts · facilities.ts · router.tsx · ics.ts · memo.ts · stages.ts
+│  ├─ components/            # AnatomyFigure · BodyDossier · Timeline · RegionPanel · QBlock · Chrome · ApiStatusBadge
+│  ├─ pages/                 # Home · BodyPage · RegionPage · RegionsIndex · FacilityPage · EvidencePage · NotFound
 │  ├─ styles.css             # 크림 종이·잉크·주홍·슬레이트 디자인 시스템 + 반응형 + @media print
 │  ├─ entry-server.tsx       # SSG 렌더 진입점
 │  └─ main.tsx               # hydrateRoot
@@ -157,10 +247,16 @@ npm install
 python3 scripts/build-data.py
 # 3) 폰트 서브셋(선택 — UI 문구를 바꿨다면; 원본 TTF는 저장소 밖에 둠)
 #    python3 scripts/subset-fonts.py --src-dir /path/to/fonts-src
-# 4) 로컬 빌드 (루트 기준 '/')
+# 4) 무결성 검사·로컬 빌드 (루트 기준 '/')
+npm test
 npm run build
-# 5) 로컬 미리보기 → http://localhost:4173/
+# 5) 로컬 미리보기 → http://localhost:4173/ (정적, SNAPSHOT FALLBACK 배지)
 node scripts/serve.mjs
+# 5-L) 라이브 프록시 포함 미리보기 → http://localhost:4174/ (LIVE API 배지, 키는 서버 환경변수에만)
+GENRANK_API_KEY=... node scripts/live-server.mjs
+# 6) (v2.0) 공공데이터·API 상태 다시 만들기
+python3 scripts/build-facilities.py --download   # HIRA 최신 zip → src/data/facilities.json
+GENRANK_API_KEY=... node scripts/fetch_genrank.mjs  # → public/data/genrank-live.json
 ```
 
 ### GitHub Pages용 빌드

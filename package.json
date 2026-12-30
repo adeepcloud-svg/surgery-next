@@ -1,19 +1,23 @@
 {
   "name": "surgery-next",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
-  "description": "수술 다음 — 퇴원 다음 날의 진료 차트. GenRank.com API v2 (2026-12-27, 방법론 7.3) 기반 정적 웹앱",
+  "description": "수술 다음 — 퇴원 다음 날의 진료 차트. GenRank.com API v2 (2026-12-27, 방법론 7.3) + 건강보험심사평가원 공공데이터 기반 정적 웹앱",
   "scripts": {
     "dev": "vite",
     "data": "python3 scripts/build-data.py",
+    "facilities": "python3 scripts/build-facilities.py --download",
+    "fetch:genrank": "node scripts/fetch_genrank.mjs",
+    "test": "node scripts/check-data.mjs",
     "typecheck": "tsc --noEmit",
     "build:client": "vite build",
     "build:ssr": "vite build --ssr src/entry-server.tsx --outDir dist-ssr",
     "prerender": "node scripts/prerender.mjs",
     "build": "npm run build:client && npm run build:ssr && npm run prerender",
     "build:pages": "BASE_PATH=/surgery-next/ SITE_URL=https://adeepcloud-svg.github.io/surgery-next npm run build",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/serve.mjs",
+    "serve:live": "node scripts/live-server.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

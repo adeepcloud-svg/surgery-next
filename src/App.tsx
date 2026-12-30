@@ -5,6 +5,7 @@ import BodyPage from './pages/BodyPage';
 import RegionPage from './pages/RegionPage';
 import RegionsIndex from './pages/RegionsIndex';
 import EvidencePage from './pages/EvidencePage';
+import FacilityPage from './pages/FacilityPage';
 import NotFound from './pages/NotFound';
 
 function Routes() {
@@ -12,6 +13,7 @@ function Routes() {
   if (path === '/') return <Home />;
   if (path === '/evidence') return <EvidencePage />;
   if (path === '/regions') return <RegionsIndex />;
+  if (path === '/facilities') return <FacilityPage />;
   let m = path.match(/^\/body\/([a-z]+)$/);
   if (m) {
     const part = bodyById(m[1]);

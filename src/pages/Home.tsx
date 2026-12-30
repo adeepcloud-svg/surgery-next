@@ -4,8 +4,9 @@ import { AnatomyFigure } from '../components/AnatomyFigure';
 import { BodyDossier } from '../components/BodyDossier';
 import { Timeline } from '../components/Timeline';
 import { RegionPanel } from '../components/RegionPanel';
-import { useRouter } from '../lib/router';
-import { BODY_PARTS, EVIDENCE, HOOK, META, REGIONS, bodyById, regionBySlug, pctText } from '../lib/data';
+import { Link, useRouter } from '../lib/router';
+import { BODY_PARTS, EVIDENCE, HOOK, META, REGIONS, bodyById, regionBySlug, pctText, num } from '../lib/data';
+import { FAC_META } from '../lib/facilities';
 import { ALL_CHECK_ITEMS, DOCTOR_QUESTIONS } from '../lib/stages';
 import { buildIcs, copyText, downloadText, addDays, kstDateLabel } from '../lib/ics';
 import { doctorMemo, regionMemo } from '../lib/memo';
@@ -303,6 +304,20 @@ export default function Home() {
                     <p className="bc-names">#6 국립재활원 · #17 서울재활병원 · #20 명지춘혜재활병원</p>
                   </div>
                 </div>
+              </div>
+
+              <div className="bias-public">
+                <div>
+                  <p className="bp-kicker">0곳의 반대편 — 심평원 공공데이터</p>
+                  <p className="bp-text">
+                    건강보험심사평가원 「전국 병의원 및 약국 현황」({FAC_META.as_of} 기준)에는 진료과목 ‘재활의학과’를 둔 의료기관이 전국{' '}
+                    <strong>{num(FAC_META.count)}곳</strong> 있습니다. AI가 이름을 댄 0곳 대신, 시·도·시·군·구로 내 동네 재활의학과를 찾고
+                    방문 전 확인할 전화번호까지 이어서 볼 수 있습니다.
+                  </p>
+                </div>
+                <Link className="btn primary" to="/facilities/">
+                  지역별 재활·물리치료 기관 찾기 →
+                </Link>
               </div>
             </div>
           </section>

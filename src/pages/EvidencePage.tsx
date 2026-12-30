@@ -1,6 +1,8 @@
 import { Masthead, Footer } from '../components/Chrome';
+import { ApiStatusBadge } from '../components/ApiStatusBadge';
 import { Link } from '../lib/router';
 import { BODY_PARTS, EVIDENCE, GR, HOOK, META, RANKINGS, pctText, num } from '../lib/data';
+import { FAC_META } from '../lib/facilities';
 import { TRACK_A, TRACK_B } from '../lib/tracks';
 
 function BarRow({ label, count, denom, note, tone = 'ink' }: { label: string; count: number; denom: number; note?: string; tone?: 'ink' | 'red' | 'slate' }) {
@@ -901,6 +903,155 @@ export default function EvidencePage() {
                 건강보험심사평가원 공지 (hira.or.kr) ↗
               </a>
             </p>
+          </div>
+        </section>
+
+        {/* ---- public data: HIRA rehabilitation facility directory ---- */}
+        <section className="ev-sec" id="public-data">
+          <div className="sec-head">
+            <span className="sec-no">공공</span>
+            <div>
+              <h2>AI 0곳 vs 심평원 공공데이터 {num(FAC_META.count)}곳 — 빈칸을 공공데이터로 채웠다</h2>
+              <p className="sec-sub">
+                GenRank.com 답변에서 이름이 나오지 않았다고 해서 동네에 재활 기관이 없는 것은 아닙니다. 건강보험심사평가원 「전국 병의원 및 약국
+                현황」({FAC_META.as_of} 추출)에서 진료과목에 ‘재활의학과’를 둔 의료기관을 세니 {num(FAC_META.count)}곳이었습니다. 두 데이터를
+                섞지 않고 출처를 따로 적어 대조하고, 같은 필터의 목록을 <Link to="/facilities/">/facilities/</Link>에 만들었습니다.
+              </p>
+            </div>
+          </div>
+          <div className="ev-split">
+            <div className="ev-box">
+              <p className="ev-k">두 출처의 대조 (섞지 않음)</p>
+              <ul className="fac-source-list">
+                <li>
+                  <strong>GenRank.com</strong> · 측정 주 {META.weekStart}: 수술 질문 5개 × AI 6곳 = {HOOK.surgery5.N}답 중 답변 본문에 재활
+                  시설 이름이 나온 답 <b className="red">{HOOK.surgery5.namedAnswers}편</b> · 이름을 댄 병원 {HOOK.surgery5.distinctEntities}곳
+                  중 ‘재활’ {HOOK.surgery5.rehabNamedDistinct}곳
+                </li>
+                <li>
+                  <strong>건강보험심사평가원</strong> · {FAC_META.as_of} 기준: 진료과목 ‘재활의학과’ 등재 의료기관{' '}
+                  <b>{num(FAC_META.count)}곳</b> (한방재활의학과 제외)
+                </li>
+                <li>
+                  종별: 의원 {num(FAC_META.byLevel['의원'])} · 요양병원 {num(FAC_META.byLevel['요양병원'])} · 병원 {num(FAC_META.byLevel['병원'])} ·
+                  종합병원 {num(FAC_META.byLevel['종합병원'])} · 상급종합 {num(FAC_META.byLevel['상급종합'])} · 한방병원{' '}
+                  {num(FAC_META.byLevel['한방병원'])} · 공공보건기관·정신병원 등{' '}
+                  {num(
+                    FAC_META.count -
+                      (FAC_META.byLevel['의원'] || 0) -
+                      (FAC_META.byLevel['요양병원'] || 0) -
+                      (FAC_META.byLevel['병원'] || 0) -
+                      (FAC_META.byLevel['종합병원'] || 0) -
+                      (FAC_META.byLevel['상급종합'] || 0) -
+                      (FAC_META.byLevel['한방병원'] || 0),
+                  )}
+                  곳
+                </li>
+                <li>
+                  시·도: 서울 {num(FAC_META.bySido['서울'])} · 경기 {num(FAC_META.bySido['경기'])} · 부산 {num(FAC_META.bySido['부산'])} ·
+                  대구 {num(FAC_META.bySido['대구'])} · 인천 {num(FAC_META.bySido['인천'])} · 경남 {num(FAC_META.bySido['경남'])} · 그 외 11개
+                  시·도
+                </li>
+                <li>
+                  GenRank.com 저장 데이터(지역·부위 질문 엔티티 기록·순위표)에 이름이 오른 재활 시설과 기관명이 일치(공백 제거)하는 곳:{' '}
+                  <strong>{num(FAC_META.aiMatched)}곳</strong> — 이는 AI 답변 본문 언급이 아닙니다.
+                </li>
+                <li>물리치료실 병상을 1개 이상 신고한 기관: {num(FAC_META.bedsPositive)}곳</li>
+              </ul>
+            </div>
+            <div className="ev-box">
+              <p className="ev-k">출처 · 만들기 · 한계</p>
+              <ul className="limits">
+                <li>
+                  출처: {FAC_META.source} — {FAC_META.dataset_title} ({FAC_META.as_of} 추출 · {FAC_META.registered} 등록 ·{' '}
+                  {FAC_META.downloaded} 내려받음) ·{' '}
+                  <a href={FAC_META.url} target="_blank" rel="noopener noreferrer">
+                    data.go.kr/data/15051059 ↗
+                  </a>
+                </li>
+                <li>이용허락: {FAC_META.license}</li>
+                <li>거르기 기준: {FAC_META.criteria}. 기관 이름·주소·전화번호·좌표·병상수는 원본 값이고, 빈 값은 ‘미등재’로 둡니다.</li>
+                {FAC_META.limitations.map((l: string, i: number) => (
+                  <li key={i}>{l}</li>
+                ))}
+              </ul>
+              <p className="ev-note">
+                재현: <code>python3 scripts/build-facilities.py --download</code> → <code>src/data/facilities.json</code> →{' '}
+                <code>npm run build</code>
+              </p>
+            </div>
+          </div>
+          <div className="ev-cta">
+            <Link className="btn primary" to="/facilities/">
+              지역별 재활·물리치료 기관 찾기 →
+            </Link>
+          </div>
+        </section>
+
+        {/* ---- GenRank.com API v2 connection & live status ---- */}
+        <section className="ev-sec" id="api">
+          <div className="sec-head">
+            <span className="sec-no">API</span>
+            <div>
+              <h2>GenRank.com API v2 — 라이브 상태 배지와 스냅샷 폴백</h2>
+              <p className="sec-sub">
+                화면 오른쪽 위 배지가 지금 어느 경로로 데이터를 확인했는지 보여 줍니다. 브라우저는 GenRank.com을 직접 부르지 않습니다(API에
+                CORS 헤더가 없고, 키를 페이지에 두면 공개됩니다). 같은 출처 서버 프록시가 응답하면 LIVE API, 정적 호스팅에서는 커밋된 실제 API
+                확인 기록으로 SNAPSHOT FALLBACK을 표시합니다. 지어낸 실시간 응답은 없습니다.
+              </p>
+            </div>
+          </div>
+          <ApiStatusBadge variant="panel" />
+          <div className="ev-split" style={{ marginTop: 14 }}>
+            <div className="ev-box">
+              <p className="ev-k">v2.0이 실제로 호출하는 API 경로 (전부 GET · language=ko)</p>
+              <ul className="fac-source-list">
+                <li>
+                  <code>GET /api/v2/runs?language=ko&amp;weeks=2</code> — 주간 실행·완료 상태, 최신 완료 에디션
+                </li>
+                <li>
+                  <code>GET /api/v2/categories/services-health-orthopedics/rankings?language=ko&amp;limit=3</code> — 정형외과 순위·에디션
+                </li>
+                <li>
+                  <code>GET /api/v2/categories/services-health-spine/rankings?language=ko&amp;limit=1</code> — 척추 순위·총수
+                </li>
+                <li>
+                  <code>GET /api/v2/categories/places-healthcare/rankings?language=ko&amp;limit=1</code> — 병원·클리닉 순위·총수
+                </li>
+                <li>
+                  인증: <code>Authorization: Bearer $GENRANK_API_KEY</code> — 서버·스크립트 환경변수에만 두고 저장소·브라우저에 넣지 않습니다.
+                </li>
+                <li>
+                  한도(문서): 분당 10회 · 하루 100회 · 한 달 1,000회(공모전 참가 키는 상향). 상태 확인 1회 = 1콜(같은 화면 배지 2개는 공유 캐시로 1콜), 주간 갱신 1회 = 4콜.
+                </li>
+                <li>
+                  오류 처리: 401/403(키 중지) · 429(한도, Retry-After 표시) · 503(일시 장애) · 네트워크/5초 타임아웃을 배지에 오류 코드로
+                  표시하고 저장된 스냅샷으로 계속 보여 줍니다.
+                </li>
+              </ul>
+            </div>
+            <div className="ev-box">
+              <p className="ev-k">갱신·실행 방법</p>
+              <ul className="fac-source-list">
+                <li>
+                  주간 갱신: <code>.github/workflows/weekly-refresh.yml</code> — 매주 월요일 12:00 KST. <code>GENRANK_API_KEY</code> 시크릿이
+                  없으면 아무것도 하지 않고 안내만 남깁니다. 성공 시 바뀐 JSON만 커밋합니다.
+                </li>
+                <li>
+                  수동 갱신: <code>GENRANK_API_KEY=… node scripts/fetch_genrank.mjs</code> →{' '}
+                  <code>public/data/genrank-live.json</code> · <code>src/data/genrank-live.json</code>
+                </li>
+                <li>
+                  로컬 LIVE 프록시: <code>GENRANK_API_KEY=… node scripts/live-server.mjs</code> → <code>/api/genrank/status</code> (1콜, 키는
+                  서버에서만 사용)
+                </li>
+                <li>
+                  정적 배포: <code>npm run build:pages</code> — 프록시가 없어 SNAPSHOT FALLBACK 배지로 표시되며, 마지막 실제 API 확인
+                  시각·에디션을 함께 보여 줍니다.
+                </li>
+                <li>스냅샷 원본: <code>data/snapshot/</code> (D0 2026-12-29 수집) · 앱 데이터 <code>src/data/app-data.json</code></li>
+              </ul>
+            </div>
           </div>
         </section>
 
