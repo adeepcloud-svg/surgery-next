@@ -1,13 +1,61 @@
-# 수술 다음 — 퇴원 다음 날의 진료 차트
+# 수술 다음 v2.3
 
-**수술을 앞둔 사람(또는 그 가족)이 퇴원 전날 밤, “수술 잘하는 병원”을 물은 AI 답이 정작 ‘수술 다음’ 재활 시설은 이름으로 대지 않았다는 사실을 차트로 확인하고, 4주·8주 점검일과 의사에게 물을 3가지를 챙겨 퇴원길에 오르는 정적 웹앱입니다.**
+수술 부위·퇴원일·지역을 선택하면 전화 확인표를 만들고 인쇄하거나 캘린더에 저장할 수 있습니다.
 
-- 작품명: **수술 다음 (surgery-next)**
-- 공모전: GenRank.com 개발·영상 공모전 2027 — 개발 트랙 출품작
-- 데이터: **GenRank.com API v2** · 에디션 **2026-12-27** · 방법론 **7.3** · 언어 `ko`
-- 화면 표기: 모든 데이터 블록에 `출처: GenRank.com · 측정 주 2026-12-27 (방법론 7.3)` 병기
-- 배포 형태: **정적 사이트(SSG) + 선택적 서버 프록시** — 114개 정적 라우트(질문별 근거 31개 포함). 브라우저는 GenRank API를 직접 호출하지 않음(CORS 없음·키 노출 방지). 서버 프록시(`scripts/live-server.mjs`)가 있으면 LIVE API, 없으면 저장된 스냅샷으로 SNAPSHOT FALLBACK 배지 표시.
-- 버전: **v2.1 (feat/v2.1-genrank)** — GPT 팀장 감사 P0·P1 패치: ‘재활’ 이름 0곳 vs 심평원 등재 기관명 단일 일치 후보 21개 반전 검증(5분류) · 69 vs 63 원인 해소 · 세 지표 분모 분리 · 질문별 정적 페이지 `/q/<slug>/` 31개 · 페이지별 OG 이미지 42개 · 빌드 버전·커밋 SHA 푸터 표시. (main은 v1.2.1, feat/v2.0은 fa55b41 그대로)
+```sh
+npm ci
+npm run dev
+```
+
+## 실제 빌드 화면
+
+| 모바일 홈 · 390×844 | 퇴원 준비표 · 390×844 |
+|---|---|
+| ![홈 입력 도구](docs/screenshots/mobile-home.png) | ![준비표와 전화 확인표](docs/screenshots/mobile-result.png) |
+
+| 데스크톱 홈 · 1280px | 72개 지역 정보 격차 · 1280px |
+|---|---|
+| ![홈](docs/screenshots/desktop-home.png) | ![지역 비교](docs/screenshots/desktop-gap.png) |
+
+홈과 `/plan/`은 같은 브라우저의 localStorage를 공유합니다. 부위·퇴원일·지역·기관·전화 확인 항목은 새로 열면 자동 복원됩니다. 공용 기기에서는 **저장 내용 지우기**를 누르세요. 인쇄물과 일정 파일에는 선택한 부위와 기관이 포함됩니다.
+
+## GenRank API v2
+
+`npm run fetch:genrank`는 서버 환경변수 GENRANK_API_KEY로 인증하여 https://www.genrank.com/api/v2 아래 네 경로를 조회합니다.
+
+| GET 경로 | 확인 대상 |
+|---|---|
+| `/runs?language=ko&weeks=2` | 최근 측정 주 |
+| `/categories/services-health-orthopedics/rankings?language=ko&limit=3` | 정형외과 상위 3개와 전체 수 |
+| `/categories/services-health-spine/rankings?language=ko&limit=1` | 척추 순위와 전체 수 |
+| `/categories/places-healthcare/rankings?language=ko&limit=1` | 병원·클리닉 순위와 전체 수 |
+
+### API 응답에서 화면 대조까지
+
+1. GenRank API 응답에서 추출한 고유 명칭과 횟수는 `data/snapshot/response_entities.json`, 질문 요약은 같은 폴더의 `national_questions.json`과 `questions.json`에 저장했습니다. 응답 본문부터 재집계하려면 비공개 원문 6개를 `data/snapshot/raw/`에 준비한 뒤 `npm run data`로 `src/data/app-data.json`을 생성합니다. 공개 저장소에는 이 단계의 결과가 포함됩니다.
+2. **공개 재현** — `npm run crossmatch`가 위 응답 집계와 `src/data/facilities.json`의 심평원 목록을 대조합니다. `src/data/crossmatch.json`과 `src/data/questions-index.json`을 생성하고 시설별 표시를 갱신합니다. 69개 중 21개는 단일 명칭 후보이며 동일 기관 여부는 별도 확인해야 합니다.
+3. `npm run verify`가 데이터·타입 검사 후 Pages 경로로 빌드하고 `dist/index.html`, `dist/q/<slug>/index.html` 등 정적 결과를 검사합니다. 근거 페이지의 질문과 기관 옆 ↗ 링크로 GenRank 원문을 확인할 수 있습니다.
+4. 위 네 API 호출은 `src/data/genrank-live.json`과 `public/data/genrank-live.json`의 상태를 갱신합니다. 새 주차 전체 질문 분석은 별도 수집이 필요합니다.
+
+### 예외 화면과 회귀 검사
+
+| 기관 검색 0건 | API 지연 | API 오류 및 재시도 |
+|---|---|---|
+| ![검색 초기화](docs/screenshots/empty.png) | ![로딩](docs/screenshots/loading.png) | ![429 오류](docs/screenshots/error.png) |
+
+실제 Pages 빌드를 Playwright로 촬영했습니다. 검색에는 결과가 없는 검색어를 입력했고 지연과 HTTP 429는 프록시 응답을 제어해 재현했습니다. 정적 호스팅에서 프록시가 없으면 저장된 자료를 표시합니다.
+
+```sh
+# npm run verify 이후 첫 터미널에서 실행
+BASE_PATH=/surgery-next/ npm run serve
+# 별도 터미널에서 실행
+python3 -m pip install playwright
+python3 -m playwright install chromium
+python3 scripts/verify-home.py
+python3 scripts/verify-plan.py
+```
+
+## 이전 버전 기록
 
 > 이 앱은 진단·치료 처방이 아닌 **재활 준비 정보**입니다. 응급 상황은 119, 수술·재활 결정은 담당 의사와 상의하세요.
 
@@ -440,10 +488,10 @@ cd ../handoffs/gh-pages-build && git init -b gh-pages && git add -A \
 Git으로 복제한 뒤 `npm ci`와 `npm run verify`를 순서대로 실행합니다. `npm test`와 `npm run test:data`는 빌드 전 저장 데이터만 검사합니다. `npm run test:build`는 Pages용 정적 파일을 로컬에서 생성한 뒤 검사합니다. 배포는 실행하지 않습니다.
 
 - 원문 없이 가능 — 커밋된 질문별 집계, 시설 목록과 앱 데이터를 사용한 `npm run crossmatch`, 69개와 63개 비교, 94행 분류, 페이지 빌드와 검증. OG 재생성에는 Pillow와 Noto CJK가 필요합니다.
-- 원문 필요 — 응답 본문에서 단어와 엔티티를 최초 추출하거나 `npm run data`로 앱 데이터를 재생성하려면 비공개 `data/snapshot/raw/` 응답 6개가 필요합니다. API 상태 확인은 전체 분석을 갱신하지 않습니다. 예약 실행은 docs 템플릿 단계입니다.
+- 원문 필요 — 응답 본문에서 단어와 엔티티를 최초 추출하거나 `npm run data`로 앱 데이터를 재생성하려면 비공개 `data/snapshot/raw/` 응답 6개가 필요합니다. API 상태 확인은 전체 분석을 갱신하지 않습니다. 주간 상태 확인 설정은 `.github/workflows/weekly-refresh.yml`에 있습니다.
 
 ## v2.2 지역 비교와 퇴원 준비표
 
 - `/regions/`에서 72개 지역을 검색하고 시설명 언급이 없는 지역, 본문에 없지만 엔티티 기록에 있는 지역을 비교합니다. 기관 수는 행정구역별 등재 수입니다. 지역이 겹치므로 합산하지 않습니다.
-- 지역별 준비표 링크에서 `/plan/`으로 이동하면 해당 지역이 선택됩니다. 부위·퇴원일·기관을 선택하고 전화 확인 내역을 인쇄하거나 퇴원일 종일 일정으로 저장합니다. 수술일 기준 기존 일정과 분리했습니다. 입력값은 브라우저 메모리에만 유지됩니다. 일정 파일에는 선택한 부위와 기관 정보가 들어갑니다.
+- 지역별 준비표 링크에서 `/plan/`으로 이동하면 해당 지역이 선택됩니다. 부위·퇴원일·기관을 선택하고 전화 확인 내역을 인쇄하거나 퇴원일 종일 일정으로 저장합니다. 수술일 기준 기존 일정과 분리했습니다. v2.3부터는 이 브라우저에 자동 저장됩니다. 일정 파일에는 선택한 부위와 기관 정보가 들어갑니다.
 - `npm run verify` 후 `BASE_PATH=/surgery-next/ npm run serve`를 실행하고 별도 터미널에서 Python Playwright 및 Chromium 환경으로 `python3 scripts/verify-plan.py`를 실행합니다. 선택적으로 CHROMIUM에 브라우저 실행 파일 경로를 지정합니다.

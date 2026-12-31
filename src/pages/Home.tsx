@@ -1,3 +1,4 @@
+import Plan from './Plan';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Masthead, Footer, PrintSheet } from '../components/Chrome';
 import { AnatomyFigure } from '../components/AnatomyFigure';
@@ -143,20 +144,21 @@ export default function Home() {
 
   return (
     <>
+      <div className="app-screen"><Masthead /></div>
+      <Plan embedded />
       <div className="app-screen">
-        <Masthead />
         <main>
           {/* ---------------- HERO ---------------- */}
           <section className="hero wrap" aria-labelledby="hero-title">
             <div className="hero-copy">
-              <p className="kicker">퇴원 다음 날의 진료 차트 · 제 2026-53주</p>
-              <h1 id="hero-title">
+              <p className="kicker">근거 · AI 답변 30편과 심평원 등재 기관명 대조</p>
+              <h2 id="hero-title">
                 수술 잘하는 병원을 물었다.
                 <br />
                 AI 30답 중 <span className="hl-ink">25편</span>이 재활을 말했다.
                 <br />
                 ‘재활’이라는 이름이 붙은 곳은, <span className="hl-red">0곳</span>.
-              </h1>
+              </h2>
               <p className="lede">
                 정형외과·척추 ‘수술’ 질문 5개 × AI 6곳 = 30편을 전부 읽었습니다. 25편이 재활·물리치료·도수치료를
                 언급했지만(‘재활’만 24편), AI가 이름을 부른 고유 엔티티 {s5.distinctEntities}곳 중 ‘재활’이 들어간 곳은 0곳이었습니다. 그런데 그{' '}

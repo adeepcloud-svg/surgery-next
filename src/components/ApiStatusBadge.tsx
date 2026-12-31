@@ -97,7 +97,7 @@ async function doProbe(href: (to: string) => string): Promise<LiveView> {
       headers: { Accept: 'application/json' },
     });
     const ct = res.headers.get('content-type') || '';
-    if (res.status === 404 || res.status === 405 || !ct.includes('json')) {
+    if (res.status === 404 || res.status === 405 || (res.ok && !ct.includes('json'))) {
       // 정적 호스팅: 서버 프록시 없음 → 저장된 실제 API 확인 기록으로 폴백
       return { ...fb, proxyAbsent: true };
     }
@@ -210,7 +210,13 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
     };
   }, [run]);
 
-  const label = view.phase === 'live' ? 'LIVE API' : view.phase === 'error' ? 'API ERROR' : 'SNAPSHOT FALLBACK';
+  const [slow,setSlow] = useState(false);
+  useEffect(()=>{
+    if (!busy) { setSlow(false); return; }
+    const id = window.setTimeout(()=>setSlow(true),400);
+    return ()=>window.clearTimeout(id);
+  },[busy]);
+  const label = busy ? '확인 중…' : view.phase === 'live' ? 'LIVE API' : view.phase === 'error' ? 'API ERROR' : 'SNAPSHOT FALLBACK';
   const tone = view.phase === 'live' ? 'live' : view.phase === 'error' ? 'error' : 'snapshot';
   // 두 시각을 섞지 않는다: 측정 주차(분석 에디션) ≠ API 상태 확인 시각
   const analyzedLabel = view.phase === 'live' ? view.edition : view.snapshotEdition;
@@ -259,7 +265,8 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
         </button>
       </div>
 
-      {view.phase === 'live' && (
+      {busy && <p className="plan-alert">{slow ? '응답이 지연되고 있습니다. 저장된 자료를 먼저 볼 수 있습니다.' : 'GenRank API 응답을 기다리고 있습니다.'}</p>}
+      {!busy && view.phase === 'live' && (
         <>
           <p className="api-main">
             <strong>LIVE API</strong> — 서버 프록시가 GenRank.com API v2에 직접 물어 받은 응답입니다. (
@@ -284,7 +291,7 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
         </>
       )}
 
-      {view.phase === 'snapshot' && (
+      {!busy && view.phase === 'snapshot' && (
         <>
           <p className="api-main">
             <strong>SNAPSHOT FALLBACK</strong> — 지금은 서버 프록시가 없어(정적 배포) 저장된 스냅샷으로 표시 중입니다.
@@ -308,7 +315,7 @@ export function ApiStatusBadge({ variant = 'compact' }: { variant?: 'compact' | 
         </>
       )}
 
-      {view.phase === 'error' && (
+      {!busy && view.phase === 'error' && (
         <>
           <p className="api-main api-err" role="alert">
             <strong>

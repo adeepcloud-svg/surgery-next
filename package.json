@@ -1,7 +1,7 @@
 {
   "name": "surgery-next",
   "private": true,
-  "version": "2.2.0",
+  "version": "2.3.0",
   "type": "module",
   "description": "수술 다음 — 퇴원 다음 날의 진료 차트. GenRank.com API v2 (2026-12-27, 방법론 7.3) + 건강보험심사평가원 공공데이터 기반 정적 웹앱",
   "scripts": {

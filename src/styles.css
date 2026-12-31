@@ -268,7 +268,7 @@ input:focus-visible {
   padding-bottom: clamp(34px, 4.6vw, 60px);
   align-items: center;
 }
-.hero h1 {
+.hero #hero-title {
   font-family: var(--serif);
   font-weight: 700;
   font-size: clamp(30px, 4.5vw, 60px);
@@ -4364,4 +4364,25 @@ input:focus-visible {
   .gap-row { grid-template-columns:1fr 1fr; }
   .prep-grid { grid-template-columns:minmax(0,1fr); }
   .prep-actions { font-size:14px; }
+}
+
+.quick-plan .prep { margin: 24px 0 0; background:#fffaf1; border-top:4px solid #ae3925; padding:clamp(16px,3vw,32px); }
+.quick-plan h1 { font: bold clamp(23px,4vw,46px)/1.2 var(--serif); letter-spacing:-.05em; margin:0; }
+.quick-plan .kicker { color:#a43321; margin:0 0 8px; }
+.quick-plan .prep-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.quick-plan .draft-note { font-size:13px; color:#655c51; margin:16px 0; }
+.draft-note button,.plan-alert button { font:inherit; text-decoration:underline; color:#963421; cursor:pointer; background:none; border:0; padding:8px; }
+.plan-alert,.api-panel .api-err { padding:12px; border-left:4px solid #aa3923; background:#f9e8de; color:#70281a; }
+.quick-plan .call-sheet { border-top:3px solid #263f55; }
+.quick-plan .call-sheet h2 { color:#263f55; }
+@media(max-width:850px) {
+ .quick-plan .prep-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+ .quick-plan .prep-grid label:nth-child(2) {grid-column:1/-1;grid-row:2;}
+ .quick-plan .prep-grid label:last-child {grid-column:1/-1;}
+ .quick-plan .prep {margin-top:12px;}
+ .quick-plan .prep label {font-size:14px;}
+ .quick-plan .prep p {font-size:14px;line-height:1.55;}
+}
+@media print {
+ body.printing-plan .print-sheet:not(.plan-print),body:not(.printing-plan) .plan-print:has(~ .print-sheet) {display:none!important;}
 }
